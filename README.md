@@ -4,9 +4,10 @@ A free, minimal web app for learning Latvian, made for expats, students and anyo
 
 **Live:** https://latvian.rositirus.com/
 
-- 120 modules in 13 groups, from the alphabet and greetings through *Settling in* (documents, registering your address, bank, healthcare) to everyday grammar
-- 1,240 words and 312 example sentences, every one with audio
-- **Practice**: random cards from all modules on a split-flap "flip board", with Latvian→English or English→Latvian and Flip or Type modes
+- 133 modules, from the alphabet and greetings through *Settling in* (documents, registering your address, bank, healthcare) to grammar
+- 1,336 words and 360 example sentences, every one with audio
+- Tabs: **Practice** (random cards on a split-flap flip board: Words or Sentences, Latvian→English or English→Latvian, Flip or Type), **Grammar** (rules with tables: būt, cases, verb tenses, locative, man ir, jā- …), **Topics** (vocabulary), **Listening** (hear a sentence, write it, 🐢 slow replay)
+- Daily streak, voice mute toggle and flip sound toggle
 - **Modules**: Learn (list + audio), Cards, Quiz, Build (arrange words into a sentence), Write (with a Latvian letter keyboard)
 - Spaced repetition: correct answers come back after 1, 3, 7, 16 and 35 days. Progress is stored in the browser (localStorage).
 
@@ -33,6 +34,10 @@ The format of `content/curriculum.txt`:
 # Module name
 latvian word = English meaning
 > Latvian sentence. = English translation.
+! A grammar rule note (shown above the list in Learn)
+|# Table heading
+| | col | col |
+| row | cell | cell |
 Ā ā = long "aa" — māja (house) {say: ā. māja}   ← optional custom audio text
 ```
 

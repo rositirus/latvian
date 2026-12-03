@@ -1,5 +1,5 @@
 # Latvian curriculum
-# Format: '## Group', '# Module', 'latvian = english', '> sentence = translation', optional ' {say: text}' to override spoken audio text.
+# Format: '## Group', '# Module', 'latvian = english', '> sentence = translation', optional ' {say: text}' to override spoken audio text, '! rule note', '|# table heading', '| cell | cell |'.
 
 ## Basics
 # Alphabet
@@ -1514,6 +1514,345 @@ Priecīgus svētkus! = Happy holidays!
 > Priecīgus Ziemassvētkus! = Merry Christmas!
 > Jāņu naktī mēs dedzinām ugunskuru. = On Midsummer night we light a bonfire.
 ## Grammar
+# To be (būt)
+! būt (to be) is irregular — learn it first.
+! jūs = you (plural) AND the polite “you” for one person.
+! viņi = they (men or a mixed group) · viņas = they (only women).
+! Negative: ne + esmu → neesmu, but ir → nav (is not / there is no).
+|# būt — present, negative, past, future
+| | present | negative | past | future |
+| es | esmu | neesmu | biju | būšu |
+| tu | esi | neesi | biji | būsi |
+| viņš / viņa | ir | nav | bija | būs |
+| mēs | esam | neesam | bijām | būsim |
+| jūs | esat | neesat | bijāt | būsiet |
+| viņi / viņas | ir | nav | bija | būs |
+es esmu = I am
+tu esi = you are
+viņš ir = he is
+viņa ir = she is
+mēs esam = we are
+jūs esat = you are (plural / polite)
+viņi ir = they are
+es neesmu = I am not
+viņš nav = he is not
+> Es esmu no Indonēzijas. = I am from Indonesia.
+> Viņa ir ārste. = She is a doctor.
+> Mēs esam mājās. = We are at home.
+> Viņš nav mājās. = He is not at home.
+# Noun gender
+! Every noun is masculine (m) or feminine (f). The ending usually tells you.
+! Masculine: -s, -š, -is, -us · Feminine: -a, -e, and a few -s words.
+! Feminine -s words to remember: nakts (night), sirds (heart), acs (eye), govs (cow).
+! Exception: ūdens (water) ends in -s and is masculine, but has unusual forms.
+|# Endings
+| ending | gender | example |
+| -s | m | galds (table) |
+| -š | m | kaimiņš (neighbour) |
+| -is | m | brālis (brother) |
+| -us | m | tirgus (market) |
+| -a | f | māja (house) |
+| -e | f | upe (river) |
+| -s (few) | f | nakts (night) |
+galds = table (m)
+kaimiņš = neighbour (m)
+brālis = brother (m)
+tirgus = market (m)
+māja = house (f)
+upe = river (f)
+nakts = night (f)
+sirds = heart (f)
+> Galds ir liels. = The table is big.
+> Māja ir liela. = The house is big.
+> Nakts ir gara. = The night is long.
+# Adjectives agree
+! The adjective takes the gender and number of its noun.
+! m: liels · f: liela · m plural: lieli · f plural: lielas
+! Definite form (“the …”, something known): m -ais (lielais), f -ā (lielā).
+|# liels (big)
+| | m | f |
+| singular | liels galds | liela māja |
+| plural | lieli galdi | lielas mājas |
+| definite | lielais galds | lielā māja |
+jauns dzīvoklis = a new flat
+jauna mašīna = a new car
+skaists parks = a beautiful park
+skaista pilsēta = a beautiful city
+mazi bērni = small children
+mazas mājas = small houses
+lielais veikals = the big shop
+mazā istaba = the small room
+> Man ir jauns dzīvoklis. = I have a new flat.
+> Rīga ir skaista pilsēta. = Riga is a beautiful city.
+> Mazā istaba ir mana. = The small room is mine.
+# Present tense
+! Take the infinitive (strādāt), drop -t, then add the ending.
+! -āt / -ot verbs: es -ju, tu —, viņš —, mēs -jam, jūs -jat, viņi —
+! tu, viņš/viņa and viņi/viņas often share one form: tu strādā, viņš strādā, viņi strādā.
+! iet (to go) is irregular: eju, ej, iet, ejam, ejat, iet.
+|# -āt / -ot verbs
+| | strādāt (work) | runāt (speak) | dzīvot (live) |
+| es | strādāju | runāju | dzīvoju |
+| tu | strādā | runā | dzīvo |
+| viņš / viņa | strādā | runā | dzīvo |
+| mēs | strādājam | runājam | dzīvojam |
+| jūs | strādājat | runājat | dzīvojat |
+| viņi / viņas | strādā | runā | dzīvo |
+|# -ēt verbs and iet
+| | redzēt (see) | gribēt (want) | iet (go) |
+| es | redzu | gribu | eju |
+| tu | redzi | gribi | ej |
+| viņš / viņa | redz | grib | iet |
+| mēs | redzam | gribam | ejam |
+| jūs | redzat | gribat | ejat |
+| viņi / viņas | redz | grib | iet |
+es strādāju = I work
+tu strādā = you work
+mēs strādājam = we work
+jūs strādājat = you work (plural / polite)
+es dzīvoju = I live
+es runāju = I speak
+es redzu = I see
+es eju = I go (on foot)
+> Es strādāju bankā. = I work in a bank.
+> Mēs dzīvojam Rīgā. = We live in Riga.
+> Vai tu runā angliski? = Do you speak English?
+> Viņi runā latviski. = They speak Latvian.
+# Negatives & questions
+! Not: put ne- in front of the verb, written as one word: strādāju → nestrādāju.
+! būt: ir → nav (is not / there is no).
+! Yes/no question: start with Vai …? — Vai tu runā latviski?
+! Question words come first: Kur tu dzīvo?
+|# Question words
+| word | meaning |
+| kas | what / who |
+| kur | where |
+| kad | when |
+| kāpēc | why |
+| kā | how |
+| cik | how much / how many |
+| kurš / kura | which (m / f) |
+es nestrādāju = I don't work
+es nezinu = I don't know
+es negribu = I don't want
+nav = is not / there is no
+Vai …? = (starts a yes/no question)
+Kur? = Where?
+Kad? = When?
+Kāpēc? = Why?
+> Es nerunāju latviski. = I don't speak Latvian.
+> Vai tu dzīvo Rīgā? = Do you live in Riga?
+> Kur tu strādā? = Where do you work?
+> Kāpēc tu nenāc? = Why aren't you coming?
+> Cik tas maksā? = How much does it cost?
+# Cases
+! Latvian nouns change their ending to show their role. These five cases cover most daily speech.
+! Nominative = subject (who? what?) · Genitive = of / whose · Dative = to whom · Accusative = object (whom? what?) · Locative = where (in / at)
+! Look at the ending of the dictionary form (-s, -is, -a, -e) and learn that pattern.
+|# galds (m, -s)
+| case | singular | plural |
+| nominative | galds | galdi |
+| genitive | galda | galdu |
+| dative | galdam | galdiem |
+| accusative | galdu | galdus |
+| locative | galdā | galdos |
+|# brālis (m, -is)
+| case | singular | plural |
+| nominative | brālis | brāļi |
+| genitive | brāļa | brāļu |
+| dative | brālim | brāļiem |
+| accusative | brāli | brāļus |
+| locative | brālī | brāļos |
+|# māja (f, -a)
+| case | singular | plural |
+| nominative | māja | mājas |
+| genitive | mājas | māju |
+| dative | mājai | mājām |
+| accusative | māju | mājas |
+| locative | mājā | mājās |
+|# upe (f, -e)
+| case | singular | plural |
+| nominative | upe | upes |
+| genitive | upes | upju |
+| dative | upei | upēm |
+| accusative | upi | upes |
+| locative | upē | upēs |
+galda = of the table (genitive)
+galdam = to the table (dative)
+galdu = table (object, accusative)
+galdā = in / on the table (locative)
+mājas = of the house (genitive)
+mājai = to the house (dative)
+māju = house (object, accusative)
+mājā = in the house (locative)
+> Galds ir virtuvē. = The table is in the kitchen.
+> Es pērku galdu. = I'm buying a table.
+> Brāļa māja ir liela. = My brother's house is big.
+> Es dodu brālim grāmatu. = I give my brother a book.
+# Where? (locative)
+! There is no word for “in / at” — the ending does the job: Rīga → Rīgā (in Riga).
+! -s, -š, -a → -ā · -e → -ē · -is → -ī · plural: -os (m), -ās / -ēs (f)
+! mājās (at home) is plural: Es esmu mājās.
+|# Examples
+| nominative | locative | meaning |
+| Rīga | Rīgā | in Riga |
+| Latvija | Latvijā | in Latvia |
+| darbs | darbā | at work |
+| skola | skolā | at school |
+| veikals | veikalā | in the shop |
+| upe | upē | in the river |
+| mājas | mājās | at home |
+Rīgā = in Riga
+Latvijā = in Latvia
+darbā = at work
+skolā = at school
+veikalā = in the shop
+birojā = in the office
+slimnīcā = in the hospital
+mājās = at home
+> Es dzīvoju Latvijā. = I live in Latvia.
+> Viņa ir darbā. = She is at work.
+> Bērni ir skolā. = The children are at school.
+# To & from (uz, no)
+! uz = to (a place) + accusative in the singular: uz Rīgu, uz darbu, uz skolu.
+! In the plural, uz takes the dative: uz mājām (home).
+! no = from + genitive: no Rīgas, no darba, no Latvijas.
+|# Examples
+| place | to (uz) | from (no) |
+| Rīga | uz Rīgu | no Rīgas |
+| darbs | uz darbu | no darba |
+| skola | uz skolu | no skolas |
+| veikals | uz veikalu | no veikala |
+| mājas | uz mājām | no mājām |
+uz Rīgu = to Riga
+uz darbu = to work
+uz skolu = to school
+uz mājām = home (going home)
+no Rīgas = from Riga
+no darba = from work
+no Latvijas = from Latvia
+> Es braucu uz Rīgu. = I'm going to Riga.
+> Es eju uz darbu. = I'm going to work.
+> Es nāku no darba. = I'm coming from work.
+> Viņš ir no Indonēzijas. = He is from Indonesia.
+# I have (man ir)
+! Latvian says “to me is”: Man ir māja = I have a house. The owner is in the dative.
+! Don't have: Man nav … + genitive: Man nav laika (I have no time).
+! The same dative is used in: man patīk (I like), man vajag (I need), man ir auksti (I'm cold), man ir 30 gadu (I'm 30).
+|# Dative pronouns
+| person | dative | I have … |
+| es | man | man ir |
+| tu | tev | tev ir |
+| viņš | viņam | viņam ir |
+| viņa | viņai | viņai ir |
+| mēs | mums | mums ir |
+| jūs | jums | jums ir |
+| viņi | viņiem | viņiem ir |
+| viņas | viņām | viņām ir |
+Man ir … = I have …
+Tev ir … = You have …
+Viņam ir … = He has …
+Viņai ir … = She has …
+Mums ir … = We have …
+Man nav … = I don't have …
+Man nav laika = I have no time
+> Man ir brālis un māsa. = I have a brother and a sister.
+> Mums nav mašīnas. = We don't have a car.
+> Vai tev ir bērni? = Do you have children?
+> Man ir trīsdesmit gadu. = I am thirty years old.
+# Past tense: forms
+! -āt / -ot verbs: es -ju, tu -ji, viņš -ja, mēs -jām, jūs -jāt, viņi -ja
+! es strādāju is the same in the present and the past — words like vakar (yesterday) tell you which.
+! būt → biju · iet → gāju (irregular)
+|# Regular verbs
+| | strādāt | dzīvot | redzēt |
+| es | strādāju | dzīvoju | redzēju |
+| tu | strādāji | dzīvoji | redzēji |
+| viņš / viņa | strādāja | dzīvoja | redzēja |
+| mēs | strādājām | dzīvojām | redzējām |
+| jūs | strādājāt | dzīvojāt | redzējāt |
+| viņi / viņas | strādāja | dzīvoja | redzēja |
+|# būt and iet
+| | būt (be) | iet (go) |
+| es | biju | gāju |
+| tu | biji | gāji |
+| viņš / viņa | bija | gāja |
+| mēs | bijām | gājām |
+| jūs | bijāt | gājāt |
+| viņi / viņas | bija | gāja |
+es biju = I was
+tu biji = you were
+viņš bija = he was
+mēs bijām = we were
+es gāju = I went (on foot)
+tu strādāji = you worked
+viņa dzīvoja = she lived
+es redzēju = I saw
+> Vakar es strādāju mājās. = Yesterday I worked from home.
+> Mēs bijām Siguldā. = We were in Sigulda.
+> Ko tu darīji nedēļas nogalē? = What did you do at the weekend?
+> Viņa gāja uz veikalu. = She went to the shop.
+# Future tense: forms
+! Drop -t from the infinitive and add: es -šu, tu -si, viņš -s, mēs -sim, jūs -siet, viņi -s
+! strādāt → strādāšu · būt → būšu · iet → iešu
+|# Future
+| | strādāt | būt | iet |
+| es | strādāšu | būšu | iešu |
+| tu | strādāsi | būsi | iesi |
+| viņš / viņa | strādās | būs | ies |
+| mēs | strādāsim | būsim | iesim |
+| jūs | strādāsiet | būsiet | iesiet |
+| viņi / viņas | strādās | būs | ies |
+es strādāšu = I will work
+es būšu = I will be
+tu būsi = you will be
+viņš būs = he will be
+mēs iesim = we will go
+es redzēšu = I will see
+> Rīt es strādāšu. = Tomorrow I will work.
+> Mēs iesim uz kino. = We will go to the cinema.
+> Kad tu būsi mājās? = When will you be home?
+# Reflexive verbs (-ties)
+! Verbs ending in -ties are done to or for yourself: mazgāties (to wash oneself), saukties (to be called).
+! Present endings: es -os, tu -ies, viņš -as, mēs -amies, jūs -aties, viņi -as
+|# Present tense
+| | mazgāties (wash) | celties (get up) | saukties (be called) |
+| es | mazgājos | ceļos | saucos |
+| tu | mazgājies | celies | saucies |
+| viņš / viņa | mazgājas | ceļas | saucas |
+| mēs | mazgājamies | ceļamies | saucamies |
+| jūs | mazgājaties | ceļaties | saucaties |
+| viņi / viņas | mazgājas | ceļas | saucas |
+es mazgājos = I wash (myself)
+es ceļos = I get up
+es saucos = I am called
+tu celies = you get up
+mēs ceļamies = we get up
+viņi satiekas = they meet
+> Es saucos Rosi. = My name is Rosi.
+> Es mazgājos no rīta. = I wash in the morning.
+> Viņi satiekas kafejnīcā. = They meet in a café.
+# Must (jā-)
+! To say “have to”: person in the dative + jā + the viņš-form of the verb: man jāstrādā.
+! The thing you must do stays in the nominative: Man jāpērk maize (I have to buy bread).
+! Don't have to: man nav jā…: Tev nav jāmaksā.
+|# man jāstrādā (I have to work)
+| person | have to | don't have to |
+| es | man jāstrādā | man nav jāstrādā |
+| tu | tev jāstrādā | tev nav jāstrādā |
+| viņš / viņa | viņam / viņai jāstrādā | viņam / viņai nav jāstrādā |
+| mēs | mums jāstrādā | mums nav jāstrādā |
+| jūs | jums jāstrādā | jums nav jāstrādā |
+| viņi | viņiem jāstrādā | viņiem nav jāstrādā |
+man jāstrādā = I have to work
+man jāiet = I have to go
+man jāmācās = I have to study
+mums jāceļas = we have to get up
+man nav jāstrādā = I don't have to work
+> Rīt mums jāceļas agri. = Tomorrow we have to get up early.
+> Tev nav jāmaksā. = You don't have to pay.
+> Man jāmācās latviešu valoda. = I have to learn Latvian.
+> Man jāpērk maize. = I have to buy bread.
 # Common verbs
 iet = to go (on foot)
 braukt = to go (by vehicle)

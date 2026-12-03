@@ -22,6 +22,17 @@ def parse(path=ROOT / "content" / "curriculum.txt"):
         if line.startswith("# "):
             modules.append({"t": line[2:], "g": group, "w": [], "s": []})
             continue
+        if line.startswith("! "):  # rule note (Grammar)
+            modules[-1].setdefault("n", []).append(line[2:])
+            continue
+        if line.startswith("|# "):  # new table with a heading
+            modules[-1].setdefault("tbs", []).append({"h": line[3:], "tb": []})
+            continue
+        if line.startswith("|"):  # table row: | a | b | c |
+            if not modules[-1].get("tbs"):
+                modules[-1]["tbs"] = [{"tb": []}]
+            modules[-1]["tbs"][-1]["tb"].append([c.strip() for c in line.strip("|").split("|")])
+            continue
         sentence = line.startswith("> ")
         if sentence:
             line = line[2:]
