@@ -4,9 +4,9 @@ A free, minimal web app for learning Latvian, made for expats, students and anyo
 
 **Live:** https://latvian.rositirus.com/
 
-- 133 modules, from the alphabet and greetings through *Settling in* (documents, registering your address, bank, healthcare) to grammar
-- 1,336 words and 360 example sentences, every one with audio
-- Tabs: **Practice** (random cards on a split-flap flip board: Words or Sentences, Latvian→English or English→Latvian, Flip or Type), **Grammar** (rules with tables: būt, cases, verb tenses, locative, man ir, jā- …), **Topics** (vocabulary), **Listening** (hear a sentence, write it, 🐢 slow replay)
+- 187 modules, from the alphabet and greetings through *Settling in* (documents, registering your address, bank, healthcare) to a full grammar course
+- 1,871 words and 635 example sentences, every one with audio
+- Tabs: **Practice** (random cards on a split-flap flip board: Words or Sentences, Latvian→English or English→Latvian, Flip or Type), **Grammar** (67 modules from A1 to C2, each with rules, tables and examples: cases and all six declensions, every tense, conditional, debitive, participles, reported speech, word building, register, idioms …), **Topics** (vocabulary), **Listening** (hear a sentence, write it, 🐢 slow replay)
 - Daily streak, voice mute toggle and flip sound toggle
 - **Modules**: Learn (list + audio), Cards, Quiz, Build (arrange words into a sentence), Write (with a Latvian letter keyboard)
 - Spaced repetition: correct answers come back after 1, 3, 7, 16 and 35 days. Progress is stored in the browser (localStorage).
@@ -30,7 +30,7 @@ vercel.json                 ← long-term caching for audio
 The format of `content/curriculum.txt`:
 
 ```
-## Group name
+## Group name          ← groups starting with "Grammar" go in the Grammar tab (e.g. "Grammar B1 · Intermediate")
 # Module name
 latvian word = English meaning
 > Latvian sentence. = English translation.
