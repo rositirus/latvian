@@ -1,0 +1,625 @@
+# More B2 and C1–C2 speaking topics. Same format as speaking.txt.
+
+# B2 | Ģimene un karjera | Family and career
+? Vai ir iespējams apvienot ģimeni un veiksmīgu karjeru? | Is it possible to combine family and a successful career?
+? Kas varētu palīdzēt jaunajiem vecākiem? | What could help young parents?
++ līdzsvars | balance
++ bērnudārzs | kindergarten
++ nepilna slodze | part-time
++ atbalsts | support
+> Tas ir iespējams, ja … | It's possible if …
+> Darba devēji varētu … | Employers could …
+= Tas ir iespējams, ja abi partneri dala pienākumus. | It's possible if both partners share responsibilities.
+= Darba devēji varētu piedāvāt elastīgāku darba laiku. | Employers could offer more flexible working hours.
+
+# C1 | Imigrācijas politika | Immigration policy
+? Vai Latvijai būtu jāpiesaista vairāk ārvalstu darbaspēka? | Should Latvia attract more foreign workers?
+? Kādi ir riski un ieguvumi? | What are the risks and benefits?
++ darbaspēka trūkums | labour shortage
++ integrācija | integration
++ kvalificēts | qualified
++ sociālā kohēzija | social cohesion
+> Ņemot vērā demogrāfisko situāciju, … | Given the demographic situation, …
+> Būtiski ir nodrošināt, lai … | It is essential to ensure that …
+= Ņemot vērā demogrāfisko situāciju, bez imigrācijas ekonomika neattīstīsies. | Given the demographic situation, the economy won't grow without immigration.
+= Būtiski ir nodrošināt, lai imigranti apgūtu valodu un integrētos. | It's essential to ensure that immigrants learn the language and integrate.
+
+# C1 | Mākslas finansēšana | Funding the arts
+? Vai valstij jāfinansē māksla un kultūra? | Should the state fund art and culture?
+? Kā izlemt, kuri projekti ir atbalsta vērti? | How to decide which projects deserve support?
++ mecenāts | patron
++ kultūrkapitāls | cultural capital
++ subsīdijas | subsidies
++ neatkarība | independence
+> Kultūra nav luksuss, bet … | Culture is not a luxury but …
+> Pastāv risks, ka … | There is a risk that …
+= Kultūra nav luksuss, bet nācijas identitātes pamats. | Culture is not a luxury but the foundation of national identity.
+= Pastāv risks, ka valsts finansējums ierobežo mākslinieka brīvību. | There is a risk that state funding limits the artist's freedom.
+
+# C1 | Privātums digitālajā laikmetā | Privacy in the digital age
+? Vai privātums mūsdienās vēl eksistē? | Does privacy still exist today?
+? Cik daudz datu tu esi gatavs atdot par ērtībām? | How much data are you willing to give up for convenience?
++ personas dati | personal data
++ novērošana | surveillance
++ piekrišana | consent
++ algoritms | algorithm
+> Lielākā daļa cilvēku neapzinās, ka … | Most people don't realise that …
+> Manuprāt, atbildība gulstas uz … | In my view, the responsibility lies with …
+= Lielākā daļa cilvēku neapzinās, cik daudz datu par viņiem tiek vākts. | Most people don't realise how much data is collected about them.
+= Manuprāt, atbildība gulstas uz uzņēmumiem un regulatoriem. | In my view, responsibility lies with companies and regulators.
+
+# C1 | Valsts valoda publiskajā telpā | The state language in public space
+? Vai valsts valodai jābūt obligātai apkalpošanas sfērā? | Should the state language be compulsory in the service sector?
+? Kā līdzsvarot valodas aizsardzību un atvērtību? | How to balance protecting the language and openness?
++ apkalpošana | service
++ valodas prasmes | language skills
++ daudzvalodība | multilingualism
++ tiesības | rights
+> No vienas puses …, no otras … | On the one hand …, on the other …
+> Es uzskatu, ka klientam ir tiesības … | I believe the customer has the right …
+= Es uzskatu, ka klientam ir tiesības tikt apkalpotam valsts valodā. | I believe the customer has the right to be served in the state language.
+= Tajā pašā laikā daudzvalodība ir priekšrocība, nevis drauds. | At the same time multilingualism is an advantage, not a threat.
+
+# C1 | Klimata aktīvisms | Climate activism
+? Vai radikāli protesti palīdz klimata kustībai? | Do radical protests help the climate movement?
+? Kur ir robeža starp aktīvismu un likumpārkāpumu? | Where's the line between activism and breaking the law?
++ pilsoniskā nepakļaušanās | civil disobedience
++ sabiedrības atbalsts | public support
++ provokācija | provocation
++ politiskā griba | political will
+> Lai gan saprotu motivāciju, … | Although I understand the motivation, …
+> Vēsture rāda, ka … | History shows that …
+= Lai gan saprotu motivāciju, šādas akcijas bieži atgrūž sabiedrību. | Although I understand the motivation, such actions often alienate the public.
+= Vēsture rāda, ka pārmaiņas reti notiek bez spiediena. | History shows that change rarely happens without pressure.
+
+# C1 | Ātrā mode | Fast fashion
+? Kāda ir ātrās modes ietekme uz vidi? | What is the environmental impact of fast fashion?
+? Vai patērētājs var kaut ko mainīt? | Can the consumer change anything?
++ ražošana | production
++ darba apstākļi | working conditions
++ otrreizēja pārstrāde | recycling
++ apzināts patēriņš | conscious consumption
+> Ir aprēķināts, ka … | It has been calculated that …
+> Patērētāja vara slēpjas … | The consumer's power lies in …
+= Ir aprēķināts, ka modes industrija rada ievērojamu daļu pasaules emisiju. | It has been calculated that the fashion industry causes a significant share of global emissions.
+= Patērētāja vara slēpjas izvēlē pirkt mazāk, bet kvalitatīvāk. | The consumer's power lies in choosing to buy less but better quality.
+
+# C1 | Izglītības nevienlīdzība | Inequality in education
+? Vai visiem bērniem Latvijā ir vienādas izglītības iespējas? | Do all children in Latvia have equal educational opportunities?
+? Kā mazināt atšķirības starp pilsētu un lauku skolām? | How to reduce differences between urban and rural schools?
++ skolu tīkls | school network
++ finansējums | funding
++ pedagogu trūkums | teacher shortage
++ privātskolas | private schools
+> Problēmas sakne ir … | The root of the problem is …
+> Viens no iespējamiem risinājumiem būtu … | One possible solution would be …
+= Problēmas sakne ir pedagogu trūkums reģionos. | The root of the problem is the teacher shortage in the regions.
+= Viens no risinājumiem būtu augstākas algas skolotājiem laukos. | One solution would be higher salaries for rural teachers.
+
+# C1 | Veselības aprūpe | Healthcare
+? Vai veselības aprūpei jābūt pilnībā bezmaksas? | Should healthcare be completely free?
+? Kā saīsināt rindas pie speciālistiem? | How can queues for specialists be shortened?
++ apdrošināšana | insurance
++ līdzmaksājums | co-payment
++ pieejamība | accessibility
++ profilakse | prevention
+> Ideālā pasaulē …, taču realitātē … | In an ideal world …, but in reality …
+> Lielāks uzsvars būtu jāliek uz … | More emphasis should be placed on …
+= Ideālā pasaulē aprūpe būtu bezmaksas, taču realitātē budžets ir ierobežots. | In an ideal world care would be free, but in reality the budget is limited.
+= Lielāks uzsvars būtu jāliek uz profilaksi. | More emphasis should be placed on prevention.
+
+# C1 | Pilsētas un auto | Cities and cars
+? Vai pilsētu centriem jābūt bez automašīnām? | Should city centres be car-free?
+? Kā tas ietekmētu uzņēmējus? | How would it affect businesses?
++ gājēju zona | pedestrian zone
++ stāvvieta | parking
++ piesārņojums | pollution
++ pieejamība | accessibility
+> Pieredze citās Eiropas pilsētās liecina, ka … | Experience in other European cities shows that …
+> Pārejai jābūt pakāpeniskai, lai … | The transition must be gradual so that …
+= Pieredze citās pilsētās liecina, ka gājēju zonas veicina tirdzniecību. | Experience in other cities shows that pedestrian zones boost trade.
+= Pārejai jābūt pakāpeniskai, lai cilvēki paspētu pielāgoties. | The transition must be gradual so people have time to adapt.
+
+# C1 | Ēnu ekonomika | The shadow economy
+? Kāpēc daži cilvēki saņem algu aploksnē? | Why do some people get paid cash in hand?
+? Kā valsts var cīnīties ar ēnu ekonomiku? | How can the state fight the shadow economy?
++ nodokļi | taxes
++ aplokšņu alga | envelope wage
++ uzticēšanās | trust
++ kontrole | control
+> Tas lielā mērā ir saistīts ar … | It's largely connected to …
+> Ar sodiem vien nepietiek, … | Penalties alone are not enough, …
+= Tas lielā mērā ir saistīts ar zemu uzticēšanos valstij. | It's largely linked to low trust in the state.
+= Ar sodiem vien nepietiek, jāmaina arī sabiedrības attieksme. | Penalties alone aren't enough; public attitudes must change too.
+
+# C1 | Paaudžu konflikts | Generational conflict
+? Vai paaudzēm ir grūti saprast vienai otru? | Do generations find it hard to understand each other?
+? Kas ir lielākā atšķirība starp tavu un tavu vecāku paaudzi? | What's the biggest difference between your generation and your parents'?
++ vērtības | values
++ stabilitāte | stability
++ elastība | flexibility
++ aizspriedumi | prejudices
+> Manas paaudzes cilvēki biežāk … | People of my generation more often …
+> Savukārt vecāki … | Parents, in turn, …
+= Manas paaudzes cilvēki biežāk maina darbu un dzīvesvietu. | People of my generation change jobs and homes more often.
+= Savukārt mūsu vecāki novērtēja stabilitāti vairāk par visu. | Our parents, in turn, valued stability above all.
+
+# C1 | Ziņu žurnālistika | News journalism
+? Vai mūsdienu medijiem var uzticēties? | Can today's media be trusted?
+? Vai par kvalitatīvām ziņām vajadzētu maksāt? | Should people pay for quality news?
++ objektivitāte | objectivity
++ abonements | subscription
++ klikšķu ēsma | clickbait
++ izmeklējošā žurnālistika | investigative journalism
+> Problēma ir tā, ka … | The problem is that …
+> Ja mēs negribam maksāt, tad … | If we don't want to pay, then …
+= Problēma ir tā, ka bezmaksas medijiem jācīnās par klikšķiem. | The problem is that free media have to fight for clicks.
+= Ja mēs negribam maksāt, tad nevaram sagaidīt kvalitāti. | If we don't want to pay, we can't expect quality.
+
+# C1 | Lauku attīstība | Rural development
+? Kā apturēt lauku iztukšošanos? | How can rural depopulation be stopped?
+? Vai attālinātais darbs var atdzīvināt laukus? | Can remote work revive the countryside?
++ reģionālā politika | regional policy
++ infrastruktūra | infrastructure
++ uzņēmējdarbība | entrepreneurship
++ jaunās ģimenes | young families
+> Lai piesaistītu cilvēkus, ir nepieciešams … | To attract people, it's necessary …
+> Diez vai … | It's doubtful that …
+= Lai piesaistītu cilvēkus, nepieciešams ātrs internets un labi ceļi. | To attract people you need fast internet and good roads.
+= Diez vai bez skolām un ārstiem jaunas ģimenes pārcelsies uz laukiem. | Young families are unlikely to move to the countryside without schools and doctors.
+
+# C1 | Sports un nacionālā identitāte | Sport and national identity
+? Kāpēc sporta panākumi ir tik svarīgi mazai valstij? | Why are sporting successes so important for a small country?
+? Vai sportā ir vieta nacionālismam? | Is there a place for nationalism in sport?
++ lepnums | pride
++ vienotība | unity
++ fani | fans
++ starptautiskā atpazīstamība | international recognition
+> Mazai valstij … | For a small country …
+> Ir jānošķir … no … | One must distinguish … from …
+= Mazai valstij sporta uzvaras ir veids, kā tikt pamanītai pasaulē. | For a small country sporting wins are a way to be noticed in the world.
+= Ir jānošķir veselīgs patriotisms no naidīga nacionālisma. | One must distinguish healthy patriotism from hostile nationalism.
+
+# C1 | Mākslīgais intelekts izglītībā | AI in education
+? Vai skolēniem būtu jāļauj izmantot MI mājasdarbos? | Should pupils be allowed to use AI for homework?
+? Kā mainīsies skolotāja loma? | How will the teacher's role change?
++ plaģiāts | plagiarism
++ kritiskā domāšana | critical thinking
++ rīks | tool
++ vērtēšana | assessment
+> Aizliegt to būtu tikpat bezjēdzīgi kā … | Banning it would be as pointless as …
+> Skolotājs kļūs drīzāk par … | The teacher will become more of a …
+= Aizliegt MI būtu tikpat bezjēdzīgi kā aizliegt kalkulatoru. | Banning AI would be as pointless as banning the calculator.
+= Skolotājs kļūs drīzāk par mentoru nekā par informācijas avotu. | The teacher will become more of a mentor than a source of information.
+
+# C1 | Sabiedriskie mediji | Public media
+? Kāpēc sabiedrībai vajadzīgi valsts finansēti mediji? | Why does society need publicly funded media?
+? Kā nodrošināt to neatkarību no politiķiem? | How to ensure their independence from politicians?
++ redakcionālā neatkarība | editorial independence
++ propaganda | propaganda
++ uzraudzība | oversight
++ daudzveidība | diversity
+> Sabiedriskie mediji kalpo kā … | Public media serve as …
+> Svarīgākais garants ir … | The most important guarantee is …
+= Sabiedriskie mediji kalpo kā pretsvars komerciālajām interesēm. | Public media serve as a counterweight to commercial interests.
+= Svarīgākais garants ir stabils, likumā noteikts finansējums. | The most important guarantee is stable funding set by law.
+
+# C1 | Dzimstība | Birth rate
+? Kāpēc jaunieši mūsdienās atliek bērnu radīšanu? | Why do young people today postpone having children?
+? Ko valsts var darīt? | What can the state do?
++ mājoklis | housing
++ ekonomiskā nedrošība | economic insecurity
++ pabalsti | benefits
++ dzīvesveids | lifestyle
+> Viens no galvenajiem iemesliem ir … | One of the main reasons is …
+> Ar naudu vien … | Money alone …
+= Viens no galvenajiem iemesliem ir dārgais mājoklis. | One of the main reasons is expensive housing.
+= Ar naudu vien nepietiek – vajag arī drošības sajūtu par nākotni. | Money alone isn't enough – you also need a sense of security about the future.
+
+# C1 | Tradīcijas un modernitāte | Tradition and modernity
+? Vai tradīcijas traucē progresam? | Do traditions hinder progress?
+? Kuras tradīcijas ir vērts saglabāt? | Which traditions are worth preserving?
++ mantojums | heritage
++ pielāgoties | to adapt
++ rituāls | ritual
++ jēga | meaning
+> Tradīcijas ir vērtīgas tikmēr, kamēr … | Traditions are valuable as long as …
+> Nevajadzētu jaukt … ar … | One shouldn't confuse … with …
+= Tradīcijas ir vērtīgas tikmēr, kamēr tās vieno cilvēkus. | Traditions are valuable as long as they bring people together.
+= Nevajadzētu jaukt tradīcijas ar aizspriedumiem. | One shouldn't confuse traditions with prejudice.
+
+# C1 | Darba un privātās dzīves robežas | Work–life boundaries
+? Vai darba e-pastiem jāatbild arī vakarā? | Should work e-mails be answered in the evening too?
+? Vai būtu jāievieš tiesības atslēgties? | Should a right to disconnect be introduced?
++ izdegšana | burnout
++ pieejamība | availability
++ robežas | boundaries
++ tiesības atslēgties | right to disconnect
+> Pastāvīga pieejamība noved pie … | Constant availability leads to …
+> Es atbalstītu likumu, kas … | I would support a law that …
+= Pastāvīga pieejamība noved pie izdegšanas. | Constant availability leads to burnout.
+= Es atbalstītu likumu, kas aizliedz darba zvanus pēc septiņiem vakarā. | I'd support a law that bans work calls after seven in the evening.
+
+# C1 | Ēdiena izšķērdēšana | Food waste
+? Kāpēc tik daudz pārtikas tiek izmests? | Why is so much food thrown away?
+? Kā to samazināt? | How can it be reduced?
++ derīguma termiņš | expiry date
++ pārpalikumi | leftovers
++ pārtikas banka | food bank
++ plānošana | planning
+> Ievērojama daļa atkritumu rodas … | A significant share of waste arises …
+> Veikali varētu … | Shops could …
+= Ievērojama daļa atkritumu rodas pašās mājsaimniecībās. | A significant share of the waste arises in households themselves.
+= Veikali varētu ziedot pārtiku, kurai drīz beigsies termiņš. | Shops could donate food that's close to its expiry date.
+
+# C1 | Kultūras apropriācija | Cultural appropriation
+? Kur ir robeža starp iedvesmu un kultūras piesavināšanos? | Where's the line between inspiration and cultural appropriation?
+? Vai ārzemniekam ir tiesības valkāt latviešu tautastērpu? | Does a foreigner have the right to wear Latvian folk costume?
++ cieņa | respect
++ konteksts | context
++ komercializācija | commercialisation
++ simbols | symbol
+> Izšķirošais ir … | What's decisive is …
+> Ja tas notiek ar cieņu, … | If it's done with respect, …
+= Izšķirošais ir tas, vai cilvēks izprot simbola nozīmi. | What's decisive is whether the person understands the symbol's meaning.
+= Ja tas notiek ar cieņu, latvieši parasti priecājas. | If it's done with respect, Latvians are usually pleased.
+
+# C2 | Brīvība un drošība | Freedom and security
+? Cik daudz brīvības esam gatavi upurēt drošības labā? | How much freedom are we willing to sacrifice for security?
+? Vai novērošanas kameras padara pilsētu drošāku? | Do surveillance cameras make a city safer?
++ pilsoniskās brīvības | civil liberties
++ proporcionalitāte | proportionality
++ precedents | precedent
++ ļaunprātīga izmantošana | abuse
+> Vēsture mūs māca, ka … | History teaches us that …
+> Jautājums nav par to, vai …, bet gan … | The question is not whether …, but rather …
+= Vēsture mūs māca, ka reiz atdotas brīvības reti tiek atgūtas. | History teaches us that freedoms once given up are rarely regained.
+= Jautājums nav par to, vai kontrolēt, bet gan kas kontrolēs kontrolētājus. | The question is not whether to control, but who will control the controllers.
+
+# C2 | Vēsture un atmiņa | History and memory
+? Vai padomju laika pieminekļi būtu jānojauc? | Should Soviet-era monuments be torn down?
+? Kā mācīt sāpīgu vēsturi skolā? | How should painful history be taught at school?
++ kolektīvā atmiņa | collective memory
++ simbolisms | symbolism
++ samierināšanās | reconciliation
++ interpretācija | interpretation
+> Piemineklis nav neitrāls; tas … | A monument isn't neutral; it …
+> Ir būtiski nošķirt … no … | It is essential to distinguish … from …
+= Piemineklis nav neitrāls; tas pauž noteiktu vēstījumu. | A monument isn't neutral; it conveys a particular message.
+= Ir būtiski nošķirt vēstures atcerēšanos no tās slavināšanas. | It's essential to distinguish remembering history from glorifying it.
+
+# C2 | Mākslas vērtība | The value of art
+? Kas padara mākslas darbu vērtīgu? | What makes a work of art valuable?
+? Vai mākslīgā intelekta radītu darbu var saukt par mākslu? | Can a work created by AI be called art?
++ autentiskums | authenticity
++ nodoms | intention
++ tirgus | market
++ estētika | aesthetics
+> Ja māksla ir …, tad … | If art is …, then …
+> Grūti iedomāties mākslu bez … | It's hard to imagine art without …
+= Ja māksla ir cilvēka pieredzes izpausme, tad mašīna to nespēj radīt. | If art is the expression of human experience, then a machine can't create it.
+= Grūti iedomāties mākslu bez nodoma un riska. | It's hard to imagine art without intention and risk.
+
+# C2 | Morāle bez reliģijas | Morality without religion
+? Vai morāle ir iespējama bez reliģijas? | Is morality possible without religion?
+? No kurienes nāk mūsu vērtības? | Where do our values come from?
++ ētika | ethics
++ sirdsapziņa | conscience
++ sekularizācija | secularisation
++ universāls | universal
+> Pastāv uzskats, ka …, tomēr … | There is a view that …, however …
+> Manuprāt, morāles pamatā ir … | In my view, morality is based on …
+= Pastāv uzskats, ka bez ticības zūd morāle, tomēr pierādījumi to neapstiprina. | There's a view that morality disappears without faith, but the evidence doesn't confirm it.
+= Manuprāt, morāles pamatā ir empātija un spēja iztēloties otra ciešanas. | In my view, morality is based on empathy and the ability to imagine another's suffering.
+
+# C2 | Globalizācija un mazās kultūras | Globalisation and small cultures
+? Vai globalizācija apdraud mazās kultūras? | Does globalisation threaten small cultures?
+? Vai kultūras var saglabāties, nemainoties? | Can cultures survive without changing?
++ unifikācija | standardisation
++ hibrīdkultūra | hybrid culture
++ noturība | resilience
++ atvērtība | openness
+> Paradoksāli, bet … | Paradoxically, …
+> Kultūra, kas nemainās, … | A culture that doesn't change …
+= Paradoksāli, bet globalizācija var arī stiprināt vietējo identitāti. | Paradoxically, globalisation can also strengthen local identity.
+= Kultūra, kas nemainās, kļūst par muzeja eksponātu. | A culture that doesn't change becomes a museum exhibit.
+
+# C2 | Progresa cena | The price of progress
+? Vai tehnoloģiskais progress vienmēr ir labs? | Is technological progress always good?
+? Ko esam zaudējuši modernizācijas procesā? | What have we lost in the process of modernisation?
++ blakusefekts | side effect
++ atsvešinātība | alienation
++ ērtības | conveniences
++ neatgriezenisks | irreversible
+> Progress nav vērtība pats par sevi; … | Progress isn't a value in itself; …
+> Mēs bieži aizmirstam, ka … | We often forget that …
+= Progress nav vērtība pats par sevi; svarīgs ir tā virziens. | Progress isn't a value in itself; what matters is its direction.
+= Mēs bieži aizmirstam, ka katrai ērtībai ir sava cena. | We often forget that every convenience has its price.
+
+# C2 | Brīvā griba | Free will
+? Vai cilvēkam ir brīvā griba? | Do people have free will?
+? Kā zinātne maina mūsu priekšstatu par atbildību? | How does science change our idea of responsibility?
++ determinisms | determinism
++ neirozinātne | neuroscience
++ atbildība | responsibility
++ izvēle | choice
+> Ja pieņemam, ka …, tad … | If we accept that …, then …
+> Neatkarīgi no tā, vai …, sabiedrībai … | Regardless of whether …, society …
+= Ja pieņemam, ka lēmumus nosaka smadzeņu procesi, tad rodas jautājums par vainu. | If we accept that decisions are determined by brain processes, the question of guilt arises.
+= Neatkarīgi no tā, vai brīvā griba pastāv, sabiedrībai vajag atbildības principu. | Whether or not free will exists, society needs the principle of responsibility.
+
+# C2 | Valoda un vara | Language and power
+? Kā valoda var tikt izmantota manipulācijai? | How can language be used for manipulation?
+? Vai politiskā korektuma prasības ierobežo vārda brīvību? | Do demands for political correctness limit freedom of speech?
++ eifēmisms | euphemism
++ retorika | rhetoric
++ cenzūra | censorship
++ diskurss | discourse
+> Vārdi nekad nav tikai vārdi; tie … | Words are never just words; they …
+> Robeža ir tur, kur … | The line is where …
+= Vārdi nekad nav tikai vārdi; tie veido to, kā mēs redzam realitāti. | Words are never just words; they shape how we see reality.
+= Robeža ir tur, kur vārdi sāk aizskart cilvēka cieņu. | The line is where words start to violate human dignity.
+
+# C2 | Laime un jēga | Happiness and meaning
+? Vai dzīves mērķis ir būt laimīgam? | Is the purpose of life to be happy?
+? Kāda ir atšķirība starp laimi un jēgu? | What's the difference between happiness and meaning?
++ hedonisms | hedonism
++ piepildījums | fulfilment
++ ciešanas | suffering
++ vērtības | values
+> Laime ir drīzāk blakusprodukts nekā … | Happiness is more of a by-product than …
+> Pārsteidzoši, bet tieši … | Surprisingly, it is precisely …
+= Laime ir drīzāk blakusprodukts nekā mērķis pats par sevi. | Happiness is more of a by-product than a goal in itself.
+= Pārsteidzoši, bet tieši grūtības bieži piešķir dzīvei jēgu. | Surprisingly, it's precisely hardships that often give life meaning.
+
+# C2 | Ekspertu loma demokrātijā | The role of experts in democracy
+? Vai politiskos lēmumus vajadzētu pieņemt ekspertiem? | Should political decisions be made by experts?
+? Kā novērst sabiedrības neuzticēšanos zinātnei? | How to prevent public distrust of science?
++ tehnokrātija | technocracy
++ leģitimitāte | legitimacy
++ populisms | populism
++ caurspīdīgums | transparency
+> Lai gan eksperti …, galīgais lēmums … | Although experts …, the final decision …
+> Neuzticēšanās bieži rodas no … | Distrust often arises from …
+= Lai gan eksperti sniedz zināšanas, galīgais lēmums jāpieņem vēlētiem pārstāvjiem. | Although experts provide knowledge, the final decision must be made by elected representatives.
+= Neuzticēšanās bieži rodas no tā, ka zinātnieki runā nesaprotamā valodā. | Distrust often arises because scientists speak in incomprehensible language.
+
+# C2 | Bagātības nevienlīdzība | Wealth inequality
+? Vai ļoti lielas bagātības ir morāli attaisnojamas? | Are very large fortunes morally justifiable?
+? Vai būtu jāievieš bagātības nodoklis? | Should a wealth tax be introduced?
++ pārdale | redistribution
++ iniciatīva | initiative
++ sociālais taisnīgums | social justice
++ kapitāls | capital
+> Nevienlīdzība kļūst bīstama, kad … | Inequality becomes dangerous when …
+> Kritiķi iebilst, ka … | Critics object that …
+= Nevienlīdzība kļūst bīstama, kad tā pārvēršas politiskā varā. | Inequality becomes dangerous when it turns into political power.
+= Kritiķi iebilst, ka bagātības nodoklis veicinātu kapitāla aizplūšanu. | Critics object that a wealth tax would encourage capital flight.
+
+# C2 | Sods un taisnīgums | Punishment and justice
+? Kāds ir soda mērķis – atriebība vai labošana? | What is the purpose of punishment – revenge or rehabilitation?
+? Vai cietumi padara sabiedrību drošāku? | Do prisons make society safer?
++ resocializācija | rehabilitation
++ recidīvs | reoffending
++ taisnīgums | justice
++ upuris | victim
+> Ja mērķis ir …, tad … | If the goal is …, then …
+> Ziemeļvalstu pieredze rāda, ka … | Nordic experience shows that …
+= Ja mērķis ir drošība, tad svarīgāka ir resocializācija nekā bargums. | If the goal is safety, rehabilitation matters more than harshness.
+= Ziemeļvalstu pieredze rāda, ka humānāki cietumi samazina recidīvu. | Nordic experience shows that more humane prisons reduce reoffending.
+
+# C2 | Cilvēks un daba | Humans and nature
+? Vai cilvēks ir daļa no dabas vai tās saimnieks? | Are humans part of nature or its masters?
+? Vai dabai būtu jāpiešķir juridiskas tiesības? | Should nature be granted legal rights?
++ antropocentrisms | anthropocentrism
++ ekosistēma | ecosystem
++ līdzāspastāvēšana | coexistence
++ pārvaldība | stewardship
+> Senie latvieši … | The ancient Latvians …
+> Mūsdienu krīze liek pārvērtēt … | The modern crisis forces us to re-evaluate …
+= Senie latvieši dabu uztvēra kā dzīvu un svētu. | The ancient Latvians saw nature as alive and sacred.
+= Mūsdienu krīze liek pārvērtēt cilvēka vietu pasaulē. | The modern crisis forces us to re-evaluate humanity's place in the world.
+
+# C2 | Humora robežas | The limits of humour
+? Vai par visu drīkst jokot? | Can you joke about everything?
+? Kāda ir satīras loma sabiedrībā? | What is the role of satire in society?
++ satīra | satire
++ aizvainot | to offend
++ ironija | irony
++ tabu | taboo
+> Satīras uzdevums ir … | The task of satire is …
+> Atšķirība ir starp … un … | The difference is between … and …
+= Satīras uzdevums ir izsmiet varu, nevis vājākos. | The task of satire is to mock power, not the weak.
+= Atšķirība ir starp joku par tēmu un joku par cilvēku. | The difference is between a joke about a topic and a joke about a person.
+
+# C2 | Valoda nākotnē | Language in the future
+? Vai pēc simts gadiem latviešu valoda vēl pastāvēs? | Will Latvian still exist in a hundred years?
+? Ko katrs runātājs var darīt valodas labā? | What can each speaker do for the language?
++ valodas maiņa | language shift
++ prestižs | prestige
++ digitālā klātbūtne | digital presence
++ pārmantojamība | intergenerational transmission
+> Valodas izdzīvošana ir atkarīga ne tik daudz no …, cik no … | A language's survival depends not so much on … as on …
+> Es esmu piesardzīgi optimistisks, jo … | I'm cautiously optimistic because …
+= Valodas izdzīvošana ir atkarīga ne tik daudz no likumiem, cik no ģimenēm. | A language's survival depends not so much on laws as on families.
+= Esmu piesardzīgi optimistiska, jo jaunieši valodu lieto arī internetā. | I'm cautiously optimistic because young people use the language online too.
+
+# C2 | Ģenētika un identitāte | Genetics and identity
+? Vai DNS testi var pateikt, kas mēs esam? | Can DNA tests tell us who we are?
+? Kas veido cilvēka identitāti – gēni vai vide? | What shapes a person's identity – genes or environment?
++ iedzimtība | heredity
++ audzināšana | upbringing
++ izcelsme | origin
++ determinēt | to determine
+> Bioloģija nosaka …, bet ne … | Biology determines …, but not …
+> Identitāte ir drīzāk … | Identity is rather …
+= Bioloģija nosaka mūsu iespējas, bet ne mūsu izvēles. | Biology determines our possibilities, but not our choices.
+= Identitāte ir drīzāk stāsts, ko mēs par sevi stāstām. | Identity is rather a story we tell about ourselves.
+
+# C2 | Darba jēga | The meaning of work
+? Vai darbs ir tikai naudas pelnīšanas veids? | Is work just a way to earn money?
+? Kā mainītos sabiedrība, ja visi saņemtu beznosacījumu pamatienākumus? | How would society change if everyone got a universal basic income?
++ beznosacījumu pamatienākumi | universal basic income
++ pašrealizācija | self-fulfilment
++ motivācija | motivation
++ sociālais statuss | social status
+> Daudziem cilvēkiem darbs ir … | For many people work is …
+> Eksperimenti liecina, ka … | Experiments suggest that …
+= Daudziem cilvēkiem darbs ir identitātes un piederības avots. | For many people work is a source of identity and belonging.
+= Eksperimenti liecina, ka pamatienākumi nemazina vēlmi strādāt. | Experiments suggest that basic income doesn't reduce the desire to work.
+
+# C2 | Uzticība un tehnoloģijas | Trust and technology
+? Vai mēs pārāk paļaujamies uz tehnoloģijām? | Do we rely too much on technology?
+? Kas notiktu, ja internets pazustu uz nedēļu? | What would happen if the internet disappeared for a week?
++ atkarība | dependence
++ ievainojamība | vulnerability
++ kiberuzbrukums | cyberattack
++ noturība | resilience
+> Mūsu sabiedrība ir kļuvusi … | Our society has become …
+> Tas atklātu, cik … | It would reveal how …
+= Mūsu sabiedrība ir kļuvusi bīstami atkarīga no dažām platformām. | Our society has become dangerously dependent on a few platforms.
+= Tas atklātu, cik maz praktisku prasmju mums vēl ir. | It would reveal how few practical skills we still have.
+
+# C2 | Ceļošanas ētika | The ethics of travel
+? Vai lidošana atpūtas nolūkos ir morāli attaisnojama? | Is flying for leisure morally justifiable?
+? Kā ceļot atbildīgi? | How can one travel responsibly?
++ oglekļa pēdas nospiedums | carbon footprint
++ masu tūrisms | mass tourism
++ vietējā kopiena | local community
++ lēnā ceļošana | slow travel
+> Ceļošana paplašina redzesloku, tomēr … | Travel broadens horizons, but …
+> Kompromiss varētu būt … | A compromise could be …
+= Ceļošana paplašina redzesloku, tomēr tai ir sava cena videi. | Travel broadens horizons, but it has a cost for the environment.
+= Kompromiss varētu būt retāki, bet ilgāki ceļojumi. | A compromise could be fewer but longer trips.
+
+# C2 | Ģimenes jēdziens | The concept of family
+? Kā mainījies ģimenes jēdziens pēdējos piecdesmit gados? | How has the concept of family changed in the last fifty years?
+? Vai valstij būtu jāatzīst dažādas ģimeņu formas? | Should the state recognise different forms of family?
++ partnerattiecības | partnership
++ tradicionālā ģimene | traditional family
++ juridiskā aizsardzība | legal protection
++ daudzveidība | diversity
+> Sabiedrība kļūst arvien … | Society is becoming increasingly …
+> Valsts uzdevums ir … | The state's task is …
+= Sabiedrība kļūst arvien daudzveidīgāka, un likumiem tas jāatspoguļo. | Society is becoming increasingly diverse, and the laws should reflect that.
+= Valsts uzdevums ir aizsargāt visus bērnus neatkarīgi no ģimenes formas. | The state's task is to protect all children regardless of family form.
+
+# C2 | Laiks un atmiņa | Time and memory
+? Vai mēs atceramies pagātni tādu, kāda tā bija? | Do we remember the past as it was?
+? Kāpēc nostalģija ir tik spēcīga? | Why is nostalgia so powerful?
++ nostalģija | nostalgia
++ idealizēt | to idealise
++ selektīvs | selective
++ pārrakstīt | to rewrite
+> Atmiņa nav arhīvs, bet … | Memory is not an archive but …
+> Nostalģija bieži vairāk stāsta par … | Nostalgia often says more about …
+= Atmiņa nav arhīvs, bet pastāvīgi pārrakstīts stāsts. | Memory is not an archive but a constantly rewritten story.
+= Nostalģija bieži vairāk stāsta par tagadni nekā par pagātni. | Nostalgia often says more about the present than about the past.
+
+# C2 | Panākumu definīcija | Defining success
+? Ko nozīmē būt veiksmīgam? | What does it mean to be successful?
+? Vai sabiedrības priekšstats par panākumiem ir kaitīgs? | Is society's idea of success harmful?
++ atzinība | recognition
++ salīdzināšana | comparison
++ ambīcijas | ambition
++ pašvērtība | self-worth
+> Sabiedrība panākumus bieži mēra ar …, taču … | Society often measures success by …, but …
+> Man panākumi nozīmē … | To me success means …
+= Sabiedrība panākumus bieži mēra ar naudu, taču tas ir šaurs skatījums. | Society often measures success by money, but that's a narrow view.
+= Man panākumi nozīmē dzīvot saskaņā ar savām vērtībām. | To me success means living in line with my own values.
+
+# C2 | Ētika un dzīvnieki | Ethics and animals
+? Vai dzīvniekiem ir tiesības? | Do animals have rights?
+? Vai eksperimenti ar dzīvniekiem ir attaisnojami? | Are animal experiments justifiable?
++ jūtīgums | sentience
++ alternatīvas metodes | alternative methods
++ morālais statuss | moral status
++ medicīnas pētījumi | medical research
+> No utilitārisma viedokļa … | From a utilitarian point of view …
+> Jo vairāk mēs uzzinām par …, jo … | The more we learn about …, the more …
+= No utilitārisma viedokļa izšķirošas ir ciešanas, nevis suga. | From a utilitarian point of view, suffering is decisive, not species.
+= Jo vairāk mēs uzzinām par dzīvnieku apziņu, jo grūtāk attaisnot nežēlību. | The more we learn about animal consciousness, the harder it is to justify cruelty.
+
+# C2 | Mazas valsts ārpolitika | A small country's foreign policy
+? Kā mazai valstij aizstāvēt savas intereses pasaulē? | How can a small country defend its interests in the world?
+? Cik svarīga ir dalība starptautiskās organizācijās? | How important is membership of international organisations?
++ alianse | alliance
++ suverenitāte | sovereignty
++ diplomātija | diplomacy
++ kolektīvā aizsardzība | collective defence
+> Mazas valsts spēks slēpjas … | A small country's strength lies in …
+> Bez sabiedrotajiem … | Without allies …
+= Mazas valsts spēks slēpjas aliansēs un uzticamībā. | A small country's strength lies in alliances and reliability.
+= Bez sabiedrotajiem Latvijas drošība būtu daudz trauslāka. | Without allies, Latvia's security would be much more fragile.
+
+# C2 | Literatūras nozīme | The importance of literature
+? Vai literatūra var mainīt pasauli? | Can literature change the world?
+? Kāpēc mums vajag stāstus? | Why do we need stories?
++ iztēle | imagination
++ empātija | empathy
++ naratīvs | narrative
++ klasika | classics
+> Lasot mēs … | When we read, we …
+> Stāsti ļauj … | Stories allow …
+= Lasot mēs uz brīdi dzīvojam cita cilvēka dzīvi. | When we read, we live another person's life for a moment.
+= Stāsti ļauj saprast to, ko fakti vien nespēj izskaidrot. | Stories allow us to understand what facts alone cannot explain.
+
+# C2 | Pilsoniskā drosme | Civic courage
+? Kas ir pilsoniskā drosme? | What is civic courage?
+? Vai tu iejauktos, redzot netaisnību uz ielas? | Would you intervene if you saw injustice in the street?
++ iejaukties | to intervene
++ vienaldzība | indifference
++ trauksmes cēlējs | whistleblower
++ risks | risk
+> Vienaldzība ir … | Indifference is …
+> Es gribētu ticēt, ka … | I would like to believe that …
+= Vienaldzība ir ļaunuma labākais sabiedrotais. | Indifference is evil's best ally.
+= Es gribētu ticēt, ka iejauktos, bet patiesībā to var zināt tikai brīdī. | I'd like to believe I'd intervene, but you can only really know in the moment.
+
+# C2 | Valodas apguves jēga | Why learn languages
+? Vai valodu apguve vēl ir vajadzīga, ja ir automātiskā tulkošana? | Is language learning still needed when there's machine translation?
+? Ko valodas zināšanas dod papildus komunikācijai? | What does knowing a language give beyond communication?
++ mašīntulkošana | machine translation
++ kultūras izpratne | cultural understanding
++ niansēs | in nuances
++ smadzeņu attīstība | brain development
+> Tulkošanas rīki var …, bet nevar … | Translation tools can …, but can't …
+> Apgūstot valodu, mēs … | By learning a language, we …
+= Tulkošanas rīki var nodot informāciju, bet nevar nodot attiecības. | Translation tools can convey information, but they can't convey relationships.
+= Apgūstot valodu, mēs iegūstam jaunu veidu, kā domāt. | By learning a language we gain a new way of thinking.
+
+# C2 | Labklājības valsts | The welfare state
+? Cik lielai jābūt valsts lomai cilvēku dzīvē? | How big should the state's role be in people's lives?
+? Vai augsti nodokļi ir taisnīga cena par sociālo drošību? | Are high taxes a fair price for social security?
++ sociālais tīkls | safety net
++ individuālā atbildība | individual responsibility
++ nodokļu slogs | tax burden
++ solidaritāte | solidarity
+> Ideālais modelis, manuprāt, … | The ideal model, in my view, …
+> Jebkura sistēma balstās uz … | Any system rests on …
+= Ideālais modelis, manuprāt, apvieno brīvo tirgu ar spēcīgu drošības tīklu. | The ideal model, in my view, combines a free market with a strong safety net.
+= Jebkura sistēma balstās uz pilsoņu uzticēšanos. | Any system rests on citizens' trust.
+
+# C2 | Skaistuma standarti | Beauty standards
+? Kas nosaka skaistuma standartus? | Who sets beauty standards?
+? Vai plastiskā ķirurģija ir personiska izvēle vai sabiedrības spiediena sekas? | Is plastic surgery a personal choice or the result of social pressure?
++ ideāls | ideal
++ spiediens | pressure
++ pašpieņemšana | self-acceptance
++ industrija | industry
+> Skaistuma ideāli vienmēr ir bijuši … | Beauty ideals have always been …
+> Brīvai izvēlei nepieciešams … | Free choice requires …
+= Skaistuma ideāli vienmēr ir bijuši kultūras un laikmeta produkts. | Beauty ideals have always been a product of culture and era.
+= Brīvai izvēlei nepieciešams, lai cilvēks justos pieņemts arī bez pārmaiņām. | Free choice requires that a person feels accepted without changes too.
+
+# C2 | Dzimtene | Homeland
+? Kas ir dzimtene – vieta, kur esi dzimis, vai kur jūties mājās? | What is a homeland – where you were born or where you feel at home?
+? Vai var būt vairākas dzimtenes? | Can you have more than one homeland?
++ piederība | belonging
++ saknes | roots
++ diaspora | diaspora
++ ilgas | longing
+> Dzimtene, manuprāt, ir … | Home, in my view, is …
+> Daudziem emigrantiem … | For many emigrants …
+= Dzimtene, manuprāt, ir vieta, kur tevi saprot bez vārdiem. | Home, in my view, is the place where you're understood without words.
+= Daudziem emigrantiem ir divas dzimtenes un neviena pilnībā. | Many emigrants have two homelands and neither of them completely.

@@ -57,44 +57,51 @@ def parse(path=ROOT / "content" / "curriculum.txt"):
 
 
 LEVELS = ["A1–A2", "B1–B2", "C1–C2"]
+CEFR = {c: g for g in LEVELS for c in g.split("–")}  # A1 → A1–A2 …
 
 
-def parse_reading(path=ROOT / "content" / "reading.txt"):
+def _lines(prefix):
+    for f in sorted((ROOT / "content").glob(prefix + "*.txt")):
+        if f.name != "reading_words.txt":
+            yield from f.read_text(encoding="utf-8").splitlines()
+
+
+def parse_reading():
     out = []
-    for raw in path.read_text(encoding="utf-8").splitlines():
+    for raw in _lines("reading"):
         line = raw.strip()
         if not line:
             continue
         if line.startswith("# "):
             p = [x.strip() for x in line[2:].split("|")]
-            if len(p) == 3 and p[0] in LEVELS:
-                out.append({"l": p[0], "t": p[1], "e": p[2], "p": []})
+            if len(p) == 3 and p[0] in CEFR:
+                out.append({"l": CEFR[p[0]], "c": p[0], "t": p[1], "e": p[2], "p": []})
             continue
         if line == "--":
             out[-1]["p"].append(None)
             continue
         lv, en = [x.strip() for x in line.split("|", 1)]
         out[-1]["p"].append([lv, en])
-    out.sort(key=lambda r: LEVELS.index(r["l"]))
+    out.sort(key=lambda r: r["c"])
     return out
 
 
-def parse_speaking(path=ROOT / "content" / "speaking.txt"):
+def parse_speaking():
     out = []
-    for raw in path.read_text(encoding="utf-8").splitlines():
+    for raw in _lines("speaking"):
         line = raw.strip()
         if not line:
             continue
         if line.startswith("# "):
             p = [x.strip() for x in line[2:].split("|")]
-            if len(p) == 3 and p[0] in LEVELS:
-                out.append({"l": p[0], "t": p[1], "e": p[2], "q": [], "v": [], "st": [], "a": []})
+            if len(p) == 3 and p[0] in CEFR:
+                out.append({"l": CEFR[p[0]], "c": p[0], "t": p[1], "e": p[2], "q": [], "v": [], "st": [], "a": []})
             continue
         if line[0] not in "?+>=":
             continue
         lv, _, en = line[1:].partition("|")
         out[-1][{"?": "q", "+": "v", ">": "st", "=": "a"}[line[0]]].append([lv.strip(), en.strip()])
-    out.sort(key=lambda r: LEVELS.index(r["l"]))
+    out.sort(key=lambda r: r["c"])
     return out
 
 

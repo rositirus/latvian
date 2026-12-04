@@ -296,7 +296,7 @@ function readPlay(k,from){readStop();const tok={};RS=tok;const sns=[...document.
  go(from)}
 function readHome(){const L=R.map((r,k)=>k).filter(k=>R[k].l===RL),c=RI[RL];let p=L.filter(k=>!RD[R[k].t]&&k!==c);if(!p.length)p=L.filter(k=>k!==c);if(!p.length)p=L;readText(p[Math.floor(Math.random()*p.length)])}
 function readText(k){readStop();const r=R[k];RI[r.l]=k;store.set("lv-ri",RI);let n=0;const paras=[[]];r.p.forEach(x=>x?paras[paras.length-1].push(x):paras.push([]));
- $("readView").innerHTML=`${lvSeg("rlv",r.l)}<div class="rd"><div class="bt"><span class="chip">${esc(r.l)}${RD[r.t]?" · ✓ read":""}</span></div><h2 id="rti"></h2><div class="sub">${esc(r.e)}</div>
+ $("readView").innerHTML=`${lvSeg("rlv",r.l)}<div class="rd"><div class="bt"><span class="chip">${esc(r.c||r.l)} · Reading${RD[r.t]?" · ✓ read":""}</span></div><h2 id="rti"></h2><div class="sub">${esc(r.e)}</div>
  <div class="rdbar"><button class="btn p" id="rpl">▶ Read aloud</button><button class="btn" id="rst">■ Stop</button><button class="btn${RSLOW?" on":""}" id="rsl">🐢 Slow ${RSLOW?"on":"off"}</button><button class="btn${REN?" on":""}" id="ren">${REN?"Hide":"Show"} English</button></div>
  ${paras.filter(p=>p.length).map(p=>`<p>${p.map(x=>`<span class="sn" data-i="${n++}" data-lv="${qa(x[0])}" data-en="${qa(x[1])}">${esc(x[0]).replace(/[\p{L}]+/gu,w=>`<span class="w">${w}</span>`)}</span> ${REN?`<span class="tr">${esc(x[1])}</span>`:""}`).join("")}</p>`).join("")}
  <div class="hint">Tap a sentence to hear it · tap a word to see what it means</div><div class="rpop" id="rpop" hidden></div></div><button class="go" id="rnx">↻&nbsp; NEXT TEXT</button>`;
@@ -315,7 +315,7 @@ function readText(k){readStop();const r=R[k];RI[r.l]=k;store.set("lv-ri",RI);let
 let SL=store.get("lv-slv","A1–A2"),SI=store.get("lv-si",{});
 function speakHome(){const L=SP.map((r,k)=>k).filter(k=>SP[k].l===SL),c=SI[SL];let p=L.filter(k=>k!==c);if(!p.length)p=L;speakTopic(p[Math.floor(Math.random()*p.length)])}
 function speakTopic(k){readStop();const r=SP[k];SI[r.l]=k;store.set("lv-si",SI);const li=a=>a.map(x=>`<li data-lv="${qa(x[0])}">${esc(x[0])}<span class="tr">${esc(x[1])}</span></li>`).join("");
- $("speakView").innerHTML=`${lvSeg("slv",r.l)}<div class="rd sp"><div class="bt"><span class="chip">${esc(r.l)} · Speaking</span></div><h2 id="sti"></h2><div class="sub">${esc(r.e)}</div>
+ $("speakView").innerHTML=`${lvSeg("slv",r.l)}<div class="rd sp"><div class="bt"><span class="chip">${esc(r.c||r.l)} · Speaking</span></div><h2 id="sti"></h2><div class="sub">${esc(r.e)}</div>
  <h3>Talk about it</h3><ol>${li(r.q)}</ol>
  <h3>Useful words</h3><div class="vc">${r.v.map(x=>`<button data-lv="${qa(x[0])}">${esc(x[0])}<small>${esc(x[1])}</small></button>`).join("")}</div>
  <h3>Sentence starters</h3><ol>${li(r.st)}</ol>

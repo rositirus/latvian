@@ -1,0 +1,330 @@
+# More C1–C2 reading texts. Same format as reading.txt.
+
+# C1 | Latvijas valstiskuma pirmsākumi | The origins of Latvian statehood
+Latvijas Republika tika proklamēta tūkstoš deviņsimt astoņpadsmitā gada astoņpadsmitajā novembrī. | The Republic of Latvia was proclaimed on 18 November 1918.
+Tas notika Pirmā pasaules kara beigās, kad sabruka vairākas impērijas. | It happened at the end of the First World War, when several empires collapsed.
+Jaunajai valstij nācās cīnīties par savu neatkarību vēl gandrīz divus gadus. | The new state had to fight for its independence for almost two more years.
+Brīvības cīņas noslēdzās ar miera līgumu ar Padomju Krieviju. | The War of Independence ended with a peace treaty with Soviet Russia.
+Starpkaru periodā Latvija piedzīvoja strauju ekonomisko un kultūras uzplaukumu. | In the interwar period Latvia experienced rapid economic and cultural growth.
+
+# C1 | Okupācijas gadi | The years of occupation
+Tūkstoš deviņsimt četrdesmitajā gadā Latviju okupēja Padomju Savienība. | In 1940 Latvia was occupied by the Soviet Union.
+Jau nākamajā gadā desmitiem tūkstošu cilvēku tika deportēti uz Sibīriju. | The very next year tens of thousands of people were deported to Siberia.
+Otrā pasaules kara laikā valsts teritoriju okupēja nacistiskā Vācija. | During the Second World War the country's territory was occupied by Nazi Germany.
+Pēc kara padomju režīms atgriezās, un sekoja vēl viens deportāciju vilnis. | After the war the Soviet regime returned, and another wave of deportations followed.
+Šo periodu traumas joprojām ir jūtamas daudzās ģimenēs. | The traumas of this period are still felt in many families.
+
+# C1 | Latviešu valodas struktūra | The structure of Latvian
+Latviešu valoda pieder indoeiropiešu valodu saimes baltu grupai. | Latvian belongs to the Baltic branch of the Indo-European language family.
+Tai ir bagāta locījumu sistēma un brīva vārdu kārtība. | It has a rich case system and free word order.
+Uzsvars gandrīz vienmēr ir uz pirmās zilbes, kas atvieglo izrunu. | Stress is almost always on the first syllable, which makes pronunciation easier.
+Garie patskaņi rakstībā tiek apzīmēti ar garumzīmēm. | Long vowels are marked in writing with macrons.
+Valodas īpatnība ir arī atstāstījuma izteiksme, kas ļauj norādīt, ka informācija iegūta no citiem. | A peculiarity of the language is the reported mood, which shows that information came from others.
+
+# C1 | Rakstnieks Rūdolfs Blaumanis | The writer Rūdolfs Blaumanis
+Rūdolfs Blaumanis ir viens no izcilākajiem latviešu rakstniekiem. | Rūdolfs Blaumanis is one of the most outstanding Latvian writers.
+Viņa darbos atainota lauku dzīve deviņpadsmitā gadsimta beigās. | His works depict rural life at the end of the nineteenth century.
+Blaumanis prata smalki attēlot cilvēku raksturus un iekšējos konfliktus. | Blaumanis could finely portray people's characters and inner conflicts.
+Viņa lugas, piemēram, „Indrāni” un „Skroderdienas Silmačos”, joprojām tiek iestudētas. | His plays, such as "Indrāni" and "Tailor's Days in Silmači", are still staged.
+Daudzi viņa teicieni ir ienākuši ikdienas valodā. | Many of his sayings have entered everyday language.
+
+# C1 | Rainis un Aspazija | Rainis and Aspazija
+Rainis un Aspazija ir latviešu literatūras slavenākais pāris. | Rainis and Aspazija are the most famous couple in Latvian literature.
+Abi bija dzejnieki un dramaturgi, kuri aktīvi iesaistījās sabiedriskajā dzīvē. | Both were poets and playwrights who were actively involved in public life.
+Pēc tūkstoš deviņsimt piektā gada revolūcijas viņiem nācās emigrēt uz Šveici. | After the 1905 revolution they had to emigrate to Switzerland.
+Raiņa luga „Uguns un nakts” tiek uzskatīta par nacionālās drāmas virsotni. | Rainis's play "Fire and Night" is considered the peak of national drama.
+Viņu sarakste atklāj gan personisku mīlestību, gan dziļas idejas par cilvēka brīvību. | Their correspondence reveals both personal love and deep ideas about human freedom.
+
+# C1 | Ekonomikas krīze | The economic crisis
+Divtūkstoš astotajā gadā Latviju smagi skāra globālā finanšu krīze. | In 2008 Latvia was hit hard by the global financial crisis.
+Iekšzemes kopprodukts dažu gadu laikā samazinājās par gandrīz ceturtdaļu. | Gross domestic product fell by almost a quarter in a few years.
+Valdība izvēlējās stingru taupības politiku, samazinot algas un pensijas. | The government chose a strict austerity policy, cutting wages and pensions.
+Daudzi cilvēki zaudēja darbu un devās uz ārzemēm. | Many people lost their jobs and went abroad.
+Ekonomisti joprojām strīdas, vai šis ceļš bija pareizais. | Economists still argue whether this was the right path.
+
+# C1 | Eiro ieviešana | Introducing the euro
+Divtūkstoš četrpadsmitā gada pirmajā janvārī Latvija pievienojās eirozonai. | On 1 January 2014 Latvia joined the eurozone.
+Pirms tam valstī bija sava valūta – lats, kas bija viena no dārgākajām valūtām pasaulē. | Before that the country had its own currency, the lats, one of the most valuable currencies in the world.
+Daudzi iedzīvotāji baidījās, ka līdz ar eiro strauji pieaugs cenas. | Many residents feared that prices would rise sharply with the euro.
+Atbalstītāji uzsvēra, ka vienotā valūta atvieglos tirdzniecību un ceļošanu. | Supporters stressed that the single currency would make trade and travel easier.
+Mūsdienās lielākā daļa cilvēku eiro uztver kā pašsaprotamu. | Today most people take the euro for granted.
+
+# C1 | Vides aizsardzība Baltijas jūrā | Protecting the Baltic Sea
+Baltijas jūra ir viena no piesārņotākajām jūrām pasaulē. | The Baltic Sea is one of the most polluted seas in the world.
+Lauksaimniecības mēslojums nonāk upēs un pēc tam jūrā, veicinot aļģu ziedēšanu. | Agricultural fertilisers reach rivers and then the sea, promoting algal blooms.
+Tā rezultātā jūrā samazinās skābekļa daudzums un iet bojā zivis. | As a result the amount of oxygen in the sea falls and fish die.
+Baltijas valstis sadarbojas, lai samazinātu piesārņojumu. | The Baltic states cooperate to reduce pollution.
+Tomēr zinātnieki uzskata, ka pašreizējie pasākumi nav pietiekami. | However, scientists believe that current measures are not sufficient.
+
+# C1 | Darba tirgus izaicinājumi | Labour market challenges
+Latvijā arvien izteiktāk jūtams darbaspēka trūkums. | A labour shortage is felt ever more strongly in Latvia.
+To nosaka gan demogrāfiskās tendences, gan emigrācija. | It is caused both by demographic trends and by emigration.
+Uzņēmēji aicina vienkāršot ārvalstu darbinieku piesaisti. | Employers call for simplifying the recruitment of foreign workers.
+Savukārt arodbiedrības uzsver, ka vispirms jāpaaugstina algas vietējiem iedzīvotājiem. | Trade unions, in turn, stress that wages for local residents must be raised first.
+Kompromiss starp šīm interesēm nav viegli atrodams. | A compromise between these interests is not easy to find.
+
+# C1 | Lauku tūrisms | Rural tourism
+Lauku tūrisms Latvijā pēdējās desmitgadēs ir piedzīvojis strauju attīstību. | Rural tourism in Latvia has developed rapidly in recent decades.
+Viesu mājas piedāvā ne tikai naktsmājas, bet arī pirts rituālus un mājas ēdienu. | Guesthouses offer not only accommodation but also sauna rituals and home cooking.
+Ārzemju tūristus īpaši piesaista neskartā daba un klusums. | Foreign tourists are especially attracted by untouched nature and silence.
+Šāds tūrisms palīdz uzturēt dzīvību lauku apvidos un radīt darbavietas. | This kind of tourism helps keep rural areas alive and create jobs.
+Tomēr saimnieki atzīst, ka sezona ir īsa un ienākumi nestabili. | However, hosts admit that the season is short and income unstable.
+
+# C1 | Plašsaziņas līdzekļu loma | The role of the media
+Neatkarīgi mediji ir viens no demokrātijas stūrakmeņiem. | Independent media are one of the cornerstones of democracy.
+Tie informē sabiedrību un kontrolē varas rīcību. | They inform society and hold those in power to account.
+Digitālajā laikmetā tradicionālie mediji cīnās par auditoriju ar sociālajiem tīkliem. | In the digital age traditional media compete with social networks for audiences.
+Dezinformācija izplatās ātrāk nekā jebkad agrāk. | Disinformation spreads faster than ever before.
+Tāpēc arvien svarīgāka kļūst medijpratība – spēja kritiski izvērtēt informāciju. | That's why media literacy – the ability to evaluate information critically – is becoming ever more important.
+
+# C1 | Dzintars | Amber
+Dzintars jau tūkstošiem gadu ir saistīts ar Baltijas jūras piekrasti. | Amber has been linked to the Baltic Sea coast for thousands of years.
+Tas ir fosilizēti koku sveķi, kuru vecums var sasniegt pat četrdesmit miljonus gadu. | It is fossilised tree resin, which can be up to forty million years old.
+Senatnē dzintars bija vērtīga tirdzniecības prece, ko veda pat līdz Romai. | In ancient times amber was a valuable trade good, taken as far as Rome.
+Pēc vētrām cilvēki joprojām staigā gar jūru un meklē dzintara gabaliņus. | After storms people still walk along the sea looking for pieces of amber.
+Daži no tiem satur iekonservētus kukaiņus, kas zinātniekiem ir īpaši vērtīgi. | Some of them contain preserved insects, which are especially valuable to scientists.
+
+# C1 | Demogrāfija | Demography
+Kopš neatkarības atjaunošanas Latvijas iedzīvotāju skaits ir samazinājies par vairāk nekā ceturtdaļu. | Since independence was restored, Latvia's population has fallen by more than a quarter.
+To izraisījusi gan zemā dzimstība, gan emigrācija. | It has been caused both by the low birth rate and by emigration.
+Valdība ir ieviesusi dažādus atbalsta pasākumus ģimenēm ar bērniem. | The government has introduced various support measures for families with children.
+Tomēr demogrāfi uzskata, ka ar finansiālu atbalstu vien nepietiek. | Demographers, however, believe that financial support alone is not enough.
+Vienlīdz svarīga esot drošības sajūta un ticība nākotnei. | A sense of security and faith in the future are said to be equally important.
+
+# C1 | Nacionālā identitāte | National identity
+Kas veido nacionālo identitāti globalizētā pasaulē? | What shapes national identity in a globalised world?
+Daudziem latviešiem tā saistās ar valodu, dziesmām un dabu. | For many Latvians it is linked to language, songs and nature.
+Citi uzsver kopīgo vēsturi un pārdzīvotās grūtības. | Others emphasise the shared history and the hardships endured.
+Jaunākā paaudze identitāti bieži uztver plašāk, apvienojot latvisko ar eiropeisko. | The younger generation often sees identity more broadly, combining Latvian and European.
+Iespējams, ka tieši šī spēja pielāgoties ir nācijas lielākais spēks. | Perhaps it is precisely this ability to adapt that is the nation's greatest strength.
+
+# C1 | Veselības aprūpes sistēma | The healthcare system
+Latvijas veselības aprūpes sistēma tiek finansēta galvenokārt no valsts budžeta. | Latvia's healthcare system is financed mainly from the state budget.
+Pacienti parasti vispirms vēršas pie ģimenes ārsta, kurš vajadzības gadījumā nosūta pie speciālista. | Patients usually first go to their family doctor, who refers them to a specialist if necessary.
+Rindas pie valsts apmaksātiem speciālistiem mēdz būt ļoti garas. | Queues for state-funded specialists tend to be very long.
+Tāpēc daudzi izvēlas maksas pakalpojumus vai veselības apdrošināšanu. | That's why many people choose paid services or health insurance.
+Mediķu trūkums, īpaši reģionos, ir viena no aktuālākajām problēmām. | The shortage of medical staff, especially in the regions, is one of the most pressing problems.
+
+# C1 | Pilsonība un valoda | Citizenship and language
+Lai iegūtu Latvijas pilsonību naturalizācijas kārtā, jānokārto latviešu valodas un vēstures pārbaudījumi. | To obtain Latvian citizenship by naturalisation, you must pass Latvian language and history exams.
+Pretendentam jāpārzina arī valsts himnas teksts un Satversmes pamatprincipi. | The applicant must also know the text of the national anthem and the basic principles of the Constitution.
+Kritiķi uzskata, ka prasības ir pārāk stingras. | Critics believe the requirements are too strict.
+Atbalstītāji iebilst, ka pilsonība nav tikai formalitāte, bet apzināta izvēle. | Supporters object that citizenship is not just a formality but a conscious choice.
+Ik gadu vairāki simti cilvēku veiksmīgi kārto šos eksāmenus. | Every year several hundred people successfully pass these exams.
+
+# C1 | Mākslīgais intelekts un valoda | AI and language
+Mazām valodām, piemēram, latviešu, tehnoloģiju attīstība rada gan iespējas, gan riskus. | For small languages like Latvian, the development of technology brings both opportunities and risks.
+Ja valoda nav pieejama digitālajos rīkos, jaunieši var sākt to lietot retāk. | If a language isn't available in digital tools, young people may start using it less often.
+Tāpēc Latvijā tiek izstrādātas runas atpazīšanas un mašīntulkošanas sistēmas latviešu valodai. | That's why speech recognition and machine translation systems for Latvian are being developed in Latvia.
+Valodnieki sadarbojas ar programmētājiem, lai nodrošinātu kvalitatīvus datus. | Linguists cooperate with programmers to ensure high-quality data.
+Valodas nākotne zināmā mērā ir atkarīga no tā, cik veiksmīgi tā iekļausies digitālajā vidē. | The future of the language depends to some extent on how successfully it fits into the digital environment.
+
+# C1 | Kokapstrādes tradīcijas | Woodworking traditions
+Koks Latvijā vienmēr ir bijis galvenais būvmateriāls. | Wood has always been the main building material in Latvia.
+Senās guļbūves tika celtas bez naglām, izmantojot sarežģītus savienojumus. | Old log buildings were built without nails, using complex joints.
+Daudzi amatnieki šīs prasmes nodod no paaudzes paaudzē. | Many craftsmen pass these skills down from generation to generation.
+Pēdējos gados koka arhitektūra piedzīvo atdzimšanu, jo tā tiek uzskatīta par ilgtspējīgu. | In recent years wooden architecture has been experiencing a revival because it's seen as sustainable.
+Rīgā pat tiek atjaunoti veseli koka namu kvartāli. | In Riga whole blocks of wooden houses are even being restored.
+
+# C1 | Lībieši | The Livonians
+Lībieši ir somugru tauta, kas gadsimtiem dzīvojusi Latvijas piekrastē. | The Livonians are a Finno-Ugric people who have lived on the Latvian coast for centuries.
+Viņu valoda ir tuva igauņu un somu valodai. | Their language is close to Estonian and Finnish.
+Pēdējā dzimtā runātāja nomira divtūkstoš trīspadsmitajā gadā. | The last native speaker died in 2013.
+Tomēr entuziasti turpina mācīties un popularizēt lībiešu valodu. | However, enthusiasts continue to learn and promote the Livonian language.
+Lībiešu krasts ir aizsargāta kultūrvēsturiska teritorija. | The Livonian Coast is a protected cultural and historical area.
+
+# C1 | Pilsētvide un zaļās zonas | Urban environment and green spaces
+Pētījumi apliecina, ka zaļās zonas pilsētās uzlabo iedzīvotāju garīgo veselību. | Studies confirm that green spaces in cities improve residents' mental health.
+Rīga šajā ziņā ir priviliģēta, jo tajā ir daudz parku un mežu. | Riga is privileged in this respect, as it has many parks and forests.
+Tomēr būvniecības spiediens uz šīm teritorijām pieaug. | However, construction pressure on these areas is growing.
+Iedzīvotāji arvien biežāk apvienojas, lai aizstāvētu savas apkaimes skvērus. | Residents increasingly join forces to defend their neighbourhood squares.
+Pilsētplānotāju uzdevums ir atrast līdzsvaru starp attīstību un dabas saglabāšanu. | The task of urban planners is to find a balance between development and preserving nature.
+
+# C1 | Izglītības reforma | Education reform
+Pēdējos gados Latvijas skolās tiek ieviesta kompetenču pieejā balstīta izglītība. | In recent years competence-based education has been introduced in Latvian schools.
+Tās mērķis ir mācīt skolēniem ne tikai faktus, bet arī prasmi tos izmantot. | Its aim is to teach pupils not only facts but also the skill of using them.
+Skolotāji tiek mudināti vairāk izmantot projektus un sadarbību. | Teachers are encouraged to use more projects and cooperation.
+Daļa pedagogu reformu atbalsta, citi sūdzas par papildu slodzi. | Some teachers support the reform; others complain about the extra workload.
+Reformas ilgtermiņa rezultāti būs redzami tikai pēc vairākiem gadiem. | The long-term results of the reform will only be visible after several years.
+
+# C1 | Ziemeļvalstu ietekme | Nordic influence
+Latvija arvien biežāk sevi pozicionē kā daļu no Ziemeļeiropas. | Latvia increasingly positions itself as part of Northern Europe.
+Sadarbība ar Ziemeļvalstīm aptver ekonomiku, drošību un kultūru. | Cooperation with the Nordic countries covers the economy, security and culture.
+Skandināvu uzņēmumi ir nozīmīgi investori Latvijas banku un mežu nozarē. | Scandinavian companies are significant investors in Latvia's banking and forestry sectors.
+Daudzi latvieši apbrīno Ziemeļvalstu sociālo modeli un uzticēšanos valstij. | Many Latvians admire the Nordic social model and trust in the state.
+Tomēr pastāv arī viedoklis, ka Latvijai jāveido savs, unikāls attīstības ceļš. | However, there is also a view that Latvia should forge its own unique path of development.
+
+# C1 | Rīgas ostas vēsture | The history of the Port of Riga
+Rīga gadsimtiem ilgi attīstījās kā nozīmīga tirdzniecības osta. | For centuries Riga developed as an important trading port.
+Viduslaikos pilsēta bija Hanzas savienības locekle. | In the Middle Ages the city was a member of the Hanseatic League.
+Pa Daugavu uz ostu tika vesti kokmateriāli, labība un lini. | Timber, grain and flax were brought to the port along the Daugava.
+Tieši tirdzniecība padarīja Rīgu par vienu no lielākajām pilsētām Baltijas reģionā. | It was trade that made Riga one of the largest cities in the Baltic region.
+Mūsdienās osta joprojām ir svarīga valsts ekonomikai, kaut gan tās loma ir mainījusies. | Today the port is still important for the economy, although its role has changed.
+
+# C2 | Atmiņas politika | The politics of memory
+Kolektīvā atmiņa nav vienkārši pagātnes atspoguļojums, bet gan pastāvīgi pārveidots stāstījums. | Collective memory is not simply a reflection of the past but a constantly reshaped narrative.
+Latvijā atšķirīgās kopienas mēdz interpretēt divdesmitā gadsimta notikumus diametrāli pretēji. | In Latvia different communities tend to interpret the events of the twentieth century in diametrically opposed ways.
+Pieminekļi, svētku dienas un mācību grāmatas kļūst par simbolisku cīņu laukumu. | Monuments, holidays and textbooks become a symbolic battleground.
+Vēsturnieki uzsver, ka atklāta diskusija ir vienīgais veids, kā mazināt plaisu sabiedrībā. | Historians stress that open discussion is the only way to narrow the divide in society.
+Tomēr šāda diskusija prasa ne tikai faktus, bet arī empātiju. | Yet such a discussion requires not only facts but also empathy.
+
+# C2 | Ilgtspējas paradokss | The paradox of sustainability
+Jo vairāk sabiedrība runā par ilgtspēju, jo vairāk patērē. | The more society talks about sustainability, the more it consumes.
+Zaļās preces bieži kalpo kā mierinājums sirdsapziņai, nevis kā reāls risinājums. | Green products often serve as comfort for the conscience rather than a real solution.
+Ekonomisti šo parādību dēvē par atsitiena efektu. | Economists call this phenomenon the rebound effect.
+Efektivitātes pieaugums samazina izmaksas, kas savukārt stimulē lielāku patēriņu. | Gains in efficiency reduce costs, which in turn stimulate greater consumption.
+Patiesas pārmaiņas, visticamāk, nav iespējamas bez dziļākas vērtību pārvērtēšanas. | Real change is probably impossible without a deeper re-evaluation of values.
+
+# C2 | Valoda un domāšana | Language and thought
+Jautājums par to, vai valoda nosaka domāšanu, ir nodarbinājis filozofus gadsimtiem. | The question of whether language determines thought has occupied philosophers for centuries.
+Stingrā valodas relativitātes hipotēze mūsdienās gan tiek uzskatīta par pārspīlētu. | The strong hypothesis of linguistic relativity is, however, now considered exaggerated.
+Tomēr pētījumi liecina, ka valoda var ietekmēt to, kam pievēršam uzmanību. | Studies suggest, however, that language can influence what we pay attention to.
+Piemēram, atstāstījuma izteiksme latviešu valodā liek runātājam apzināties informācijas avotu. | For example, the reported mood in Latvian makes the speaker aware of the source of information.
+Iespējams, ka katra valoda piedāvā mazliet atšķirīgu skatu uz pasauli. | Perhaps every language offers a slightly different view of the world.
+
+# C2 | Tulkošanas māksla | The art of translation
+Labs tulkojums nekad nav tikai vārdu pārnešana no vienas valodas otrā. | A good translation is never just the transfer of words from one language to another.
+Tulkotājam jāsaprot konteksts, ironija un kultūras zemteksts. | The translator has to understand context, irony and cultural subtext.
+Īpaši grūti ir tulkot dzeju, kurā skaņa un ritms ir tikpat svarīgi kā nozīme. | It's especially difficult to translate poetry, in which sound and rhythm are as important as meaning.
+Latviešu tautasdziesmu deminutīvus citās valodās bieži nav iespējams atveidot. | The diminutives of Latvian folk songs are often impossible to render in other languages.
+Tāpēc tiek teikts, ka tulkojums ir kā ziedu sakārtojums no cita dārza. | That's why it's said that a translation is like a flower arrangement from another garden.
+
+# C2 | Pēcpatiesības laikmets | The post-truth era
+Dzīvojam laikā, kad emocijas sabiedriskajā domā bieži sver vairāk nekā fakti. | We live in a time when emotions often weigh more than facts in public opinion.
+Algoritmi piedāvā saturu, kas apstiprina mūsu jau esošos uzskatus. | Algorithms offer content that confirms the views we already hold.
+Tādējādi veidojas informācijas burbuļi, kuros cilvēki reti sastopas ar pretējiem viedokļiem. | Thus information bubbles form in which people rarely encounter opposing views.
+Demokrātijai tas ir bīstami, jo tā balstās uz spēju vienoties par kopīgu realitāti. | This is dangerous for democracy, which relies on the ability to agree on a shared reality.
+Kritiskā domāšana kļūst nevis par izvēli, bet par pilsonisku pienākumu. | Critical thinking becomes not a choice but a civic duty.
+
+# C2 | Mazās nācijas liktenis | The fate of a small nation
+Mazas nācijas eksistence nekad nav pašsaprotama. | The existence of a small nation is never self-evident.
+Vēsture rāda, ka lielvaru intereses var vienā mirklī mainīt robežas un likteņus. | History shows that the interests of great powers can change borders and fates in an instant.
+Tieši tāpēc latviešu kultūrā tik liela nozīme ir valodai un dziesmai. | That is why language and song are so important in Latvian culture.
+Tās bija patvērums laikos, kad politiskā patstāvība bija liegta. | They were a refuge in times when political independence was denied.
+Šodien izaicinājums ir cits: saglabāt sevi, neizolējoties no pasaules. | Today the challenge is different: to preserve oneself without isolating oneself from the world.
+
+# C2 | Darba nākotne | The future of work
+Automatizācija draud aizstāt ne tikai fizisku, bet arī intelektuālu darbu. | Automation threatens to replace not only physical but also intellectual work.
+Daži ekonomisti prognozē masveida bezdarbu, citi – jaunu profesiju uzplaukumu. | Some economists predict mass unemployment, others a boom in new professions.
+Vēsture liecina, ka tehnoloģiskās revolūcijas ilgtermiņā radījušas vairāk darbavietu, nekā iznīcinājušas. | History suggests that technological revolutions have created more jobs than they destroyed in the long run.
+Tomēr pārejas periods var būt sāpīgs tiem, kuru prasmes kļūst nevajadzīgas. | Yet the transition period can be painful for those whose skills become unnecessary.
+Mūžizglītība, visticamāk, kļūs nevis par privilēģiju, bet par nepieciešamību. | Lifelong learning will most likely become not a privilege but a necessity.
+
+# C2 | Dainu poētika | The poetics of the dainas
+Latviešu tautasdziesmas jeb dainas parasti ir četrrindes ar stingru ritmu. | Latvian folk songs, or dainas, are usually quatrains with a strict rhythm.
+Tajās atspoguļojas viss cilvēka mūžs – no šūpuļa līdz kapam. | They reflect a person's whole life – from the cradle to the grave.
+Raksturīgas ir personificētas dabas parādības, piemēram, Saule, Mēness un Pērkons. | Personified natural phenomena, such as the Sun, the Moon and Thunder, are characteristic.
+Dainās gandrīz nav varoņu, toties ir daudz ikdienas darba un ģimenes attiecību. | There are hardly any heroes in the dainas, but there is much everyday work and family life.
+Pētnieki tajās saskata senās pasaules uzskata atspulgu. | Researchers see in them a reflection of an ancient worldview.
+
+# C2 | Uzticēšanās valstij | Trust in the state
+Uzticēšanās valsts institūcijām Latvijā tradicionāli ir bijusi salīdzinoši zema. | Trust in state institutions in Latvia has traditionally been relatively low.
+Sociologi to skaidro ar padomju pieredzi un deviņdesmito gadu privatizācijas skandāliem. | Sociologists explain this by the Soviet experience and the privatisation scandals of the 1990s.
+Zema uzticēšanās mazina vēlmi maksāt nodokļus un piedalīties vēlēšanās. | Low trust reduces willingness to pay taxes and vote.
+Tas savukārt vājina valsts spēju nodrošināt kvalitatīvus pakalpojumus, radot apburto loku. | This in turn weakens the state's ability to provide quality services, creating a vicious circle.
+Izraušanās no šī loka prasa gan caurspīdīgu pārvaldību, gan aktīvu pilsonisko sabiedrību. | Breaking out of this circle requires both transparent governance and an active civil society.
+
+# C2 | Laiks un steiga | Time and haste
+Mūsdienu cilvēks bieži jūtas tā, it kā laiks viņam slīdētu caur pirkstiem. | People today often feel as though time is slipping through their fingers.
+Paradoksāli, bet tehnoloģijas, kurām vajadzēja ietaupīt laiku, to tikai sadrumstalo. | Paradoxically, technologies that were supposed to save time only fragment it.
+Filozofi runā par paātrināšanās sabiedrību, kurā nespējam apstāties. | Philosophers speak of an acceleration society in which we are unable to stop.
+Atbildē rodas lēnās dzīves kustības, kas aicina apzināti palēnināt ritmu. | In response, slow living movements arise that call for consciously slowing down.
+Varbūt patiesa greznība mūsdienās nav nauda, bet brīvs, nesteidzīgs laiks. | Perhaps true luxury today is not money but free, unhurried time.
+
+# C2 | Kultūras mantojuma digitalizācija | Digitising cultural heritage
+Bibliotēkas un arhīvi visā pasaulē digitalizē savus krājumus. | Libraries and archives around the world are digitising their collections.
+Latvijā, piemēram, ir digitalizēts Krišjāņa Barona Dainu skapis. | In Latvia, for example, Krišjānis Barons's Cabinet of Folksongs has been digitised.
+Tādējādi jebkurš interesents var piekļūt materiāliem, kas agrāk bija pieejami tikai pētniekiem. | Thus anyone interested can access materials that used to be available only to researchers.
+Tomēr digitālie dati arī noveco, un to ilgtermiņa saglabāšana ir sarežģīta. | However, digital data also becomes obsolete, and preserving it long-term is complex.
+Rodas jautājums, vai nākamās paaudzes spēs nolasīt šodienas failus. | The question arises whether future generations will be able to read today's files.
+
+# C2 | Humors kā aizsardzība | Humour as defence
+Totalitāros režīmos anekdotes bieži kļuva par klusu pretestības formu. | Under totalitarian regimes jokes often became a quiet form of resistance.
+Smiekli ļāva saglabāt iekšējo brīvību pat tad, ja ārējā bija liegta. | Laughter made it possible to keep inner freedom even when outer freedom was denied.
+Latviešu humors mēdz būt sauss, ironisks un vērsts pret sevi. | Latvian humour tends to be dry, ironic and self-deprecating.
+Ārzemniekiem tas sākumā var šķist pārāk nopietns vai pat drūms. | To foreigners it may at first seem too serious or even gloomy.
+Taču tas, kurš iemācās to saprast, ir patiešām iekļuvis kultūrā. | But whoever learns to understand it has truly entered the culture.
+
+# C2 | Vientulības epidēmija | The loneliness epidemic
+Lai gan esam savstarpēji saistīti vairāk nekā jebkad, daudzi cilvēki jūtas vientuļi. | Although we are more interconnected than ever, many people feel lonely.
+Pētnieki brīdina, ka hroniska vientulība veselībai ir tikpat kaitīga kā smēķēšana. | Researchers warn that chronic loneliness is as harmful to health as smoking.
+Virtuālie kontakti nespēj pilnībā aizstāt klātienes saskarsmi. | Virtual contacts cannot fully replace face-to-face interaction.
+Dažās valstīs pat ir izveidoti ministru amati, kas atbild par vientulības mazināšanu. | In some countries ministerial posts have even been created to tackle loneliness.
+Varbūt risinājums sākas ar vienkāršu sasveicināšanos ar kaimiņu. | Perhaps the solution begins with simply greeting a neighbour.
+
+# C2 | Mīts par kluso latvieti | The myth of the quiet Latvian
+Stereotips par noslēgto un klusējošo latvieti ir dziļi iesakņojies. | The stereotype of the reserved, silent Latvian is deeply rooted.
+Tiesa, svešiniekam latvietis reti uzsmaidīs uz ielas. | True, a Latvian will rarely smile at a stranger in the street.
+Taču šī atturība nav nedraudzīgums, bet gan cieņa pret otra privāto telpu. | But this restraint is not unfriendliness but respect for the other's private space.
+Tiklīdz robeža ir pārkāpta, atklājas sirsnība un viesmīlība. | As soon as the boundary is crossed, warmth and hospitality are revealed.
+Tāpēc ārzemnieki mēdz teikt, ka draudzēties ar latvieti ir grūti, bet tas ir uz mūžu. | That's why foreigners tend to say it's hard to make friends with a Latvian, but it's for life.
+
+# C2 | Zinātnes popularizēšana | Popularising science
+Zinātnes atziņas bieži paliek akadēmisko žurnālu lappusēs, nesasniedzot plašāku sabiedrību. | Scientific findings often stay on the pages of academic journals without reaching the wider public.
+Tas rada plaisu starp pētniekiem un pārējiem iedzīvotājiem. | This creates a gap between researchers and other residents.
+Pandēmija skaidri parādīja, cik bīstama var būt neuzticēšanās zinātnei. | The pandemic clearly showed how dangerous distrust of science can be.
+Tāpēc arvien vairāk zinātnieku iesaistās podkāstos, festivālos un sociālajos tīklos. | That's why more and more scientists are getting involved in podcasts, festivals and social networks.
+Spēja vienkārši izskaidrot sarežģītas lietas kļūst par neatņemamu zinātnieka prasmi. | The ability to explain complex things simply is becoming an integral skill of a scientist.
+
+# C2 | Arhitektūra un vara | Architecture and power
+Arhitektūra nekad nav neitrāla; tā atspoguļo laikmeta vērtības un varas attiecības. | Architecture is never neutral; it reflects the values and power relations of its era.
+Staļina laika Zinātņu akadēmijas ēka Rīgā ir uzskatāms piemērs. | The Stalin-era Academy of Sciences building in Riga is a clear example.
+Rīdzinieki to ironiski dēvē par „Staļina dzimšanas dienas torti”. | Riga residents ironically call it "Stalin's birthday cake".
+Pēc neatkarības atjaunošanas diskutēja, vai šādas ēkas būtu jānojauc. | After independence was restored, there was debate about whether such buildings should be demolished.
+Tomēr tās tika saglabātas kā liecība par vēsturi, kuru nedrīkst aizmirst. | They were nevertheless preserved as testimony to a history that must not be forgotten.
+
+# C2 | Brīvības piemineklis | The Freedom Monument
+Brīvības piemineklis Rīgas centrā tika atklāts tūkstoš deviņsimt trīsdesmit piektajā gadā. | The Freedom Monument in the centre of Riga was unveiled in 1935.
+Tas tika uzcelts par tautas ziedojumiem, nevis par valsts naudu. | It was built with public donations, not state money.
+Padomju laikā pie tā bija aizliegts nolikt ziedus. | In Soviet times it was forbidden to lay flowers at it.
+Tieši tāpēc astoņdesmito gadu beigās pie pieminekļa notika pirmās atklātās protesta akcijas. | That's exactly why the first open protests took place at the monument in the late 1980s.
+Mūsdienās tā pakājē goda sardze stāv katru dienu. | Today a guard of honour stands at its foot every day.
+
+# C2 | Ētika un gēnu inženierija | Ethics and genetic engineering
+Gēnu rediģēšanas tehnoloģijas paver iespējas ārstēt iepriekš neārstējamas slimības. | Gene-editing technologies open up possibilities to treat previously incurable diseases.
+Vienlaikus tās rada nopietnus ētiskus jautājumus. | At the same time they raise serious ethical questions.
+Kur beidzas ārstēšana un sākas cilvēka „uzlabošana”? | Where does treatment end and human "enhancement" begin?
+Kritiķi brīdina, ka šādas tehnoloģijas var padziļināt sociālo nevienlīdzību. | Critics warn that such technologies may deepen social inequality.
+Sabiedrībai būs jāvienojas par robežām, pirms tehnoloģija tās pārkāps. | Society will have to agree on limits before technology crosses them.
+
+# C2 | Pilsoņa līdzdalība | Civic participation
+Demokrātija neaprobežojas ar balsošanu vēlēšanās reizi četros gados. | Democracy is not limited to voting in elections once every four years.
+Latvijā iedzīvotāji var iesniegt kolektīvos iesniegumus tiešsaistes platformā ManaBalss. | In Latvia residents can submit collective petitions on the online platform ManaBalss.
+Ja iniciatīva savāc desmit tūkstošus parakstu, to izskata Saeima. | If an initiative gathers ten thousand signatures, the Saeima considers it.
+Vairākas šādas iniciatīvas jau ir pārtapušas likumos. | Several such initiatives have already become laws.
+Tas pierāda, ka arī viena cilvēka ideja var mainīt valsti. | This proves that even one person's idea can change the country.
+
+# C2 | Laimes ekonomika | The economics of happiness
+Ilgu laiku valstu labklājību mērīja tikai ar iekšzemes kopproduktu. | For a long time the prosperity of countries was measured only by GDP.
+Tomēr pētījumi rāda, ka pēc noteikta ienākumu līmeņa laime vairs būtiski nepieaug. | However, studies show that above a certain level of income happiness no longer increases significantly.
+Daudz svarīgākas ir sociālās saites, veselība un jēgpilns darbs. | Social ties, health and meaningful work are much more important.
+Dažas valstis jau iekļauj labklājības rādītājus savā politikā. | Some countries already include well-being indicators in their policies.
+Jautājums ir, vai politiķi spēs domāt tālāk par nākamajām vēlēšanām. | The question is whether politicians will be able to think beyond the next election.
+
+# C2 | Dabas tiesības | Rights of nature
+Dažās pasaules valstīs upēm un mežiem ir piešķirts juridiskas personas statuss. | In some countries of the world rivers and forests have been granted the status of legal persons.
+Tas nozīmē, ka tos var aizstāvēt tiesā tāpat kā cilvēkus. | This means they can be defended in court just like people.
+Kritiķi to uzskata par simbolisku žestu bez reālas ietekmes. | Critics consider it a symbolic gesture with no real impact.
+Atbalstītāji savukārt norāda, ka tiesību sistēma vienmēr ir paplašinājusies. | Supporters, on the other hand, point out that the legal system has always expanded.
+Senie latvieši, kuri godāja svētās birzis, šādu ideju droši vien saprastu. | The ancient Latvians, who revered sacred groves, would probably understand such an idea.
+
+# C2 | Valodas tīrība un aizguvumi | Language purity and loanwords
+Valodnieki jau sen strīdas par to, cik daudz aizguvumu valoda var uzņemt. | Linguists have long argued about how many loanwords a language can absorb.
+Latviešu valodā ir izveidota terminoloģijas komisija, kas piedāvā vietējus ekvivalentus. | Latvian has a terminology commission that proposes native equivalents.
+Daži no tiem, piemēram, „dators” un „lidosta”, ir ieviesušies veiksmīgi. | Some of them, like "dators" (computer) and "lidosta" (airport), have caught on successfully.
+Citi jaunvārdi sabiedrībā izraisa smieklus un netiek lietoti. | Other neologisms cause laughter in society and aren't used.
+Valoda galu galā pieder runātājiem, nevis komisijām. | In the end a language belongs to its speakers, not to commissions.
+
+# C2 | Melnā humora robežas | The limits of dark humour
+Vai par traģēdijām drīkst jokot? | Is it acceptable to joke about tragedies?
+Daži uzskata, ka melnais humors palīdz pārvarēt sāpes un bailes. | Some believe dark humour helps overcome pain and fear.
+Citiem tas šķiet necienīgs pret upuriem. | To others it seems disrespectful to the victims.
+Robeža bieži ir atkarīga no tā, kas joko, par ko un kādā kontekstā. | The line often depends on who is joking, about what, and in what context.
+Iespējams, ka universālas atbildes šeit nav un nevar būt. | Perhaps there is not and cannot be a universal answer here.
+
+# C2 | Mūžizglītība | Lifelong learning
+Agrāk izglītība beidzās ar diplomu, bet mūsdienās tā turpinās visu mūžu. | In the past education ended with a diploma, but today it continues throughout life.
+Darba tirgus mainās tik strauji, ka pirms desmit gadiem apgūtās zināšanas var būt novecojušas. | The labour market is changing so fast that knowledge acquired ten years ago may be outdated.
+Tiešsaistes kursi ļauj mācīties jebkurā vecumā un jebkurā vietā. | Online courses make it possible to learn at any age and anywhere.
+Tomēr motivācija bez skolotāja un klases bieži izsīkst. | Yet motivation often fades without a teacher and a class.
+Tieši spēja mācīties patstāvīgi kļūst par vērtīgāko prasmi. | It is precisely the ability to learn independently that is becoming the most valuable skill.

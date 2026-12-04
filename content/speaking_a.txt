@@ -1,0 +1,534 @@
+# More A1–A2 speaking topics. Same format as speaking.txt.
+
+# A1 | Mana māja | My home
+? Kur tu dzīvo – mājā vai dzīvoklī? | Do you live in a house or a flat?
+? Cik istabu tev ir? | How many rooms do you have?
++ dzīvoklis | flat
++ istaba | room
++ virtuve | kitchen
++ liels / mazs | big / small
+> Es dzīvoju … | I live in …
+> Manā dzīvoklī ir … | In my flat there is …
+= Es dzīvoju dzīvoklī Rīgā. | I live in a flat in Riga.
+= Man ir divas istabas un maza virtuve. | I have two rooms and a small kitchen.
+= Mans dzīvoklis ir mazs, bet gaišs. | My flat is small but bright.
+
+# A1 | Mans darbs | My job
+? Kur tu strādā? | Where do you work?
+? Vai tev patīk tavs darbs? | Do you like your job?
++ birojs | office
++ kolēģis | colleague
++ strādāt | to work
++ interesants | interesting
+> Es strādāju … | I work …
+> Man patīk, ka … | I like that …
+= Es strādāju birojā centrā. | I work in an office in the centre.
+= Mans darbs ir interesants. | My job is interesting.
+= Man patīk mani kolēģi. | I like my colleagues.
+
+# A1 | Laikapstākļi | The weather
+? Kāds šodien ir laiks? | What's the weather like today?
+? Kāds laiks tev patīk? | What weather do you like?
++ saulains | sunny
++ līst | it's raining
++ auksti / silti | cold / warm
++ vējš | wind
+> Šodien ir … | Today it is …
+> Man patīk, kad … | I like it when …
+= Šodien ir auksti un līst. | Today it's cold and raining.
+= Man patīk, kad ir saulains. | I like it when it's sunny.
+= Es nemīlu vēju. | I don't love the wind.
+
+# A1 | Mans draugs | My friend
+? Kā sauc tavu labāko draugu? | What's your best friend's name?
+? Kāds viņš vai viņa ir? | What is he or she like?
++ labākais draugs | best friend
++ jautrs | cheerful
++ laipns | kind
++ kopā | together
+> Mana labākā draudzene ir … | My best friend is …
+> Mēs kopā … | Together we …
+= Manu labāko draugu sauc Mārtiņš. | My best friend is called Mārtiņš.
+= Viņš ir jautrs un laipns. | He is cheerful and kind.
+= Mēs kopā spēlējam futbolu. | We play football together.
+
+# A1 | Krāsas un apģērbs | Colours and clothes
+? Kāda ir tava mīļākā krāsa? | What's your favourite colour?
+? Ko tu šodien velc? | What are you wearing today?
++ krāsa | colour
++ zils / sarkans | blue / red
++ krekls | shirt
++ bikses | trousers
+> Mana mīļākā krāsa ir … | My favourite colour is …
+> Šodien man ir … | Today I have on …
+= Mana mīļākā krāsa ir zila. | My favourite colour is blue.
+= Šodien man ir balts krekls un melnas bikses. | Today I'm wearing a white shirt and black trousers.
+
+# A1 | Iepirkšanās | Shopping
+? Kur tu pērc pārtiku? | Where do you buy food?
+? Ko tu parasti pērc? | What do you usually buy?
++ veikals | shop
++ tirgus | market
++ pirkt | to buy
++ lēts / dārgs | cheap / expensive
+> Es pērku … | I buy …
+> Parasti es eju uz … | Usually I go to …
+= Es pērku pārtiku lielveikalā. | I buy food at the supermarket.
+= Parasti es pērku maizi, pienu un augļus. | Usually I buy bread, milk and fruit.
+
+# A1 | Dzīvnieki | Animals
+? Vai tev ir mājdzīvnieks? | Do you have a pet?
+? Kāds ir tavs mīļākais dzīvnieks? | What's your favourite animal?
++ suns | dog
++ kaķis | cat
++ mājdzīvnieks | pet
++ mīlīgs | cute
+> Man ir … | I have …
+> Man patīk … | I like …
+= Man ir kaķis, viņu sauc Pūka. | I have a cat, her name is Pūka.
+= Mans mīļākais dzīvnieks ir lācis. | My favourite animal is the bear.
+
+# A1 | Valodas | Languages
+? Kādas valodas tu runā? | What languages do you speak?
+? Kāpēc tu mācies latviešu valodu? | Why are you learning Latvian?
++ runāt | to speak
++ mazliet | a little
++ labi | well
++ grūts | difficult
+> Es runāju … | I speak …
+> Es mācos latviski, jo … | I learn Latvian because …
+= Es runāju angliski un mazliet latviski. | I speak English and a little Latvian.
+= Es mācos latviski, jo dzīvoju Latvijā. | I learn Latvian because I live in Latvia.
+
+# A1 | Nedēļas dienas | Days of the week
+? Kura ir tava mīļākā nedēļas diena? | What's your favourite day of the week?
+? Ko tu dari pirmdienās? | What do you do on Mondays?
++ pirmdiena | Monday
++ piektdiena | Friday
++ svētdiena | Sunday
++ brīvdiena | day off
+> Mana mīļākā diena ir … | My favourite day is …
+> Pirmdienās es … | On Mondays I …
+= Mana mīļākā diena ir piektdiena. | My favourite day is Friday.
+= Pirmdienās es strādāju un eju uz sporta zāli. | On Mondays I work and go to the gym.
+
+# A1 | Transports | Transport
+? Kā tu brauc uz darbu vai skolu? | How do you get to work or school?
+? Cik ilgi tu brauc? | How long does it take?
++ autobuss | bus
++ tramvajs | tram
++ kājām | on foot
++ minūtes | minutes
+> Es braucu ar … | I go by …
+> Tas ilgst … | It takes …
+= Es braucu ar tramvaju. | I go by tram.
+= Tas ilgst piecpadsmit minūtes. | It takes fifteen minutes.
+
+# A1 | Dzērieni | Drinks
+? Ko tu dzer no rīta? | What do you drink in the morning?
+? Vai tev garšo kafija vai tēja? | Do you like coffee or tea?
++ kafija | coffee
++ tēja | tea
++ ūdens | water
++ sula | juice
+> No rīta es dzeru … | In the morning I drink …
+> Man vairāk garšo … | I prefer …
+= No rīta es dzeru kafiju ar pienu. | In the morning I drink coffee with milk.
+= Man vairāk garšo tēja. | I prefer tea.
+
+# A1 | Ķermenis un veselība | Body and health
+? Kā tu jūties šodien? | How do you feel today?
+? Ko tu dari, kad esi slims? | What do you do when you're ill?
++ galva | head
++ sāp | hurts
++ slims | ill
++ ārsts | doctor
+> Man sāp … | My … hurts
+> Kad esmu slims, es … | When I'm ill, I …
+= Šodien es jūtos labi. | Today I feel good.
+= Kad esmu slims, es dzeru tēju un guļu. | When I'm ill, I drink tea and sleep.
+
+# A1 | Numuri un cenas | Numbers and prices
+? Cik maksā kafija tavā pilsētā? | How much does a coffee cost in your town?
+? Cik maksā biļete? | How much does a ticket cost?
++ eiro | euro
++ cik maksā | how much is
++ lēti | cheap
++ dārgi | expensive
+> Tas maksā … | It costs …
+> Manuprāt, tas ir … | I think that's …
+= Kafija maksā trīs eiro. | A coffee costs three euros.
+= Biļete maksā vienu eiro un piecdesmit centus. | A ticket costs one euro fifty.
+
+# A1 | Mana skola | My school
+? Kur tu mācījies? | Where did you go to school?
+? Kāds bija tavs mīļākais priekšmets? | What was your favourite subject?
++ skola | school
++ skolotājs | teacher
++ priekšmets | subject
++ matemātika | maths
+> Es mācījos … | I went to school in …
+> Mans mīļākais priekšmets bija … | My favourite subject was …
+= Es mācījos skolā Džakartā. | I went to school in Jakarta.
+= Mans mīļākais priekšmets bija vēsture. | My favourite subject was history.
+
+# A1 | Ģimenes svētki | Family celebrations
+? Kā tu svini dzimšanas dienu? | How do you celebrate your birthday?
+? Kad ir tava dzimšanas diena? | When is your birthday?
++ dzimšanas diena | birthday
++ kūka | cake
++ dāvana | present
++ viesi | guests
+> Mana dzimšanas diena ir … | My birthday is …
+> Es parasti … | I usually …
+= Mana dzimšanas diena ir maijā. | My birthday is in May.
+= Es parasti ēdu kūku ar ģimeni. | I usually eat cake with my family.
+
+# A1 | Mana diena vakar | My day yesterday
+? Ko tu darīji vakar? | What did you do yesterday?
+? Kur tu biji vakarā? | Where were you in the evening?
++ vakar | yesterday
++ biju | I was
++ gāju | I went
++ redzēju | I saw
+> Vakar es … | Yesterday I …
+> Vakarā es biju … | In the evening I was …
+= Vakar es strādāju līdz pieciem. | Yesterday I worked until five.
+= Vakarā es biju mājās un skatījos filmu. | In the evening I was at home and watched a film.
+
+# A1 | Mūzika | Music
+? Kāda mūzika tev patīk? | What music do you like?
+? Vai tu spēlē kādu instrumentu? | Do you play an instrument?
++ dziesma | song
++ ģitāra | guitar
++ dziedāt | to sing
++ koncerts | concert
+> Man patīk … | I like …
+> Es spēlēju … | I play …
+= Man patīk džezs un popmūzika. | I like jazz and pop music.
+= Es mazliet spēlēju ģitāru. | I play the guitar a little.
+
+# A1 | Rīts | Morning
+? Ko tu ēd brokastīs? | What do you eat for breakfast?
+? Vai tu esi „cīrulis” vai „pūce”? | Are you a morning person or a night owl?
++ brokastis | breakfast
++ agri / vēlu | early / late
++ cīrulis | early bird (lark)
++ pūce | night owl
+> Brokastīs es ēdu … | For breakfast I eat …
+> Es esmu … | I am …
+= Brokastīs es ēdu putru. | For breakfast I eat porridge.
+= Es esmu pūce, man patīk vakari. | I'm a night owl, I like evenings.
+
+# A1 | Pilsēta un lauki | Town and country
+? Vai tev vairāk patīk pilsēta vai lauki? | Do you prefer town or country?
+? Kāpēc? | Why?
++ pilsēta | town, city
++ lauki | countryside
++ kluss | quiet
++ trokšņains | noisy
+> Man vairāk patīk … | I prefer …
+> …, jo … | …, because …
+= Man vairāk patīk lauki, jo tur ir kluss. | I prefer the countryside because it's quiet there.
+= Pilsētā ir daudz trokšņa. | In the city there's a lot of noise.
+
+# A1 | Mana valsts | My country
+? No kuras valsts tu esi? | Which country are you from?
+? Kas ir skaists tavā valstī? | What's beautiful in your country?
++ valsts | country
++ galvaspilsēta | capital
++ jūra | sea
++ kalni | mountains
+> Es esmu no … | I'm from …
+> Manā valstī ir … | In my country there are …
+= Es esmu no Indonēzijas. | I'm from Indonesia.
+= Manā valstī ir daudz salu un kalnu. | In my country there are many islands and mountains.
+
+# A2 | Pagājušās brīvdienas | Last holidays
+? Kur tu biji pēdējās brīvdienās? | Where were you on your last holiday?
+? Ko tu tur darīji? | What did you do there?
++ brīvdienas | holidays
++ aizbraucu | I went (away)
++ apskatīju | I visited
++ pludmale | beach
+> Pēdējās brīvdienās es biju … | On my last holiday I was …
+> Tur es … | There I …
+= Pēdējās brīvdienās es biju Igaunijā. | On my last holiday I was in Estonia.
+= Tur es apskatīju Tallinas veco pilsētu. | There I visited Tallinn's old town.
+= Laiks bija auksts, bet skaists. | The weather was cold but beautiful.
+
+# A2 | Nākamā nedēļas nogale | Next weekend
+? Ko tu darīsi nākamajā nedēļas nogalē? | What will you do next weekend?
+? Ar ko tu satiksies? | Who will you meet?
++ darīšu | I will do
++ braukšu | I will go
++ satikšos | I will meet
++ varbūt | maybe
+> Nākamajā nedēļas nogalē es … | Next weekend I …
+> Varbūt mēs … | Maybe we …
+= Sestdien es braukšu pie draugiem uz Cēsīm. | On Saturday I'll go to friends in Cēsis.
+= Svētdien es atpūtīšos mājās. | On Sunday I'll rest at home.
+
+# A2 | Mans mīļākais ēdiens | My favourite food
+? Kāds ir tavs mīļākais ēdiens? | What's your favourite food?
+? Vai tu to vari pagatavot? | Can you cook it?
++ recepte | recipe
++ sastāvdaļas | ingredients
++ cept | to bake / fry
++ vārīt | to boil
+> Mans mīļākais ēdiens ir … | My favourite food is …
+> Lai to pagatavotu, vajag … | To make it, you need …
+= Mans mīļākais ēdiens ir nasi goreng. | My favourite food is nasi goreng.
+= Lai to pagatavotu, vajag rīsus, olas un dārzeņus. | To make it, you need rice, eggs and vegetables.
+
+# A2 | Mājas darbi | Housework
+? Kādus mājas darbus tu dari? | What housework do you do?
+? Kurš darbs tev nepatīk? | Which chore don't you like?
++ tīrīt | to clean
++ mazgāt traukus | to wash the dishes
++ gludināt | to iron
++ putekļu sūcējs | vacuum cleaner
+> Es parasti … | I usually …
+> Man nepatīk … | I don't like …
+= Es parasti gatavoju ēst un mazgāju traukus. | I usually cook and wash the dishes.
+= Man nepatīk gludināt. | I don't like ironing.
+
+# A2 | Iepirkšanās drēbēm | Shopping for clothes
+? Kur tu pērc drēbes? | Where do you buy clothes?
+? Ko tu nopirki pēdējo reizi? | What did you buy last time?
++ izmērs | size
++ pielaikot | to try on
++ atlaide | discount
++ der | fits
+> Pēdējo reizi es nopirku … | Last time I bought …
+> Tas man der / neder. | It fits / doesn't fit me.
+= Es pērku drēbes internetā. | I buy clothes online.
+= Pēdējo reizi es nopirku siltu jaku ar atlaidi. | Last time I bought a warm jacket on sale.
+
+# A2 | Mans ideālais dzīvoklis | My ideal flat
+? Kāds ir tavs ideālais dzīvoklis? | What is your ideal flat like?
+? Kur tas atrodas? | Where is it?
++ balkons | balcony
++ gaišs | bright
++ tuvu centram | close to the centre
++ skats | view
+> Mans ideālais dzīvoklis būtu … | My ideal flat would be …
+> Tajā būtu … | It would have …
+= Mans ideālais dzīvoklis būtu netālu no jūras. | My ideal flat would be near the sea.
+= Tajā būtu liels balkons un gaiša virtuve. | It would have a big balcony and a bright kitchen.
+
+# A2 | Ārsta apmeklējums | Visiting the doctor
+? Kad tu pēdējo reizi biji pie ārsta? | When were you last at the doctor's?
+? Kas tev kaitēja? | What was wrong with you?
++ pieraksts | appointment
++ temperatūra | temperature
++ zāles | medicine
++ recepte | prescription
+> Pēdējo reizi es biju pie ārsta … | Last time I was at the doctor's …
+> Man bija … | I had …
+= Pēdējo reizi es biju pie ārsta janvārī. | Last time I was at the doctor's in January.
+= Man bija augsta temperatūra un klepus. | I had a high temperature and a cough.
+
+# A2 | Svētki tavā valstī | Holidays in your country
+? Kādi ir svarīgākie svētki tavā valstī? | What are the most important holidays in your country?
+? Kā tos svin? | How are they celebrated?
++ svētki | holiday, festival
++ svinēt | to celebrate
++ tradīcija | tradition
++ ģimene | family
+> Mūsu svarīgākie svētki ir … | Our most important holiday is …
+> Tos svin ar … | It's celebrated with …
+= Mūsu svarīgākie svētki ir Lebarans. | Our most important holiday is Lebaran.
+= Visi brauc mājās pie ģimenes un ēd kopā. | Everyone goes home to their family and eats together.
+
+# A2 | Sports | Sport
+? Kādu sportu tu dari? | What sport do you do?
+? Vai tu skaties sportu televizorā? | Do you watch sport on TV?
++ skriet | to run
++ peldēt | to swim
++ komanda | team
++ spēle | game, match
+> Es nodarbojos ar … | I do …
+> Man patīk skatīties … | I like watching …
+= Es skrienu trīs reizes nedēļā. | I run three times a week.
+= Man patīk skatīties hokeju, kad spēlē Latvija. | I like watching hockey when Latvia plays.
+
+# A2 | Grāmatas un filmas | Books and films
+? Kādu grāmatu tu pēdējo reizi izlasīji? | What book did you last read?
+? Kāda ir tava mīļākā filma? | What's your favourite film?
++ grāmata | book
++ filma | film
++ stāsts | story
++ aizraujošs | exciting
+> Pēdējo reizi es izlasīju … | The last thing I read was …
+> Tā bija par … | It was about …
+= Pēdējo reizi es izlasīju detektīvromānu. | The last thing I read was a detective novel.
+= Tas bija aizraujošs, es nevarēju to nolikt. | It was gripping, I couldn't put it down.
+
+# A2 | Mans rajons | My neighbourhood
+? Kādā rajonā tu dzīvo? | Which neighbourhood do you live in?
+? Kas tur ir tuvumā? | What's nearby?
++ rajons | district
++ kaimiņi | neighbours
++ aptieka | pharmacy
++ pietura | (bus) stop
+> Es dzīvoju … rajonā. | I live in the … district.
+> Tuvumā ir … | Nearby there's …
+= Es dzīvoju Āgenskalnā. | I live in Āgenskalns.
+= Tuvumā ir tirgus, aptieka un tramvaja pietura. | Nearby there's a market, a pharmacy and a tram stop.
+
+# A2 | Telefons un internets | Phone and internet
+? Cik daudz laika tu pavadi telefonā? | How much time do you spend on your phone?
+? Kādas lietotnes tu izmanto visbiežāk? | Which apps do you use most often?
++ lietotne | app
++ ziņa | message
++ zvanīt | to call
++ internets | internet
+> Es izmantoju … | I use …
+> Visbiežāk es … | Most often I …
+= Es telefonā pavadu apmēram trīs stundas dienā. | I spend about three hours a day on my phone.
+= Visbiežāk es rakstu ziņas draugiem. | Most often I write messages to friends.
+
+# A2 | Restorānā | At a restaurant
+? Kā tu pasūti ēdienu restorānā? | How do you order food in a restaurant?
+? Kas tev garšo? | What do you like?
++ ēdienkarte | menu
++ pasūtīt | to order
++ rēķins | bill
++ dzeramnauda | tip
+> Es gribētu … | I would like …
+> Lūdzu, rēķinu! | The bill, please!
+= Es gribētu zupu un zivi, lūdzu. | I'd like soup and fish, please.
+= Vai varu maksāt ar karti? | Can I pay by card?
+
+# A2 | Ceļa jautāšana | Asking the way
+? Kā tu jautā ceļu? | How do you ask for directions?
+? Kā nokļūt līdz stacijai? | How do you get to the station?
++ pa labi | to the right
++ pa kreisi | to the left
++ taisni | straight on
++ krustojums | crossroads
+> Atvainojiet, kā nokļūt līdz …? | Excuse me, how do I get to …?
+> Ejiet taisni un tad … | Go straight and then …
+= Atvainojiet, kur ir tuvākā aptieka? | Excuse me, where's the nearest pharmacy?
+= Ejiet taisni un pie krustojuma pa labi. | Go straight on and turn right at the crossroads.
+
+# A2 | Bērnība | Childhood
+? Kur tu dzīvoji, kad biji bērns? | Where did you live as a child?
+? Ko tu mīlēji darīt? | What did you love doing?
++ bērnība | childhood
++ spēlēties | to play
++ vecvecāki | grandparents
++ dārzs | garden
+> Kad es biju bērns, es … | When I was a child, I …
+> Es mīlēju … | I loved …
+= Kad es biju bērns, es dzīvoju mazā ciematā. | When I was a child, I lived in a small village.
+= Es mīlēju spēlēties ārā ar draugiem. | I loved playing outside with friends.
+
+# A2 | Lidojums un viesnīca | Flight and hotel
+? Kā tu rezervē ceļojumu? | How do you book a trip?
+? Kas tev ir svarīgi viesnīcā? | What's important to you in a hotel?
++ rezervēt | to book
++ biļete | ticket
++ numurs | (hotel) room
++ brokastis | breakfast
+> Es rezervēju … | I book …
+> Man ir svarīgi, lai … | It's important to me that …
+= Es rezervēju biļetes internetā. | I book tickets online.
+= Man ir svarīgi, lai viesnīca būtu klusa un tīra. | It's important to me that the hotel is quiet and clean.
+
+# A2 | Mans vakars | My evening
+? Ko tu parasti dari vakarā? | What do you usually do in the evening?
+? Cikos tu ej gulēt? | What time do you go to bed?
++ vakariņas | dinner
++ atpūsties | to relax
++ seriāls | TV series
++ gulēt | to sleep
+> Vakarā es parasti … | In the evening I usually …
+> Es eju gulēt … | I go to bed at …
+= Vakarā es gatavoju vakariņas un skatos seriālu. | In the evening I cook dinner and watch a series.
+= Es eju gulēt ap vienpadsmitiem. | I go to bed around eleven.
+
+# A2 | Draugi Latvijā | Friends in Latvia
+? Vai tev ir draugi Latvijā? | Do you have friends in Latvia?
+? Kur tu viņus satiki? | Where did you meet them?
++ iepazīties | to get to know
++ satikt | to meet
++ kursi | course
++ kopā | together
+> Es iepazinos ar … | I got to know …
+> Mēs kopā … | Together we …
+= Es iepazinos ar draugiem valodas kursos. | I met my friends on a language course.
+= Mēs kopā ejam uz koncertiem. | We go to concerts together.
+
+# A2 | Gadalaiki | Seasons
+? Kurš gadalaiks tev patīk visvairāk? | Which season do you like most?
+? Ko tu dari ziemā? | What do you do in winter?
++ ziema | winter
++ pavasaris | spring
++ vasara | summer
++ rudens | autumn
+> Visvairāk man patīk … | I like … most
+> Ziemā es … | In winter I …
+= Visvairāk man patīk vasara, jo ir gaišs ilgi. | I like summer most because it stays light for a long time.
+= Ziemā es slēpoju un dzeru karstvīnu. | In winter I ski and drink mulled wine.
+
+# A2 | Nauda | Money
+? Vai tu krāj naudu? | Do you save money?
+? Kam tu tērē visvairāk? | What do you spend most on?
++ krāt | to save
++ tērēt | to spend
++ alga | salary
++ īre | rent
+> Visvairāk es tērēju … | I spend most on …
+> Es krāju naudu … | I'm saving money for …
+= Visvairāk es tērēju īrei un ēdienam. | I spend most on rent and food.
+= Es krāju naudu ceļojumam. | I'm saving money for a trip.
+
+# A2 | Plāni nākotnei | Plans for the future
+? Ko tu gribētu darīt nākamgad? | What would you like to do next year?
+? Vai tu paliksi Latvijā? | Will you stay in Latvia?
++ plāns | plan
++ sapnis | dream
++ gribētu | would like
++ palikt | to stay
+> Nākamgad es gribētu … | Next year I would like …
+> Mans sapnis ir … | My dream is …
+= Nākamgad es gribētu nokārtot valodas eksāmenu. | Next year I'd like to pass the language exam.
+= Mans sapnis ir nopirkt māju pie jūras. | My dream is to buy a house by the sea.
+
+# A2 | Mīļākā vieta | Favourite place
+? Kāda ir tava mīļākā vieta Latvijā? | What's your favourite place in Latvia?
+? Kāpēc tev tā patīk? | Why do you like it?
++ vieta | place
++ skaists | beautiful
++ mierīgs | calm
++ skats | view
+> Mana mīļākā vieta ir … | My favourite place is …
+> Tur ir … | It's … there
+= Mana mīļākā vieta ir Sigulda. | My favourite place is Sigulda.
+= Tur ir skaisti, īpaši rudenī. | It's beautiful there, especially in autumn.
+
+# A2 | Saruna ar kaimiņu | Talking to a neighbour
+? Vai tu runā ar saviem kaimiņiem? | Do you talk to your neighbours?
+? Par ko jūs runājat? | What do you talk about?
++ kaimiņš | neighbour
++ sasveicināties | to greet
++ palīdzēt | to help
++ laipns | friendly
+> Mani kaimiņi ir … | My neighbours are …
+> Mēs runājam par … | We talk about …
+= Mani kaimiņi ir ļoti laipni. | My neighbours are very friendly.
+= Mēs parasti runājam par laiku. | We usually talk about the weather.
+
+# A2 | Rīga | Riga
+? Kas tev patīk Rīgā? | What do you like in Riga?
+? Ko tu ieteiktu apskatīt tūristiem? | What would you recommend tourists to see?
++ Vecrīga | Old Riga
++ Daugava | the Daugava (river)
++ tornis | tower
++ ieteikt | to recommend
+> Rīgā man patīk … | In Riga I like …
+> Es ieteiktu … | I would recommend …
+= Rīgā man patīk vecās ielas un parki. | In Riga I like the old streets and the parks.
+= Es ieteiktu uzkāpt Pētera baznīcas tornī. | I'd recommend climbing the tower of St Peter's Church.
