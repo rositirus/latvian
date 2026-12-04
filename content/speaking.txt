@@ -1,0 +1,254 @@
+# Speaking topics (Speaking tab). "# Level | Latvian topic | English", then:
+# "? question | English", "+ word | English", "> sentence starter | English", "= sample answer sentence | English"
+
+# A1–A2 | Iepazīstini ar sevi | Introduce yourself
+? Kā tevi sauc? | What's your name?
+? No kurienes tu esi, un kur tu dzīvo? | Where are you from and where do you live?
+? Ko tu dari? Kur tu strādā? | What do you do? Where do you work?
++ mani sauc | my name is
++ es esmu no | I am from
++ es dzīvoju | I live
++ es strādāju par | I work as
++ precējies / precējusies | married (m / f)
++ hobijs | hobby
++ gadu vecs | years old
+> Mani sauc … un es esmu no … | My name is … and I am from …
+> Es strādāju par … | I work as …
+> Man patīk … | I like …
+= Mani sauc Ana, un es esmu no Brazīlijas. | My name is Ana and I'm from Brazil.
+= Man ir trīsdesmit gadu, un Rīgā es dzīvoju vienu gadu. | I'm thirty and I've lived in Riga for a year.
+= Es strādāju par dizaineri, un mans hobijs ir joga. | I work as a designer and my hobby is yoga.
+
+# A1–A2 | Mana ģimene | My family
+? Cik liela ir tava ģimene? | How big is your family?
+? Vai tev ir brāļi vai māsas? | Do you have brothers or sisters?
+? Kur dzīvo tavi vecāki? | Where do your parents live?
++ vecāki | parents
++ brālis / māsa | brother / sister
++ vīrs / sieva | husband / wife
++ bērni | children
++ vecāks / jaunāks | older / younger
++ dzīvo | lives
+> Man ir … | I have …
+> Mans brālis ir … | My brother is …
+> Mani vecāki dzīvo … | My parents live …
+= Man ir neliela ģimene. | I have a small family.
+= Man ir viens brālis, viņš ir jaunāks par mani. | I have one brother, he's younger than me.
+= Mani vecāki dzīvo Indonēzijā, bet mēs bieži runājam pa telefonu. | My parents live in Indonesia, but we often talk on the phone.
+
+# A1–A2 | Mana diena | My day
+? Cikos tu ceļies? | What time do you get up?
+? Ko tu dari no rīta un vakarā? | What do you do in the morning and the evening?
+? Kā tu brauc uz darbu? | How do you get to work?
++ celties | to get up
++ brokastot | to have breakfast
++ braukt ar autobusu | to go by bus
++ strādāt | to work
++ vakariņas | dinner
++ iet gulēt | to go to bed
+> No rīta es … | In the morning I …
+> Pēc darba es … | After work I …
+> Es parasti … | I usually …
+= Es ceļos septiņos un brokastoju. | I get up at seven and have breakfast.
+= Uz darbu es braucu ar tramvaju. | I go to work by tram.
+= Vakarā es gatavoju vakariņas un mazliet lasu. | In the evening I cook dinner and read a little.
+
+# A1–A2 | Ēdiens | Food
+? Kas tev garšo? | What do you like to eat?
+? Vai tu labprāt gatavo? | Do you like cooking?
+? Kāds ir tavs mīļākais latviešu ēdiens? | What's your favourite Latvian dish?
++ man garšo | I like (food)
++ man negaršo | I don't like (food)
++ gatavot | to cook
++ rupjmaize | rye bread
++ pelēkie zirņi | grey peas
++ zupa | soup
+> Man ļoti garšo … | I really like …
+> Mans mīļākais ēdiens ir … | My favourite food is …
+= Man ļoti garšo rupjmaize. | I really like rye bread.
+= Es gatavoju gandrīz katru dienu. | I cook almost every day.
+= Mans mīļākais latviešu ēdiens ir aukstā zupa vasarā. | My favourite Latvian dish is cold soup in summer.
+
+# A1–A2 | Brīvais laiks | Free time
+? Ko tu dari brīvajā laikā? | What do you do in your free time?
+? Vai tu sporto? | Do you do sport?
+? Ko tu darīji pagājušajā nedēļas nogalē? | What did you do last weekend?
++ staigāt | to walk
++ peldēt | to swim
++ lasīt | to read
++ skatīties filmas | to watch films
++ satikt draugus | to meet friends
++ nedēļas nogale | weekend
+> Brīvajā laikā es … | In my free time I …
+> Nedēļas nogalē es … | At the weekend I …
+= Brīvajā laikā es staigāju pa mežu. | In my free time I walk in the forest.
+= Divas reizes nedēļā es eju peldēt. | I go swimming twice a week.
+= Pagājušajā nedēļas nogalē es biju Jūrmalā ar draugiem. | Last weekend I was in Jūrmala with friends.
+
+# A1–A2 | Mana pilsēta | My town
+? Kur tu dzīvo? | Where do you live?
+? Kas tev patīk tavā pilsētā? | What do you like about your town?
+? Kas tur ir? | What is there?
++ centrs | centre
++ parks | park
++ veikals | shop
++ kluss / trokšņains | quiet / noisy
++ skaists | beautiful
++ tuvu / tālu | near / far
+> Es dzīvoju … | I live …
+> Manā pilsētā ir … | In my town there is …
+= Es dzīvoju Rīgā, netālu no centra. | I live in Riga, not far from the centre.
+= Netālu ir liels parks un tirgus. | Nearby there's a big park and a market.
+= Man patīk, ka pilsēta ir zaļa un ne pārāk trokšņaina. | I like that the town is green and not too noisy.
+
+# B1–B2 | Dzīve Latvijā | Life in Latvia
+? Kāpēc tu pārcēlies uz Latviju? | Why did you move to Latvia?
+? Kas tev šeit patīk, un kas ir grūti? | What do you like here and what is hard?
+? Kā tu mācies latviešu valodu? | How do you learn Latvian?
++ pārcelties | to move
++ pierast | to get used to
++ grūtības | difficulties
++ priekšrocības | advantages
++ ziema | winter
++ daba | nature
+> Es pārcēlos uz Latviju, jo … | I moved to Latvia because …
+> Man patīk, ka … | I like that …
+> Visgrūtāk man ir … | The hardest thing for me is …
+= Es pārcēlos uz Latviju darba dēļ. | I moved to Latvia for work.
+= Man patīk, ka šeit ir daudz dabas un tīrs gaiss. | I like that there's a lot of nature and clean air here.
+= Visgrūtāk man bija pierast pie garajām, tumšajām ziemām. | The hardest thing for me was getting used to the long, dark winters.
+
+# B1–B2 | Darbs un karjera | Work and career
+? Kāds ir tavs darbs? | What's your job?
+? Kas tev patīk tavā darbā? | What do you like about your job?
+? Ko tu gribētu darīt pēc pieciem gadiem? | What would you like to do in five years?
++ pienākumi | duties
++ kolēģi | colleagues
++ alga | salary
++ pieredze | experience
++ attīstīties | to develop
++ attālināti | remotely
+> Mans darbs ir saistīts ar … | My job is related to …
+> Pēc pieciem gadiem es gribētu … | In five years I would like …
+= Mans darbs ir saistīts ar mārketingu. | My job is related to marketing.
+= Man patīk, ka es varu strādāt attālināti. | I like that I can work remotely.
+= Pēc pieciem gadiem es gribētu vadīt savu komandu. | In five years I'd like to lead my own team.
+
+# B1–B2 | Ceļošana | Travel
+? Kur tu biji pēdējā ceļojumā? | Where were you on your last trip?
+? Vai tu dod priekšroku jūrai vai kalniem? | Do you prefer the sea or the mountains?
+? Kur tu gribētu aizbraukt? | Where would you like to go?
++ ceļojums | trip
++ lidot | to fly
++ naktsmītne | accommodation
++ apskates vietas | sights
++ dot priekšroku | to prefer
++ piedzīvojums | adventure
+> Pagājušajā gadā es biju … | Last year I was in …
+> Es dodu priekšroku … | I prefer …
+> Es labprāt aizbrauktu uz … | I'd love to go to …
+= Pagājušajā vasarā es biju Lietuvā. | Last summer I was in Lithuania.
+= Es dodu priekšroku jūrai, jo man patīk peldēt. | I prefer the sea because I like swimming.
+= Es labprāt aizbrauktu uz Islandi. | I'd love to go to Iceland.
+
+# B1–B2 | Veselīgs dzīvesveids | A healthy lifestyle
+? Ko tu dari, lai būtu vesels? | What do you do to stay healthy?
+? Vai tev ir pietiekami daudz miega? | Do you get enough sleep?
+? Kas tev palīdz atpūsties? | What helps you relax?
++ veselība | health
++ kustības | exercise, movement
++ uzturs | diet
++ stress | stress
++ miegs | sleep
++ pirts | sauna
+> Lai būtu vesels, es … | To stay healthy, I …
+> Man palīdz … | … helps me
+= Es cenšos katru dienu daudz staigāt. | I try to walk a lot every day.
+= Man palīdz atpūsties pirts un daba. | The sauna and nature help me relax.
+= Diemžēl man ne vienmēr pietiek miega. | Unfortunately I don't always get enough sleep.
+
+# B1–B2 | Tehnoloģijas | Technology
+? Cik daudz laika tu pavadi telefonā? | How much time do you spend on your phone?
+? Vai sociālie tīkli ir vairāk labi vai slikti? | Are social networks more good or bad?
++ sociālie tīkli | social networks
++ lietotne | app
++ atkarība | addiction
++ ērti | convenient
++ privātums | privacy
+> Manuprāt, … | In my opinion …
+> No vienas puses …, no otras puses … | On the one hand …, on the other …
+= Manuprāt, sociālie tīkli palīdz uzturēt kontaktus. | In my opinion, social networks help keep in touch.
+= No otras puses, tie bieži rada stresu. | On the other hand, they often cause stress.
+= Es cenšos vakaros nelietot telefonu. | I try not to use my phone in the evenings.
+
+# C1–C2 | Valoda un integrācija | Language and integration
+? Vai valodas zināšanām jābūt obligātām, lai saņemtu pilsonību? | Should language skills be compulsory to get citizenship?
+? Kā sabiedrība var palīdzēt imigrantiem integrēties? | How can society help immigrants integrate?
++ integrācija | integration
++ pilsonība | citizenship
++ valsts valoda | state language
++ sabiedrība | society
++ līdzdalība | participation
++ šķērslis | obstacle
+> Es uzskatu, ka … | I believe that …
+> Jāņem vērā, ka … | One has to take into account that …
+> Tomēr nevar noliegt, ka … | However, it can't be denied that …
+= Es uzskatu, ka valoda ir integrācijas pamats. | I believe language is the basis of integration.
+= Tomēr jāņem vērā, ka pieaugušajiem valodu apgūt ir grūtāk. | However, one has to take into account that it's harder for adults to learn a language.
+= Tāpēc valstij vajadzētu piedāvāt bezmaksas kursus. | That's why the state should offer free courses.
+
+# C1–C2 | Pilsēta vai lauki | City or countryside
+? Kur ir labāk dzīvot – pilsētā vai laukos? | Where is it better to live – in the city or the countryside?
+? Kāpēc jaunieši pamet laukus? | Why do young people leave the countryside?
++ urbanizācija | urbanisation
++ infrastruktūra | infrastructure
++ darba iespējas | job opportunities
++ dzīves kvalitāte | quality of life
++ iztukšoties | to become depopulated
+> Salīdzinājumā ar … | Compared with …
+> Galvenais iemesls ir … | The main reason is …
+= Salīdzinājumā ar pilsētu laukos dzīve ir mierīgāka. | Compared with the city, life in the countryside is calmer.
+= Galvenais iemesls, kāpēc jaunieši aizbrauc, ir darba iespēju trūkums. | The main reason young people leave is the lack of job opportunities.
+= Attālinātais darbs varētu šo tendenci mainīt. | Remote work could change this trend.
+
+# C1–C2 | Klimats un vide | Climate and environment
+? Kas katram cilvēkam būtu jādara vides labā? | What should each person do for the environment?
+? Vai atbildība ir indivīdiem vai valstij? | Is responsibility on individuals or the state?
++ vide | environment
++ atkritumu šķirošana | waste sorting
++ ilgtspējīgs | sustainable
++ emisijas | emissions
++ atbildība | responsibility
+> Manuprāt, galvenā atbildība gulstas uz … | In my view, the main responsibility lies with …
+> Turklāt … | Moreover …
+= Manuprāt, galvenā atbildība gulstas uz lielajiem uzņēmumiem. | In my view, the main responsibility lies with big companies.
+= Turklāt katrs var šķirot atkritumus un mazāk braukt ar auto. | Moreover, everyone can sort waste and drive less.
+= Tikai kopīgi mēs varam kaut ko mainīt. | Only together can we change something.
+
+# C1–C2 | Mākslīgais intelekts | Artificial intelligence
+? Vai mākslīgais intelekts atvieglos vai apdraudēs darbu? | Will AI make work easier or threaten it?
+? Kādas profesijas mainīsies visvairāk? | Which professions will change the most?
++ mākslīgais intelekts | artificial intelligence
++ automatizācija | automation
++ ētika | ethics
++ aizstāt | to replace
++ prasmes | skills
+> Ir pamats uzskatīt, ka … | There is reason to believe that …
+> Līdz ar to … | Consequently …
+= Ir pamats uzskatīt, ka MI aizstās daļu rutīnas darbu. | There is reason to believe AI will replace some routine jobs.
+= Līdz ar to cilvēkiem būs jāapgūst jaunas prasmes. | Consequently people will have to learn new skills.
+= Tomēr radošums un empātija joprojām paliks cilvēku ziņā. | Still, creativity and empathy will remain in human hands.
+
+# C1–C2 | Tradīcijas mūsdienās | Traditions today
+? Vai tradīcijas mūsdienās vēl ir svarīgas? | Are traditions still important today?
+? Kuras latviešu tradīcijas tev šķiet interesantākās? | Which Latvian traditions do you find most interesting?
++ mantojums | heritage
++ saglabāt | to preserve
++ paaudze | generation
++ svinēt | to celebrate
++ identitāte | identity
+> Man šķiet, ka … | It seems to me that …
+> Jo …, jo … | The more …, the more …
+= Man šķiet, ka tradīcijas palīdz saglabāt identitāti. | It seems to me that traditions help preserve identity.
+= Visinteresantākie man šķiet Jāņi un Dziesmu svētki. | I find Midsummer and the Song Festival the most interesting.
+= Jo globālāka kļūst pasaule, jo svarīgākas kļūst saknes. | The more global the world becomes, the more important roots become.

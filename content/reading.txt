@@ -1,0 +1,179 @@
+# Reading texts (Reading tab). "# Level | Latvian title | English title", then "Latvian sentence | English" lines. A line "--" starts a new paragraph.
+
+# A1–A2 | Mana diena | My day
+Mani sauc Laura, un es dzīvoju Rīgā. | My name is Laura and I live in Riga.
+Katru rītu es ceļos septiņos. | Every morning I get up at seven.
+Vispirms es dzeru kafiju un ēdu maizi ar sieru. | First I drink coffee and eat bread with cheese.
+Tad es braucu uz darbu ar tramvaju. | Then I go to work by tram.
+--
+Es strādāju mazā grāmatnīcā centrā. | I work in a small bookshop in the centre.
+Man patīk mans darbs, jo es mīlu grāmatas. | I like my job because I love books.
+Pusdienās es eju uz parku. | At lunchtime I go to the park.
+--
+Vakarā es bieži gatavoju vakariņas ar draugu. | In the evening I often cook dinner with my boyfriend.
+Pēc tam mēs skatāmies filmu vai lasām. | After that we watch a film or read.
+Vienpadsmitos es eju gulēt. Ar labu nakti! | At eleven I go to bed. Good night!
+
+# A1–A2 | Tirgū | At the market
+Šodien ir sestdiena, un Jānis iet uz Centrāltirgu. | Today is Saturday and Jānis is going to the Central Market.
+Viņam ir saraksts: piens, olas, gurķi, maize un āboli. | He has a list: milk, eggs, cucumbers, bread and apples.
+Tirgus nav tālu, tikai desmit minūtes kājām. | The market isn't far, only ten minutes on foot.
+--
+Tirgū ir daudz cilvēku. | There are lots of people at the market.
+Jānis pērk kilogramu ābolu un divus gurķus. | Jānis buys a kilo of apples and two cucumbers.
+Bet kur ir piens? Viņš jautā pārdevējai. | But where is the milk? He asks a saleswoman.
+„Piens ir otrā paviljonā”, viņa saka. | "Milk is in the second pavilion," she says.
+--
+Viss kopā maksā divpadsmit eiro. | Everything together costs twelve euros.
+Jānis maksā ar karti un iet mājās. | Jānis pays by card and goes home.
+
+# A1–A2 | Mana ģimene | My family
+Mana ģimene nav ļoti liela. | My family isn't very big.
+Man ir viena māsa, bet nav brāļa. | I have one sister but no brother.
+Manu māsu sauc Ilze, un viņa ir divus gadus vecāka par mani. | My sister is called Ilze and she is two years older than me.
+Viņa studē medicīnu Tartu. | She studies medicine in Tartu.
+--
+Mans tēvs ir skolotājs, un mana māte strādā slimnīcā. | My father is a teacher and my mother works in a hospital.
+Mani vecvecāki dzīvo laukos, un viņiem ir liels dārzs. | My grandparents live in the countryside and have a big garden.
+Vasarā mēs visi braucam pie viņiem. | In summer we all go to visit them.
+
+# A1–A2 | Ziema Latvijā | Winter in Latvia
+Ziemā Latvijā ir auksti un tumši. | In winter it's cold and dark in Latvia.
+Jau četros pēcpusdienā ir tumsa. | It's already dark at four in the afternoon.
+Dažreiz snieg, un viss ir balts. | Sometimes it snows and everything is white.
+Tad bērni taisa sniegavīru. | Then the children make a snowman.
+--
+Es labprāt dzeru karstu tēju ar medu. | I like drinking hot tea with honey.
+Decembrī es bieži eju uz Ziemassvētku tirdziņu Doma laukumā. | In December I often go to the Christmas market in Dome Square.
+
+# A1–A2 | Jauns dzīvoklis | A new flat
+Mans dzīvoklis ir mazs, bet mājīgs. | My flat is small but cosy.
+Tajā ir divas istabas, virtuve un vannas istaba. | It has two rooms, a kitchen and a bathroom.
+Dzīvojamā istaba ir gaiša, un tai ir balkons. | The living room is bright and has a balcony.
+Uz balkona man ir daudz puķu. | I have lots of flowers on the balcony.
+--
+Virtuve ir ļoti maza, bet es tomēr labprāt gatavoju. | The kitchen is very small, but I still like cooking.
+Īre nav pārāk dārga. Es esmu apmierināta. | The rent isn't too expensive. I'm happy.
+
+# A1–A2 | Kafejnīcā | At the café
+Anna un Pēteris sēž kafejnīcā Vecrīgā. | Anna and Pēteris are sitting in a café in Old Riga.
+Viesmīle pienāk un jautā: „Ko jūs vēlaties?” | The waitress comes over and asks: "What would you like?"
+Anna pasūta kapučīno un gabaliņu ābolu kūkas. | Anna orders a cappuccino and a piece of apple cake.
+Pēteris grib tikai tēju ar citronu. | Pēteris only wants tea with lemon.
+--
+Kūka ir ļoti garšīga. | The cake is very tasty.
+Beigās Pēteris samaksā. Kopā ir deviņi eiro. | At the end Pēteris pays. It comes to nine euros.
+
+# B1–B2 | Pārcelšanās uz Rīgu | Moving to Riga
+Pirms diviem gadiem es pārcēlos uz Rīgu darba dēļ. | Two years ago I moved to Riga for work.
+Sākumā viss likās svešs: valoda, cilvēki, pat laikapstākļi. | At first everything seemed strange: the language, the people, even the weather.
+Latvieši sākumā šķita mazliet kautrīgi, taču vēlāk es sapratu, ka viņi ir ļoti draudzīgi. | At first Latvians seemed a little shy, but later I realised they are very friendly.
+--
+Visgrūtāk bija atrast dzīvokli. | The hardest thing was finding a flat.
+Es apskatīju vismaz desmit dzīvokļus, pirms atradu piemērotu. | I looked at at least ten flats before I found a suitable one.
+Tad man bija jādeklarē dzīvesvieta un jāatver bankas konts. | Then I had to register my address and open a bank account.
+--
+Tagad es mācos latviešu valodu divas reizes nedēļā. | Now I study Latvian twice a week.
+Kad es kaut ko pasaku latviski, cilvēki vienmēr priecājas. | When I say something in Latvian, people are always pleased.
+Es vēl daudz kļūdos, bet tas nekas. | I still make a lot of mistakes, but that's OK.
+
+# B1–B2 | Jāņi | Midsummer
+Jāņi ir vieni no svarīgākajiem svētkiem Latvijā. | Jāņi is one of the most important holidays in Latvia.
+Tos svin naktī no divdesmit trešā uz divdesmit ceturto jūniju. | It is celebrated on the night from the 23rd to the 24th of June.
+Pilsētas kļūst tukšas, jo gandrīz visi brauc uz laukiem. | The cities become empty because almost everyone goes to the countryside.
+--
+Sievietes pin vainagus no puķēm, bet vīrieši – no ozola lapām. | Women weave wreaths of flowers, and men of oak leaves.
+Cilvēki dzied līgo dziesmas, ēd ķimeņu sieru un dzer alu. | People sing līgo songs, eat caraway cheese and drink beer.
+Visu nakti deg ugunskurs, un jāgaida saullēkts. | A bonfire burns all night, and you have to wait for the sunrise.
+--
+Saka, ka tas, kurš Jāņu naktī guļ, visu gadu būšot miegains. | They say that whoever sleeps on Midsummer night will be sleepy all year.
+
+# B1–B2 | Mežā | In the forest
+Gandrīz pusi Latvijas klāj meži. | Almost half of Latvia is covered by forest.
+Rudenī daudzi latvieši dodas mežā sēņot. | In autumn many Latvians go to the forest to pick mushrooms.
+Tas ir gandrīz nacionāls hobijs. | It's almost a national hobby.
+--
+Labākās vietas katrs tur noslēpumā, pat no draugiem. | Everyone keeps the best spots secret, even from friends.
+Iesācējiem gan jābūt uzmanīgiem, jo dažas sēnes ir indīgas. | Beginners have to be careful, though, because some mushrooms are poisonous.
+Ja neesi drošs, labāk sēni neņem. | If you're not sure, it's better not to take the mushroom.
+--
+Vasarā mežā var lasīt mellenes un brūklenes. | In summer you can pick blueberries and lingonberries in the forest.
+Pēc garas pastaigas nekas negaršo labāk par tēju no termosa. | After a long walk nothing tastes better than tea from a thermos.
+
+# B1–B2 | Pie ārsta | At the doctor's
+Jau trīs dienas man sāp kakls un ir temperatūra. | For three days I've had a sore throat and a temperature.
+No rīta es piezvanīju savam ģimenes ārstam. | In the morning I called my family doctor.
+Pieraksts bija tikai pēcpusdienā, tāpēc man bija jāgaida. | The appointment was only in the afternoon, so I had to wait.
+--
+Ārste mani apskatīja un teica, ka tā ir angīna. | The doctor examined me and said it was tonsillitis.
+Viņa izrakstīja recepti antibiotikām un ieteica dzert daudz šķidruma. | She wrote a prescription for antibiotics and advised drinking lots of fluids.
+Es saņēmu arī darbnespējas lapu uz piecām dienām. | I also got a sick note for five days.
+--
+Ja pēc nedēļas nebūšot labāk, man esot jānāk vēlreiz. | If I'm not better in a week, I'm supposed to come back.
+
+# B1–B2 | Darba intervija | A job interview
+Vakar man bija darba intervija kādā IT uzņēmumā. | Yesterday I had a job interview at an IT company.
+Es ļoti uztraucos, jo intervija notika latviski. | I was very nervous because the interview was in Latvian.
+Mani jautāja par pieredzi, stiprajām pusēm un algas gaidām. | They asked me about my experience, strengths and salary expectations.
+--
+Es centos runāt mierīgi un skaidri. | I tried to speak calmly and clearly.
+Kad nesapratu kādu jautājumu, es palūdzu to atkārtot. | When I didn't understand a question, I asked them to repeat it.
+Beigās vadītāja teica, ka atbildi sniegs nākamnedēļ. | At the end the manager said they would give an answer next week.
+--
+Lai kā arī beigtos, es esmu lepns, ka visu izturēju latviski. | However it ends, I'm proud that I got through it all in Latvian.
+
+# B1–B2 | Rīgas Vecpilsēta | Riga Old Town
+Rīga tika dibināta tūkstoš divsimt pirmajā gadā. | Riga was founded in the year 1201.
+Vecpilsēta ir iekļauta UNESCO Pasaules mantojuma sarakstā. | The Old Town is on the UNESCO World Heritage list.
+Šauras bruģētas ielas ved uz Doma baznīcu un Pētera baznīcu. | Narrow cobbled streets lead to the Dome Cathedral and St Peter's Church.
+--
+No Pētera baznīcas torņa paveras skats uz visu pilsētu. | From the tower of St Peter's Church there's a view of the whole city.
+Netālu atrodas arī Melngalvju nams, kas tika atjaunots pēc kara. | Nearby is the House of the Blackheads, which was rebuilt after the war.
+Vakaros Vecrīgā ir daudz tūristu, bet agri no rīta tur ir kluss un mierīgs. | In the evenings Old Riga is full of tourists, but early in the morning it's quiet and calm.
+
+# C1–C2 | Valoda kā identitāte | Language as identity
+Latviešu valoda ir viena no divām dzīvajām baltu valodām. | Latvian is one of the two living Baltic languages.
+To runā aptuveni pusotrs miljons cilvēku, tāpēc tās saglabāšana ir valsts prioritāte. | About one and a half million people speak it, so preserving it is a national priority.
+Padomju laikā valodas statuss bija apdraudēts, un daudzās jomās dominēja krievu valoda. | In the Soviet period the status of the language was threatened, and Russian dominated in many areas.
+--
+Pēc neatkarības atjaunošanas latviešu valoda kļuva par vienīgo valsts valodu. | After independence was restored, Latvian became the only state language.
+Mūsdienās daudzi jaunieši brīvi runā angliski, tomēr tas rada jaunus izaicinājumus. | Today many young people speak English fluently, yet this creates new challenges.
+Valodnieki uzsver, ka valodu var saglabāt tikai tad, ja to aktīvi lieto ikdienā. | Linguists stress that a language can only be preserved if it is actively used in everyday life.
+--
+Tāpēc katrs ārzemnieks, kurš mācās latviski, sniedz nelielu, bet nozīmīgu ieguldījumu. | That's why every foreigner who learns Latvian makes a small but meaningful contribution.
+
+# C1–C2 | Dziesmu svētki | The Song Festival
+Vispārējie latviešu Dziesmu un deju svētki pirmo reizi notika tūkstoš astoņsimt septiņdesmit trešajā gadā. | The Latvian Song and Dance Festival was first held in 1873.
+Kopš tā laika tie ir kļuvuši par nācijas vienotības simbolu. | Since then it has become a symbol of the nation's unity.
+Svētkos piedalās desmitiem tūkstošu dziedātāju un dejotāju no visas valsts. | Tens of thousands of singers and dancers from all over the country take part.
+--
+Noslēguma koncerts Mežaparka Lielajā estrādē ilgst līdz pat rītausmai. | The closing concert at the Mežaparks Great Bandstand lasts until dawn.
+Daudzi atzīst, ka, dziedot kopā ar tūkstošiem citu, viņi izjūt kaut ko neaprakstāmu. | Many admit that, singing together with thousands of others, they feel something indescribable.
+Dziesmu svētku tradīcija ir iekļauta UNESCO Nemateriālā kultūras mantojuma sarakstā. | The Song Festival tradition is on the UNESCO list of Intangible Cultural Heritage.
+
+# C1–C2 | Dziesmotā revolūcija | The Singing Revolution
+Astoņdesmito gadu beigās Baltijas valstīs sākās kustība, ko vēlāk nosauca par Dziesmoto revolūciju. | In the late 1980s a movement began in the Baltic states that was later called the Singing Revolution.
+Tūkstoš deviņsimt astoņdesmit devītā gada augustā aptuveni divi miljoni cilvēku sadevās rokās, izveidojot Baltijas ceļu. | In August 1989 about two million people joined hands, forming the Baltic Way.
+Dzīvā ķēde stiepās no Tallinas caur Rīgu līdz Viļņai. | The human chain stretched from Tallinn through Riga to Vilnius.
+--
+Tūkstoš deviņsimt deviņdesmit pirmā gada janvārī rīdzinieki būvēja barikādes, lai aizsargātu svarīgākās ēkas. | In January 1991 Riga residents built barricades to protect the most important buildings.
+Neskatoties uz upuriem, pretošanās palika nevardarbīga. | Despite the casualties, the resistance remained non-violent.
+Tā paša gada augustā Latvija atguva neatkarību. | In August of the same year Latvia regained its independence.
+
+# C1–C2 | Darbs no mājām | Working from home
+Pēdējos gados attālinātais darbs ir kļuvis par ierastu praksi daudzos uzņēmumos. | In recent years remote work has become common practice in many companies.
+Darbinieki novērtē elastīgo grafiku un to, ka nav jātērē laiks ceļā. | Employees value the flexible schedule and not having to spend time commuting.
+Savukārt darba devēji bieži uztraucas par komandas saliedētību un uzņēmuma kultūru. | Employers, in turn, often worry about team cohesion and company culture.
+--
+Pētījumi liecina, ka produktivitāte nav samazinājusies, tomēr pieaugusi ir izolētības sajūta. | Studies show that productivity hasn't fallen, but the feeling of isolation has grown.
+Tāpēc arvien vairāk uzņēmumu izvēlas hibrīdmodeli, apvienojot abu pieeju priekšrocības. | That's why more and more companies choose a hybrid model, combining the advantages of both approaches.
+Jautājums vairs nav, vai strādāt attālināti, bet gan kā to darīt gudri. | The question is no longer whether to work remotely, but how to do it wisely.
+
+# C1–C2 | Latvijas daba un klimats | Latvia's nature and climate
+Latvijas ainava ir līdzena, ar daudziem ezeriem, upēm un purviem. | Latvia's landscape is flat, with many lakes, rivers and bogs.
+Augstākais punkts, Gaiziņkalns, sasniedz tikai trīssimt divpadsmit metrus virs jūras līmeņa. | The highest point, Gaiziņkalns, reaches only 312 metres above sea level.
+Gandrīz piecsimt kilometru garā piekraste ir pārsvarā smilšaina un neapbūvēta. | The almost 500-kilometre coastline is mostly sandy and undeveloped.
+--
+Klimata pārmaiņu dēļ ziemas kļūst arvien siltākas un mazāk sniegotas. | Because of climate change, winters are getting warmer and less snowy.
+Zinātnieki brīdina, ka tas var ietekmēt gan lauksaimniecību, gan mežu ekosistēmas. | Scientists warn that this may affect both agriculture and forest ecosystems.
+Tomēr daba joprojām ir viena no Latvijas lielākajām vērtībām. | Nevertheless, nature remains one of Latvia's greatest assets.

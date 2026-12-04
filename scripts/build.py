@@ -56,25 +56,102 @@ def parse(path=ROOT / "content" / "curriculum.txt"):
     return modules
 
 
-def items(modules):
+LEVELS = ["A1–A2", "B1–B2", "C1–C2"]
+
+
+def parse_reading(path=ROOT / "content" / "reading.txt"):
+    out = []
+    for raw in path.read_text(encoding="utf-8").splitlines():
+        line = raw.strip()
+        if not line:
+            continue
+        if line.startswith("# "):
+            p = [x.strip() for x in line[2:].split("|")]
+            if len(p) == 3 and p[0] in LEVELS:
+                out.append({"l": p[0], "t": p[1], "e": p[2], "p": []})
+            continue
+        if line == "--":
+            out[-1]["p"].append(None)
+            continue
+        lv, en = [x.strip() for x in line.split("|", 1)]
+        out[-1]["p"].append([lv, en])
+    out.sort(key=lambda r: LEVELS.index(r["l"]))
+    return out
+
+
+def parse_speaking(path=ROOT / "content" / "speaking.txt"):
+    out = []
+    for raw in path.read_text(encoding="utf-8").splitlines():
+        line = raw.strip()
+        if not line:
+            continue
+        if line.startswith("# "):
+            p = [x.strip() for x in line[2:].split("|")]
+            if len(p) == 3 and p[0] in LEVELS:
+                out.append({"l": p[0], "t": p[1], "e": p[2], "q": [], "v": [], "st": [], "a": []})
+            continue
+        if line[0] not in "?+>=":
+            continue
+        lv, _, en = line[1:].partition("|")
+        out[-1][{"?": "q", "+": "v", ">": "st", "=": "a"}[line[0]]].append([lv.strip(), en.strip()])
+    out.sort(key=lambda r: LEVELS.index(r["l"]))
+    return out
+
+
+WORD_RE = re.compile(r"[A-Za-zĀČĒĢĪĶĻŅŠŪŽāčēģīķļņšūž]+")
+
+
+def glossary(modules, reading):
+    """Meaning for every word form in the reading texts: curriculum single words, then reading_words.txt."""
+    g = {}
+    for mod in modules:
+        for lv, en in mod["w"]:
+            k = lv.lower().strip()
+            if re.fullmatch(r"[a-zāčēģīķļņšūž]+", k):
+                g.setdefault(k, en)
+    for raw in (ROOT / "content" / "reading_words.txt").read_text(encoding="utf-8").splitlines():
+        if raw.strip() and not raw.startswith("#") and "=" in raw:
+            k, v = raw.split("=", 1)
+            g[k.strip().lower()] = v.strip()
+    used = {w.lower() for r in reading for x in r["p"] if x for w in WORD_RE.findall(x[0])}
+    return {k: v for k, v in g.items() if k in used}
+
+
+def items(modules, reading=None, speaking=None):
     """Yield (display_text, spoken_text, rate) for every clip."""
     for mod in modules:
         for lv, _ in mod["w"] + mod["s"]:
             spoken = mod.get("say", {}).get(lv)
             yield lv, spoken or lv, "-25%" if spoken else "-10%"
+    reading = parse_reading() if reading is None else reading
+    speaking = parse_speaking() if speaking is None else speaking
+    for r in reading:
+        for x in r["p"]:
+            if x:
+                yield x[0], x[0], "-10%"
+        for w in {w.lower() for x in r["p"] if x for w in WORD_RE.findall(x[0])}:
+            yield w, w, "-10%"
+    for s in speaking:
+        for k in ("q", "v", "st", "a"):
+            for x in s[k]:
+                yield x[0], x[0].replace("…", ""), "-10%"
 
 
 def main():
     modules = parse()
-    aid = {lv: audio_id(lv) for lv, _, _ in items(modules)}
+    reading, speaking = parse_reading(), parse_speaking()
+    aid = {lv: audio_id(lv) for lv, _, _ in items(modules, reading, speaking)}
     data = [{k: v for k, v in mod.items() if k != "say"} for mod in modules]
     html = (ROOT / "scripts" / "template.html").read_text(encoding="utf-8")
-    html = html.replace("__DATA__", json.dumps(data, ensure_ascii=False)).replace("__AID__", json.dumps(aid))
+    dump = lambda x: json.dumps(x, ensure_ascii=False, separators=(",", ":"))
+    html = (html.replace("__DATA__", json.dumps(data, ensure_ascii=False)).replace("__AID__", json.dumps(aid))
+            .replace("__READ__", dump(reading)).replace("__SPEAK__", dump(speaking)).replace("__GLOSS__", dump(glossary(modules, reading))))
     out = ROOT / "index.html"
     out.write_text(html, encoding="utf-8")
     words = sum(len(m["w"]) for m in modules)
     sents = sum(len(m["s"]) for m in modules)
-    print(f"Built {out.relative_to(ROOT)}: {len(modules)} modules, {words} words, {sents} sentences, {len(aid)} audio clips")
+    print(f"Built {out.relative_to(ROOT)}: {len(modules)} modules, {words} words, {sents} sentences, "
+          f"{len(reading)} texts, {len(speaking)} speaking topics, {len(aid)} audio clips")
 
 
 if __name__ == "__main__":
