@@ -1,6 +1,168 @@
 # B1 levels
 
 ## B1.1 | Conversational Latvian | Express opinions, feelings and plans in longer conversations
+### Grammar core
+# Lietvārdu deklinācijas | The six noun declensions
+? Every Latvian noun belongs to one of six declensions (groups). The nominative ending tells you the group: 1st -s / -š (galds, ceļš), 2nd -is (brālis), 3rd -us (tirgus) are masculine; 4th -a (māja), 5th -e (upe), 6th -s (sirds) are feminine.
+? Careful with -s: most nouns in -s are 1st declension and masculine (galds, vīrs), but a small group of feminine nouns ending in -s belong to the 6th declension (sirds, nakts, zivs, acs, govs). Learn them as a list.
+? A few masculine nouns end in -a or -e (puika = boy, bende = executioner). They take the 4th / 5th declension endings but masculine adjectives: liels puika.
+? Once you know the group, all seven cases follow one pattern. The locative ending always has the vowel of the group: galdā, brālī, tirgū, mājā, upē, sirdī. The instrumental after "ar" looks like the accusative in the singular (ar galdu) and like the dative in the plural (ar draugiem).
+|# Singular
+| Case | 1 galds | 2 brālis | 3 tirgus | 4 māja | 5 upe | 6 sirds |
+| Nom. (who?) | galds | brālis | tirgus | māja | upe | sirds |
+| Gen. (whose?) | galda | brāļa | tirgus | mājas | upes | sirds |
+| Dat. (to whom?) | galdam | brālim | tirgum | mājai | upei | sirdij |
+| Acc. (whom?) | galdu | brāli | tirgu | māju | upi | sirdi |
+| Loc. (where?) | galdā | brālī | tirgū | mājā | upē | sirdī |
+|# Plural
+| Case | 1 galdi | 2 brāļi | 3 tirgi | 4 mājas | 5 upes | 6 sirdis |
+| Nom. | galdi | brāļi | tirgi | mājas | upes | sirdis |
+| Gen. | galdu | brāļu | tirgu | māju | upju | siržu |
+| Dat. | galdiem | brāļiem | tirgiem | mājām | upēm | sirdīm |
+| Acc. | galdus | brāļus | tirgus | mājas | upes | sirdis |
+| Loc. | galdos | brāļos | tirgos | mājās | upēs | sirdīs |
++ deklinācija = declension (noun group)
++ pirmā deklinācija = 1st declension (-s, -š, masculine)
++ otrā deklinācija = 2nd declension (-is, masculine)
++ trešā deklinācija = 3rd declension (-us, masculine)
++ ceturtā deklinācija = 4th declension (-a, feminine)
++ piektā deklinācija = 5th declension (-e, feminine)
++ sestā deklinācija = 6th declension (-s, feminine)
++ vienskaitlis = singular
++ daudzskaitlis = plural
++ locījums = case
++ galotne = ending
++ tirgus = market
++ upe = river
++ sirds = heart
++ nakts = night
++ zivs = fish
+> Es dzīvoju mājā pie upes. = I live in a house by the river.
+> Tirgū ir daudz zivju. = There are a lot of fish at the market.
+> Viņš iedeva brālim grāmatu. = He gave his brother a book.
+> Mums ir sirsnīgi draugi ar lielām sirdīm. = We have warm friends with big hearts.
+* "upe" is in which declension? | 5th | 4th | 6th
+* Gender of "nakts"? | feminine (6th decl.) | masculine (1st decl.) | neuter
+* Locative of "tirgus"? | tirgū | tirgā | tirgī
+* Dative singular of "māja"? | mājai | mājam | mājei
+* Genitive plural of "brālis"? | brāļu | brālu | brālis
+
+# Līdzskaņu mija | Consonant changes (mija)
+? In some forms the last consonant of the stem changes: brālis → brāļa (l → ļ). This is called "mija". It happens in the 2nd declension in the genitive singular and in the whole plural, in the 5th and 6th declension in the genitive plural, and in the "I" form of some verbs.
+? The changes are regular. Soft "j" is added after b, p, m, v (gulbis → gulbja). Other consonants are replaced: t → š, d → ž, s → š, z → ž, c → č, dz → dž, l → ļ, n → ņ, k → c, g → dz, sn → šņ, zn → žņ, ln → ļņ.
+? Exceptions: no mija in nouns ending in -tis, -dis that are names or family words (tētis → tēta, Andris → Andra), in some short words (viesis → viesa, acs → acu, zoss → zosu) and in many foreign words.
+|# Mija pairs
+| Change | Nominative | Genitive / form |
+| l → ļ | brālis | brāļa |
+| n → ņ | akmens | akmeņu |
+| c → č | lācis | lāča |
+| z → ž | ezis | eža |
+| d → ž | briedis | brieža |
+| t → š | māte | māšu |
+| b → bj | gulbis | gulbja |
+| p → pj | skapis | skapja |
+| v → vj | zivs | zivju |
+| kts → kš | nakts | nakšu |
+| ds → ž | sirds | siržu |
+|# Mija in verbs (I form)
+| Infinitive | es | tu |
+| gulēt (sleep) | guļu | guli |
+| sēdēt (sit) | sēžu | sēdi |
+| celt (lift / build) | ceļu | cel |
+| lūgt (ask) | lūdzu | lūdz |
++ mija = consonant change
++ lācis = bear
++ ezis = hedgehog
++ briedis = deer
++ gulbis = swan
++ skapis = wardrobe
++ akmens = stone
++ egle = spruce
+> Es redzēju lāča pēdas. = I saw a bear's tracks.
+> Mežā ir daudz egļu. = There are a lot of spruces in the forest.
+> Es guļu astoņas stundas. = I sleep eight hours.
+> Bērni baro gulbjus. = The children are feeding the swans.
+* Genitive of "lācis"? | lāča | lācia | lāca
+* Genitive plural of "egle"? | egļu | eglu | eglju
+* "Es ___ uz krēsla." (sēdēt) | sēžu | sēdu | sēdžu
+* Which noun has NO mija? | tētis → tēta | brālis → brāļa | ezis → eža
+
+# Uzrunas forma | Calling people (vocative)
+? When you call or address someone, Latvian uses the vocative. For masculine names the ending -s / -is drops its -s: Jānis → Jāni!, Pēteris → Pēteri!, Edgars → Edgar!, Jēkabs → Jēkab!.
+? Feminine names usually stay as they are (Anna!, Alise!), but in friendly speech the final vowel can drop: Ann!, Alis!, māmiņ! (mum!). In the plural the vocative is the same as the nominative: Draugi! Bērni! Dāmas un kungi!
+? Polite address uses "kungs" (Mr) and "kundze" (Mrs / Ms) with the surname in the GENITIVE: Bērziņa kungs, Ozolas kundze. In a letter: Godātais Bērziņa kungs! / Cienījamā Ozolas kundze!
+|# Vocative
+| Nominative | Vocative |
+| Jānis | Jāni! |
+| Edgars | Edgar! |
+| Kārlis | Kārli! |
+| Anna | Anna! / Ann! |
+| māmiņa | māmiņ! |
+| draugi | draugi! |
+|# Polite address
+| Surname | Mr / Mrs |
+| Bērziņš | Bērziņa kungs |
+| Bērziņa | Bērziņas kundze |
+| Ozols | Ozola kungs |
+| Kalniņa | Kalniņas kundze |
++ kungs = Mr / gentleman
++ kundze = Mrs / Ms / lady
++ godātais / godātā = dear (formal, m / f)
++ cienījamais / cienījamā = respected (formal)
++ dāmas un kungi = ladies and gentlemen
++ uzruna = address (form of address)
+> Jāni, nāc šurp! = Jānis, come here!
+> Labdien, Bērziņa kungs! = Good afternoon, Mr Bērziņš!
+> Dāmas un kungi, sāksim! = Ladies and gentlemen, let's begin!
+> Māmiņ, kur ir manas kurpes? = Mum, where are my shoes?
+* Vocative of "Pēteris"? | Pēteri! | Pēteris! | Pētera!
+* "Mr Ozols" in Latvian? | Ozola kungs | Ozols kungs | kungs Ozols
+* Vocative of "draugi" (plural)? | draugi! | draug! | draugu!
+
+# Kārtas skaitļa vārdi un datumi | Ordinal numbers and dates
+? Ordinals are definite adjectives: masculine -ais, feminine -ā. Pirmais (1st), otrais (2nd), trešais (3rd), ceturtais (4th). From 5 on, add -ais / -ā to the number stem: pieci → piektais, desmit → desmitais. In compounds only the last part changes: divdesmit pirmais (21st).
+? In writing, an ordinal is a number with a dot: 3. stāvs (3rd floor), 2026. gads. The dot is read aloud as the ordinal: "trešais stāvs".
+? Dates: months are masculine, so "Šodien ir 18. novembris" (astoņpadsmitais novembris). "On" a date uses the LOCATIVE: 18. novembrī (astoņpadsmitajā novembrī), 1991. gadā. In the locative the ordinal ends in -ajā for both genders: piektajā maijā, otrajā klasē.
+|# Ordinals
+| Number | Masculine | Feminine |
+| 1 | pirmais | pirmā |
+| 2 | otrais | otrā |
+| 3 | trešais | trešā |
+| 4 | ceturtais | ceturtā |
+| 5 | piektais | piektā |
+| 6 | sestais | sestā |
+| 7 | septītais | septītā |
+| 8 | astotais | astotā |
+| 9 | devītais | devītā |
+| 10 | desmitais | desmitā |
+| 20 | divdesmitais | divdesmitā |
+| 100 | simtais | simtā |
+|# Dates
+| Written | Said |
+| 4. maijs | ceturtais maijs |
+| 4. maijā | ceturtajā maijā (on 4 May) |
+| 1918. gadā | tūkstoš deviņsimt astoņpadsmitajā gadā |
+| 2. stāvā | otrajā stāvā (on the 2nd floor) |
++ pirmais = first
++ otrais = second
++ trešais = third
++ ceturtais = fourth
++ datums = date
++ stāvs = floor (storey)
++ dzimšanas diena = birthday
++ kurš datums? = what date?
++ piektais = fifth
++ desmitais = tenth
++ divdesmit pirmais = twenty-first
++ astoņpadsmitais novembris = the 18th of November
+> Kurš datums šodien ir? – Šodien ir piektais maijs. = What's the date today? – Today is the fifth of May.
+> Latvijas neatkarība tika proklamēta 1918. gada 18. novembrī. = Latvia's independence was proclaimed on 18 November 1918.
+> Mana dzimšanas diena ir divdesmit pirmajā jūnijā. = My birthday is on the twenty-first of June.
+> Mēs dzīvojam trešajā stāvā. = We live on the third floor.
+* "4th" (masculine)? | ceturtais | četrais | četrtais
+* "on 5 May" | piektajā maijā | piektais maijs | piektā maija
+* How is "2. stāvs" read? | otrais stāvs | divi stāvs | divais stāvs
+
 ### Expressing opinions
 # Viedokļa izteikšana | Giving your opinion
 ? To give an opinion: "Manuprāt, …" (In my opinion), "Es domāju, ka …", "Man šķiet, ka …" (It seems to me that…). To agree: "Piekrītu" / "Tev taisnība". To disagree politely: "Es tam nepiekrītu" or "Es gan domāju citādi".
@@ -209,6 +371,100 @@
 
 ## B1.2 | Independent communication | Handle work, formal situations and longer texts
 ### Advanced verbs
+# Attieksmes palīgteikumi | Relative clauses: kas, kurš
+? A relative clause describes a noun: "the house WHERE I live", "the man WHO called". Latvian uses "kas" or "kurš / kura". A comma always comes before the relative word: Cilvēks, kas zvanīja, ir mans kaimiņš.
+? "kas" (who / which / that) is used mostly in the nominative and does not change for gender or number: vīrietis, kas…; sieviete, kas…; bērni, kas…
+? "kurš" (m) / "kura" (f) agrees in gender and number with the noun it describes, but takes the case it needs INSIDE its own clause: Māja, kurā (loc.) es dzīvoju. Draugs, kuram (dat.) es zvanīju. Sieviete, kuras (gen.) dēls ir ārsts.
+? "tas, kas" = what / the thing that: Tas, ko (acc.) tu saki, ir taisnība. "kur" can replace "kurā" for places: Pilsēta, kur es piedzimu.
+|# kurš / kura in all cases
+| Case | m. sg. | f. sg. | m. pl. | f. pl. |
+| Nom. | kurš | kura | kuri | kuras |
+| Gen. | kura | kuras | kuru | kuru |
+| Dat. | kuram | kurai | kuriem | kurām |
+| Acc. | kuru | kuru | kurus | kuras |
+| Loc. | kurā | kurā | kuros | kurās |
+|# kas in all cases
+| Nom. | Gen. | Dat. | Acc. | Loc. |
+| kas | kā | kam | ko | kur |
++ kas = who / which / that
++ kurš / kura = which / who (declines)
++ tas, kas = the one who / what
++ tas, ko = what (as object)
++ palīgteikums = subordinate clause
++ kaimiņš = neighbour
+> Cilvēks, kas tur stāv, ir mans skolotājs. = The person who is standing there is my teacher.
+> Māja, kurā es dzīvoju, ir ļoti veca. = The house I live in is very old.
+> Draugs, kuram es aizdevu naudu, pazuda. = The friend I lent money to disappeared.
+> Sieviete, kuras dēls mācās ar manu meitu, ir ārste. = The woman whose son studies with my daughter is a doctor.
+> Tas, ko tu saki, ir taisnība. = What you are saying is true.
+* "The house ___ I live" | kurā | kura | kurš
+* "The friend ___ I phoned" (dative) | kuram | kurš | kuru
+* What always comes before "kas / kurš"? | a comma | a full stop | nothing
+* "kas" in the accusative? | ko | kam | kā
+
+# Noliegums: neviens, nekas | Negation: nobody, nothing, never
+? Latvian uses DOUBLE negation: the negative word AND the verb with "ne-" go together. Neviens nenāca (Nobody came, lit. "nobody didn't come"). Es neko nezinu (I know nothing). Saying "Es zinu neko" is wrong.
+? Negative words: neviens (nobody), nekas (nothing), nekur (nowhere), nekad (never), nekāds (no, no kind of), nemaz (not at all), ne… ne (neither… nor). "neviens" and "nekas" decline: Es nevienam neteicu (I didn't tell anyone). Es nekā nebaidos (I'm not afraid of anything).
+? In questions and "if" clauses use "kāds" or "kaut kas", not neviens / nekas: Vai kāds zvanīja? – Nē, neviens nezvanīja.
+|# Negative words
+| Positive | Negative | Example |
+| kāds (someone) | neviens | Neviens nenāca. |
+| kaut kas | nekas | Nekas nenotika. |
+| kaut kur | nekur | Es nekur neeju. |
+| kādreiz | nekad | Viņš nekad nemelo. |
+| kāds (some kind) | nekāds | Nav nekādu problēmu. |
+|# neviens / nekas in cases
+| Case | neviens | nekas |
+| Nom. | neviens | nekas |
+| Gen. | neviena | nekā |
+| Dat. | nevienam | nekam |
+| Acc. | nevienu | neko |
++ neviens = nobody / no one
++ nekas = nothing
++ nekur = nowhere
++ nekāds = no (kind of)
++ nemaz = not at all
++ vispār = at all / in general
+> Es nevienu šeit nepazīstu. = I don't know anybody here.
+> Nekas nav noticis. = Nothing has happened.
+> Šovakar es nekur neiešu. = I'm not going anywhere tonight.
+> Nav nekādu problēmu. = There are no problems at all.
+> Viņš nemaz nav noguris. = He isn't tired at all.
+* "I know nothing." | Es neko nezinu. | Es neko zinu. | Es nezinu kaut ko.
+* "Nobody came." | Neviens nenāca. | Neviens nāca. | Kāds nenāca.
+* "Did anyone call?" | Vai kāds zvanīja? | Vai neviens zvanīja? | Vai neviens nezvanīja?
+* Dative of "neviens"? | nevienam | nevienu | neviena
+
+# Nenoteiktie vietniekvārdi | Indefinite words: kāds, kaut kas, jebkas
+? "kāds" means "some / someone / any" (in questions): Kāds klauvē (Someone is knocking). Vai tev ir kādi jautājumi? (Do you have any questions?). It declines like an adjective: kāda, kādam, kādu.
+? "kaut" + question word = some- (a definite thing you don't name): kaut kas (something), kaut kur (somewhere), kaut kad (sometime), kaut kā (somehow), kaut kāds (some kind of). Only the second part declines: kaut kā, kaut kam, kaut ko.
+? "jeb" + question word = any- (it doesn't matter which): jebkas (anything), jebkur (anywhere), jebkad (any time), jebkurš (anyone / any). Zvani jebkurā laikā (Call any time).
+? Other useful words: dažs / daži (some / a few), vairāki (several), katrs (every), visi (all), cits (other), abi (both).
+|# some- / any- / no-
+| Question | some- (kaut) | any- (jeb) | no- (ne) |
+| kas? | kaut kas | jebkas | nekas |
+| kur? | kaut kur | jebkur | nekur |
+| kad? | kaut kad | jebkad | nekad |
+| kā? | kaut kā | jebkā | nekādi |
+| kurš? | kāds | jebkurš | neviens |
++ kāds = someone / some / any
++ kaut kas = something
++ kaut kur = somewhere
++ kaut kad = sometime
++ jebkas = anything (at all)
++ jebkurš = anyone / any
++ daži = some / a few
++ vairāki = several
+> Kāds tev zvanīja, kamēr tevis nebija. = Someone phoned you while you were out.
+> Es kaut kur esmu viņu redzējis. = I've seen him somewhere.
+> Jebkurš var iemācīties latviešu valodu. = Anyone can learn Latvian.
+> Vai vēlaties kaut ko dzert? = Would you like something to drink?
+> Daži cilvēki strādā arī svētdienās. = Some people also work on Sundays.
+* "something" | kaut kas | jebkas | nekas
+* "Call any time" | Zvani jebkurā laikā. | Zvani kaut kad. | Zvani nekad.
+* "Do you have any questions?" | Vai tev ir kādi jautājumi? | Vai tev ir nekādi jautājumi? | Vai tev ir jebkas jautājumi?
+* Accusative of "kaut kas"? | kaut ko | kaut kam | kaut kā
+
 # Divdabji | Participles (intro)
 ? Participles are verb-adjectives. The most common: -ošs (doing: strādājošs = working), -is/-usi (having done: nogurušais = the tired one), -ts/-ta (done: uzrakstīts = written), and -dams/-dama (while doing).
 |# Common participles
@@ -390,3 +646,45 @@
 * "pirmkārt" means… | firstly | finally | for example
 * "piemēram" means… | for example | therefore | on the contrary
 * "secinājums" means… | conclusion | argument | proof
+
+## B1.1
+@ Saikļi un garāki teikumi
+? Rule of thumb: "un", "bet", "vai" join two equal sentences; "ka, jo, ja, kad, lai, kaut gan" start a subordinate clause and always need a comma before them. "jo" (because) never starts a sentence; to start with "because" use "Tā kā…" (Since…).
+|# Conjunctions
+| Word | Meaning | Example |
+| un | and | Es strādāju, un viņš mācās. |
+| bet | but | Gribu nākt, bet nevaru. |
+| jo | because | Palieku mājās, jo līst. |
+| tāpēc | therefore, so | Līst, tāpēc palieku mājās. |
+| ka | that | Viņš saka, ka nāks. |
+| ja | if | Ja būs laiks, atnākšu. |
+| kad | when | Kad atnāksi, zvani. |
+| lai | in order to / so that | Mācos, lai strādātu Rīgā. |
+| kaut gan | although | Kaut gan noguris, viņš strādā. |
+| tā kā | since, as | Tā kā līst, paliksim mājās. |
+@ Vēlējuma izteiksme
+? Negative: ne + conditional: es nestrādātu. Reflexive verbs end in -tos: es mācītos, viņš justos. After "lai" (so that) the conditional is obligatory: Es runāju lēni, lai tu saprastu.
+|# Conditional: one form for all persons
+| Person | strādāt | būt | mācīties |
+| es | strādātu | būtu | mācītos |
+| tu | strādātu | būtu | mācītos |
+| viņš / viņa | strādātu | būtu | mācītos |
+| mēs | strādātu | būtu | mācītos |
+| jūs | strādātu | būtu | mācītos |
+| viņi / viņas | strādātu | būtu | mācītos |
+|# Uses
+| Use | Example |
+| wish | Es gribētu kafiju. |
+| polite request | Vai jūs varētu palīdzēt? |
+| unreal "if" | Ja man būtu laiks, es brauktu. |
+| advice | Tev vajadzētu atpūsties. |
+| after "lai" | Saku to, lai tu zinātu. |
+## B1.2
+@ Atstāstījuma izteiksme
+|# Reported mood (-ot)
+| Indicative | Reported | Meaning |
+| viņš ir | viņš esot | he is (they say) |
+| viņš strādā | viņš strādājot | he works (they say) |
+| viņš bija | viņš esot bijis | he was (they say) |
+| viņš brauks | viņš braukšot | he will go (they say) |
+| viņš mācās | viņš mācoties | he studies (they say) |

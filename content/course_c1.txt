@@ -2,6 +2,122 @@
 
 ## C1.1 | Advanced | Use Latvian flexibly at work and in society, with precise grammar
 ### Precise grammar
+# Divdabis -am | See or hear someone doing (-am)
+? After verbs of perception (redzēt = see, dzirdēt = hear, just = feel, atrast = find) Latvian uses a special form ending in -am / -ām to say what someone was doing: Es redzēju viņu nākam (I saw him coming). Es dzirdēju bērnus dziedam (I heard the children singing).
+? The form is the same as the "mēs" present form: mēs nākam → nākam, mēs lasām → lasām, mēs runājam → runājam. It does not change for gender or number. The person doing the action is in the accusative.
+? With verbs like "šķist", "likties" and "izskatīties" the form "esam" expresses seeming: Viņš šķita esam noguris (He seemed to be tired). This is bookish; in speech say: Likās, ka viņš ir noguris.
+? Compare with a "ka" clause: Es redzēju viņu nākam (I saw him in the act of coming) vs. Es redzēju, ka viņš nāk (I saw that he was coming).
+|# -am forms
+| Infinitive | mēs (present) | -am form |
+| nākt | nākam | Es redzēju viņu nākam. |
+| dziedāt | dziedam | Dzirdēju viņus dziedam. |
+| runāt | runājam | Dzirdēju tevi runājam. |
+| lasīt | lasām | Atradu viņu lasām. |
+| gulēt | guļam | Redzēju bērnu guļam. |
+| būt | esam | Viņš šķita esam laimīgs. |
++ redzēt kādu nākam = to see someone coming
++ dzirdēt kādu dziedam = to hear someone singing
++ just = to feel
++ atrast = to find
++ šķist = to seem
++ izskatīties = to look (appear)
+> Es redzēju viņu ienākam veikalā. = I saw him going into the shop.
+> Mēs dzirdējām kādu klauvējam pie durvīm. = We heard someone knocking at the door.
+> Mamma atrada bērnu guļam uz dīvāna. = Mum found the child sleeping on the sofa.
+> Es jutu sirdi strauji pukstam. = I felt my heart beating fast.
+* "I saw him coming." | Es redzēju viņu nākam. | Es redzēju viņš nāk. | Es redzēju viņu nākot.
+* The -am form is the same as the… | "mēs" present form | infinitive | past tense
+* After "dzirdēt", the person doing the action is in the… | accusative | nominative | dative
+
+# Atstāstījums pagātnē un nākotnē | Reported speech: past, future and debitive
+? The reported mood (-ot) has a full set of tenses. Present: viņš esot slims (he is said to be ill). Past: esot + past participle: viņš esot bijis slims, viņa esot aizbraukusi. Future: -šot: viņš braukšot, viņi būšot. Debitive: esot jā-: viņam esot jāmaksā sods.
+? News and gossip use it to keep distance from a claim: Ministrs esot teicis, ka nodokļi pieaugšot (The minister reportedly said that taxes would rise). In formal news you also hear "kā ziņo…", "pēc … teiktā" (according to …).
+? Passive in reported speech: esot ticis + participle: Likums esot ticis pieņemts (The law has reportedly been passed).
+|# Reported mood tenses
+| Tense | Indicative | Reported (-ot) |
+| present | viņš strādā | viņš strādājot |
+| past | viņš strādāja | viņš esot strādājis |
+| future | viņš strādās | viņš strādāšot |
+| debitive | viņam jāstrādā | viņam esot jāstrādā |
+| būt, present | ir | esot |
+| būt, past | bija | esot bijis / bijusi |
+| būt, future | būs | būšot |
++ atstāstījuma izteiksme = reported mood
++ esot = reportedly is
++ esot bijis = reportedly was / has been
++ būšot = reportedly will be
++ pēc viņa teiktā = according to him
++ baumas = rumours
++ kā ziņo = as reported
+> Viņš esot jau aizbraucis uz Londonu. = He has reportedly already left for London.
+> Rīt līšot visu dienu. = Apparently it will rain all day tomorrow.
+> Viņai esot jāstrādā arī sestdienās. = She reportedly has to work on Saturdays too.
+> Pēc ministra teiktā, nodokļi nepieaugšot. = According to the minister, taxes will not rise.
+> Likums esot ticis pieņemts vakar. = The law was reportedly passed yesterday.
+* Reported past of "viņa aizbrauca"? | viņa esot aizbraukusi | viņa aizbraucot | viņa aizbraukšot
+* Reported future of "būs"? | būšot | esot | būtu
+* Reported debitive: "he reportedly has to pay" | viņam esot jāmaksā | viņam jāmaksājot | viņš maksāšot
+
+# Bezpersonas teikumi | Impersonal sentences
+? Many Latvian sentences have no subject in the nominative. Weather and nature: Līst (It's raining). Snieg. Satumst (It's getting dark). Ir auksts (It's cold).
+? Feelings and states use the DATIVE of the person: Man ir auksts (I'm cold). Man sāp galva (My head hurts). Man patīk (I like). Man gribas ēst (I feel like eating). Viņam neveicas (He's unlucky). Man negulējās (I couldn't sleep). These are often reflexive verbs in the 3rd person.
+? General statements: the 3rd person without a subject = "people, they": Runā, ka… (They say that…). Te nedrīkst smēķēt (Smoking is not allowed here). The passive "tiek" is common in official texts: Tiek ziņots, ka… (It is reported that…).
+|# Impersonal patterns
+| Pattern | Example | Meaning |
+| weather verb | Līst. Snieg. | It's raining. It's snowing. |
+| ir + adverb | Ir silti. | It's warm. |
+| dative + ir + adverb | Man ir karsti. | I'm hot. |
+| dative + 3rd p. verb | Man sāp kāja. | My leg hurts. |
+| dative + reflexive | Man gribas gulēt. | I feel like sleeping. |
+| 3rd p. without subject | Runā, ka… | They say that… |
+| nedrīkst / var + inf. | Te nedrīkst stāvēt. | No standing here. |
+| tiek + participle | Tiek ziņots, ka… | It is reported that… |
++ līst = it rains
++ snieg = it snows
++ satumst = it gets dark
++ man gribas = I feel like
++ man neveicas = I'm unlucky / things aren't going well
++ man negulējās = I couldn't sleep
++ runā, ka = they say that
++ tiek ziņots = it is reported
+> Vakar visu dienu lija. = It rained all day yesterday.
+> Man šodien nemaz negribas strādāt. = I don't feel like working at all today.
+> Viņam šogad ļoti veicas. = He's having a lot of luck this year.
+> Runā, ka veikals drīz tiks slēgts. = They say the shop will close soon.
+> Šeit nedrīkst peldēties. = Swimming is not allowed here.
+* "I'm cold." | Man ir auksts. | Es esmu auksts. | Mani ir auksti.
+* "I couldn't sleep." | Man negulējās. | Es negulējās. | Mani negulēja.
+* "They say that…" (impersonal) | Runā, ka… | Viņi runāja ka… | Runāts ka…
+
+# Pāru saikļi | Paired conjunctions
+? Some conjunctions come in pairs. gan… gan (both… and): Viņš runā gan latviski, gan angliski. ne… ne (neither… nor), the verb is also negative: Es nedzeru ne kafiju, ne tēju.
+? vai… vai (either… or): Vai nu tu nāc, vai paliec. jo… jo (the more… the more): Jo vairāk lasi, jo vairāk zini. ne tikai… bet arī (not only… but also). kā… tā (both… and, formal): kā Rīgā, tā reģionos.
+? lai gan… tomēr (although… still): Lai gan bija auksts, mēs tomēr gājām peldēties. A comma goes before the second part of every pair.
+|# Pairs
+| Pair | Meaning | Example |
+| gan… gan | both… and | gan bērni, gan pieaugušie |
+| ne… ne | neither… nor | ne šodien, ne rīt |
+| vai (nu)… vai | either… or | vai nu tagad, vai nekad |
+| jo… jo | the more… the more | jo ātrāk, jo labāk |
+| ne tikai… bet arī | not only… but also | ne tikai skaists, bet arī lēts |
+| kā… tā | both… and (formal) | kā valsts, tā pašvaldības |
+| lai gan… tomēr | although… still | Lai gan…, tomēr… |
++ gan… gan = both… and
++ ne… ne = neither… nor
++ vai nu… vai = either… or
++ jo… jo = the more… the more
++ ne tikai… bet arī = not only… but also
++ lai gan = although
++ tomēr = still / however
+> Pasākumā piedalījās gan bērni, gan pieaugušie. = Both children and adults took part in the event.
+> Es neēdu ne gaļu, ne zivis. = I eat neither meat nor fish.
+> Jo ātrāk sāksim, jo ātrāk beigsim. = The sooner we start, the sooner we'll finish.
+> Šis dzīvoklis ir ne tikai liels, bet arī lēts. = This flat is not only big but also cheap.
+> Lai gan bija lietus, mēs tomēr gājām pastaigāties. = Although it was raining, we still went for a walk.
+* "the more… the more" | jo… jo | gan… gan | ne… ne
+* "I drink neither coffee nor tea." | Es nedzeru ne kafiju, ne tēju. | Es dzeru ne kafiju, ne tēju. | Es nedzeru gan kafiju, gan tēju.
+* "not only… but also" | ne tikai… bet arī | ne… ne | vai… vai
+
 # Vietniekvārdi padziļināti | Pronouns in depth: sevi, savs, kaut kas
 ? "Savs" (one's own) replaces mans/tavs/viņa when it refers back to the subject: Viņš mīl savu sievu (his own wife) vs Viņš mīl viņa sievu (another man's wife!). "Sevi" = oneself. Indefinites: kaut kas (something), kaut kur (somewhere), neviens (nobody), nekas (nothing), ikviens (everyone).
 + savs / sava = one's own
@@ -154,6 +270,40 @@
 
 ## C1.2 | Proficient user | Understand complex texts and write with style and precision
 ### Style
+# Nominālais stils | Nominal style (-šana)
+? Official and academic Latvian likes to turn verbs into nouns. The ending -šana (feminine, 4th declension) makes "the act of doing": lasīt → lasīšana (reading), braukt → braukšana (driving), pārbaudīt → pārbaudīšana (checking). Reflexive verbs take -šanās: mācīties → mācīšanās (learning).
+? Other noun suffixes: -ums for the result (pieaugt → pieaugums = growth, rakstīt → raksts / rakstījums), -tājs / -tāja for the person (skolot → skolotājs, pircējs from pirkt), -ība for qualities (brīvs → brīvība).
+? Typical official phrases: Smēķēšana aizliegta (Smoking prohibited). Pieteikumu iesniegšana līdz 1. maijam (Applications to be submitted by 1 May). The object of the action goes in the GENITIVE, before the noun: dokumentu pārbaudīšana (checking of documents).
+? Good style: do not overuse it. "Notiks dokumentu pārbaudīšana" is heavy; in a normal text write "Mēs pārbaudīsim dokumentus".
+|# Verb → noun
+| Verb | -šana noun | Meaning |
+| lasīt | lasīšana | reading |
+| braukt | braukšana | driving / riding |
+| smēķēt | smēķēšana | smoking |
+| iesniegt | iesniegšana | submission |
+| pārbaudīt | pārbaudīšana | checking |
+| mācīties | mācīšanās | learning |
+| satikties | satikšanās | meeting |
+|# Heavy vs. clear
+| Nominal (official) | Verbal (clear) |
+| Notiks dokumentu pārbaudīšana. | Mēs pārbaudīsim dokumentus. |
+| Veikt maksājuma apstiprināšanu. | Apstiprināt maksājumu. |
+| Lūdzam nodrošināt ierašanos laikā. | Lūdzam ierasties laikā. |
++ nominālais stils = nominal style
++ iesniegšana = submission
++ pārbaudīšana = checking / inspection
++ apstiprināšana = confirmation
++ aizliegts = prohibited
++ ierašanās = arrival
++ pieaugums = growth / increase
+> Smēķēšana sabiedriskās vietās ir aizliegta. = Smoking in public places is prohibited.
+> Pieteikumu iesniegšana notiek līdz piektdienai. = Applications are accepted until Friday.
+> Valodas mācīšanās prasa laiku. = Learning a language takes time.
+> Algu pieaugums bija mazāks, nekā gaidīts. = The growth in wages was smaller than expected.
+* Noun from "braukt"? | braukšana | braukums | braucējs
+* Noun from "mācīties"? | mācīšanās | mācīšana | mācības
+* "checking of documents" | dokumentu pārbaudīšana | dokumenti pārbaudīšana | pārbaudīšana dokumentus
+
 # Valodas stili | Registers and styles
 ? Latvian distinguishes sarunvaloda (colloquial), publicistika (journalistic), lietišķais stils (official), zinātniskais stils (academic) and daiļliteratūra (literary). Formal style prefers nouns and passives: "tika pieņemts lēmums" instead of "nolēma".
 + stils = style
@@ -287,3 +437,44 @@
 * "jokot" means… | to joke | to laugh | to cry
 * "asprātīgs" means… | witty | sharp knife | serious
 * "Nu, protams, ļoti gudri…" is usually… | ironic | a compliment | a question
+
+## C1.1
+@ Vietniekvārdi padziļināti
+|# sevis (oneself) – no nominative
+| Case | Form | Example |
+| Gen. | sevis | Viņš to dara sevis dēļ. |
+| Dat. | sev | Nopirku sev grāmatu. |
+| Acc. | sevi | Viņa redz sevi spogulī. |
+| Loc. | sevī | Viņa ir noslēgusies sevī. |
+|# mans or savs?
+| Sentence | Meaning |
+| Viņš mīl savu sievu. | He loves his (own) wife. |
+| Viņš mīl viņa sievu. | He loves his (another man's) wife. |
+| Es lasu savu grāmatu. | I'm reading my book. |
+| Mana grāmata ir te. | My book is here. (subject: no "savs") |
+@ Laika un nosacījuma palīgteikumi
+|# Time and condition
+| Word | Meaning | Example |
+| kad | when | Kad atnāksi, sāksim. |
+| kamēr | while / until (with ne-) | Kamēr tu strādā, es gatavoju. |
+| pirms | before | Pirms aizej, piezvani. |
+| pēc tam, kad | after | Pēc tam, kad paēdām, gājām ārā. |
+| tiklīdz | as soon as | Tiklīdz uzzināšu, pateikšu. |
+| kopš | since | Kopš pārcēlos, esmu laimīgs. |
+| ja | if (real) | Ja līs, paliksim mājās. |
+| ja + -tu | if (unreal) | Ja līstu, mēs paliktu. |
+| ja vien | as long as | Ja vien būs laiks. |
+| ja nu | in case | Ja nu tev vajag palīdzību. |
+@ Vārdu kārta un uzsvars
+|# Word order changes the focus
+| Sentence | Focus (new information) |
+| Anna nopirka grāmatu. | what Anna bought: a BOOK |
+| Grāmatu nopirka Anna. | who bought it: ANNA |
+| Vakar Anna nopirka grāmatu. | neutral, time first |
+| Anna grāmatu nopirka vakar. | when: YESTERDAY |
+|# Fixed positions
+| Rule | Example |
+| adjective before noun | liela māja |
+| genitive before noun | mana drauga māja |
+| "ne-" joins the verb | nezinu |
+| question word first | Kur tu dzīvo? |

@@ -2,6 +2,77 @@
 
 ## C2.1 | Mastery | Understand virtually everything and express fine shades of meaning
 ### Fine grammar
+# Partikulas | Particles: gan, jau, taču, vien, nu
+? Particles are tiny words that add tone: surprise, insistence, softness, irony. They are what makes speech sound native. Most have no exact English translation.
+? "gan" adds contrast or emphasis: Tas gan ir dārgi! (That IS expensive, though!). Es gan nezinu (I don't know, though). "gan jau" = it'll be fine, surely: Gan jau viss būs labi.
+? "jau" = already, but also "as I said, obviously": Es jau teicu! (I told you so!). Tu jau zini (You know, of course). "taču" (colloquial "tak") = after all, surely: Tu taču zini! (But you DO know!). Tā taču nevar! (You just can't do that!).
+? "vien" = only / just, or "go ahead": Ej vien! (Go on, go!). Ņem vien! (Take it, help yourself!). "nu" = well / now: Nu, labi (Well, OK). Nu tad sākam (Right, let's start then). "lai" + verb = let: Lai viņš nāk (Let him come). "kaut" = if only: Kaut būtu vasara! "pat" = even, "tikai" = only, "arī" = also.
+|# Particles
+| Particle | Tone | Example |
+| gan | contrast, "though" | Tas gan ir dārgi. |
+| gan jau | reassurance | Gan jau būs labi. |
+| jau | "of course, as I said" | Es jau teicu! |
+| taču / tak | insisting, "after all" | Tu taču zini! |
+| vien | "go ahead", "only" | Ej vien! |
+| nu | "well", "right then" | Nu, sāksim. |
+| lai | "let" | Lai viņš runā. |
+| kaut | wish, "if only" | Kaut tā būtu! |
+| pat | "even" | Pat bērni to zina. |
++ partikula = particle
++ gan jau = surely / it'll be fine
++ taču = after all / but surely
++ tak = after all (colloquial)
++ vien = just / go ahead
++ nu tad = well then
++ pat = even
+> Gan jau viss nokārtosies. = I'm sure it'll all work out.
+> Es jau teicu, ka būs lietus! = I told you it would rain!
+> Tu taču zini, ka es tevi mīlu. = You know I love you, don't you.
+> Ņem vien, man vairs nevajag. = Go ahead, take it, I don't need it anymore.
+> Nu, ko darīsim? = Well, what shall we do?
+> Pat bērni to saprot. = Even children understand that.
+* "I told you so!" | Es jau teicu! | Es gan teicu! | Es vien teicu!
+* "It'll be fine." | Gan jau būs labi. | Jau gan labi. | Taču būs labi vien.
+* "Go ahead, take it!" | Ņem vien! | Ņem gan! | Ņem pat!
+* "even children" | pat bērni | vien bērni | taču bērni
+
+# Grūtie darbības vārdu pāri | Tricky verb pairs
+? Many errors come from verb pairs that English expresses with one verb. Reflexive -ties often means the subject does it to or for itself: mācīt (teach) vs. mācīties (learn), sēdēt (be sitting) vs. sēsties (sit down), gulēt (be lying / sleep) vs. gulties (lie down / go to bed).
+? Movement: iet = go on foot, braukt = go by vehicle, lidot = fly. "Es eju uz Rīgu" means you walk there; normally say "Es braucu uz Rīgu".
+? Knowing: zināt = know a fact, pazīt = recognise / know a person (pazīstu viņu), prast = know how to (protu peldēt), varēt = be able (varu nākt). Lending: aizdot = lend, aizņemties = borrow.
+? Perception: redzēt (see) vs. skatīties (watch / look at), dzirdēt (hear) vs. klausīties (listen). Speech: teikt (say), runāt (speak / talk), stāstīt (tell a story), jautāt (ask a question) vs. lūgt (ask for, request).
+|# Pairs
+| Verb | Meaning | Partner | Meaning |
+| mācīt | to teach | mācīties | to learn |
+| sēdēt | to be sitting | sēsties | to sit down |
+| gulēt | to lie / sleep | gulties | to lie down, go to bed |
+| stāvēt | to stand | stāties / piecelties | to stop / stand up |
+| zināt | to know (fact) | pazīt | to know (person) |
+| prast | to know how | varēt | to be able |
+| aizdot | to lend | aizņemties | to borrow |
+| redzēt | to see | skatīties | to watch |
+| dzirdēt | to hear | klausīties | to listen |
+| jautāt | to ask (question) | lūgt | to ask for |
+| iet | to go on foot | braukt | to go by vehicle |
++ mācīties = to learn / study
++ sēsties = to sit down
++ gulties = to lie down / go to bed
++ pazīt = to know (a person) / recognise
++ prast = to know how to
++ aizdot = to lend
++ aizņemties = to borrow
++ lūgt = to ask for / request
+> Es mācu bērnus, un pati mācos spāņu valodu. = I teach children, and I'm learning Spanish myself.
+> Lūdzu, sēdieties! = Please sit down!
+> Vai tu pazīsti manu brāli? = Do you know my brother?
+> Vai tu proti braukt ar riteni? = Do you know how to ride a bike?
+> Vai vari man aizdot desmit eiro? = Can you lend me ten euros?
+> Rīt es braukšu uz Liepāju. = Tomorrow I'm going to Liepāja.
+* "I'm learning Latvian." | Es mācos latviešu valodu. | Es mācu latviešu valodu. | Es zinu latviešu valodu.
+* "Do you know Anna?" (the person) | Vai tu pazīsti Annu? | Vai tu zini Annu? | Vai tu proti Annu?
+* "Can I borrow your pen?" | Vai varu aizņemties tavu pildspalvu? | Vai varu aizdot tavu pildspalvu? | Vai varu lūgt tavu pildspalvu?
+* "I'm going to Riga" (by bus) | Es braucu uz Rīgu. | Es eju uz Rīgu. | Es lidoju uz Rīgu.
+
 # Retāki locījumu lietojumi | Rarer uses of the cases
 ? The genitive also expresses quality and material: "zelta gredzens" (gold ring), "augsta līmeņa speciālists" (high-level specialist). The dative can mark purpose or possession: "Bērniem ir sava istaba". The locative marks state: "esmu labā noskaņojumā".
 + zelta gredzens = gold ring
@@ -251,3 +322,48 @@
 * "pretarguments" means… | counter-argument | main argument | proof
 * "valodas pareizība" means… | language accuracy | language policy | spelling only
 * "monologs" is… | speaking alone at length | a dialogue | an essay
+
+## C2.1
+@ Retāki locījumu lietojumi
+|# Rarer case uses
+| Case | Use | Example |
+| genitive | material | zelta gredzens (gold ring) |
+| genitive | quality | augsta līmeņa speciālists |
+| genitive | partitive after negation | Man nav laika. |
+| genitive | time | šī gada janvārī |
+| dative | possession | Bērniem ir sava istaba. |
+| dative | purpose | līdzekļi remontam |
+| dative absolute | time clause | Saulei lecot… |
+| locative | state | labā noskaņojumā |
+| locative | time | rudenī, naktī |
+| instrumental | manner | ar prieku |
+@ Vārdu darināšana padziļināti
+|# Prefixes
+| Prefix | Meaning | Example |
+| pār- | re-, over | pārdomāt (rethink) |
+| sa- | together, completely | sanākt (gather) |
+| ap- | around | apspriest (discuss) |
+| bez- | without | bezgalīgs (endless) |
+| ne- | not | neiespējams (impossible) |
+| pa- | a little / under | paēst (have a bite) |
+| at- | back, away | atdot (give back) |
+|# Suffixes
+| Suffix | Meaning | Example |
+| -ums | result | pirkums (purchase) |
+| -tājs / -tāja | person who does | dziedātājs (singer) |
+| -ējs / -ēja | person who does | pircējs (buyer) |
+| -ība | quality | brīvība (freedom) |
+| -nieks / -niece | person from / of | rīdzinieks (Riga resident) |
+| -īgs | having | laimīgs (happy) |
+## C2.2
+@ Pieturzīmes
+|# Commas
+| Rule | Example |
+| before subordinate clause | Es zinu, ka viņš nāks. |
+| around relative clause | Māja, kurā dzīvoju, ir veca. |
+| around participial phrase | Izlasījis vēstuli, viņš smaidīja. |
+| around address | Jāni, nāc šurp! |
+| before contrast | Viņš ir jauns, bet gudrs. |
+| around insertions | Viņš, protams, nenāca. |
+| NOT before "un" joining words | maize un piens |
+| paired conjunctions | gan šodien, gan rīt |

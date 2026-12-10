@@ -2,6 +2,76 @@
 
 ## B2.1 | Upper-intermediate | Discuss abstract topics, follow news and argue clearly
 ### Grammar in depth
+# Divdabji -ot un -dams | While doing: -ot and -dams
+? Latvian has two forms for "while doing / by doing": -ot (it never changes) and -dams (it agrees with the subject: -dams m., -dama f., -dami m. pl., -damas f. pl.).
+? -dams is used when the subject of both actions is the same person: Viņš gāja pa ielu dziedādams (He walked down the street singing). Viņa runāja smaidīdama (She spoke smiling).
+? -ot is used for a general or impersonal action, and when the action belongs to someone else: Braucot ar mašīnu, nedrīkst lietot telefonu (While driving you must not use the phone). With a dative it makes a time clause: Saulei lecot, mēs devāmies ceļā (As the sun rose, we set off). In everyday speech -ot is also used for the same subject.
+? Forming: -ot = the "viņš" present form + -ot (viņš strādā → strādājot, viņš lasa → lasot, iet → ejot). -dams = infinitive without -t + -dams (lasīt → lasīdams, iet → iedams). Reflexive: mācīties → mācoties / mācīdamies.
+|# Forms
+| Infinitive | -ot | -dams / -dama |
+| lasīt | lasot | lasīdams / lasīdama |
+| runāt | runājot | runādams / runādama |
+| strādāt | strādājot | strādādams / strādādama |
+| iet | ejot | iedams / iedama |
+| braukt | braucot | braukdams / braukdama |
+| smaidīt | smaidot | smaidīdams / smaidīdama |
+| mācīties | mācoties | mācīdamies / mācīdamās |
+|# -dams agrees
+| Subject | Form |
+| viņš | dziedādams |
+| viņa | dziedādama |
+| viņi | dziedādami |
+| viņas | dziedādamas |
++ ejot = while walking
++ braucot = while driving
++ runājot = while talking
++ dziedādams = (while) singing (m)
++ smaidīdama = (while) smiling (f)
++ saulei lecot = as the sun rises
++ atgriežoties = on returning
+> Ejot uz darbu, es satiku kaimiņu. = While walking to work I met a neighbour.
+> Viņa ienāca istabā smaidīdama. = She came into the room smiling.
+> Braucot ar mašīnu, nedrīkst lietot telefonu. = You must not use the phone while driving.
+> Atgriežoties mājās, viņš visu izstāstīja. = On returning home he told everything.
+> Saulei rietot, kļuva vēss. = As the sun set, it became cool.
+* "-dams" agrees with… | the subject | nothing, it never changes | the object
+* "while walking" (general) | ejot | iedot | ejams
+* Feminine of "runādams"? | runādama | runādame | runājoša
+* "-ot" form of "strādāt"? | strādājot | strādāot | strādādot
+
+# Pamazināmie vārdi | Diminutives
+? Latvian loves diminutives. They mean "small", but even more often "dear, cute, nice". You hear them with children, in folk songs, in shops and cafés: kafijiņa (a little coffee), maizīte (a bit of bread).
+? Masculine: -iņš for nouns in -s / -š (galds → galdiņš, zieds → ziediņš), -ītis for nouns in -is and some in -s (brālis → brālītis, kaķis → kaķītis, suns → sunītis). Feminine: -iņa for nouns in -a and -s (māja → mājiņa, sirds → sirsniņa), -īte for nouns in -e (meitene → meitenīte, saule → saulīte).
+? A consonant can change before -iņa / -iņš: roka → rociņa (k → c), kāja → kājiņa, puķe → puķīte. Some diminutives have their own meaning: māmiņa (mum), tētis (dad), vecmāmiņa (grandma), zaķītis (little hare / bunny).
+? Diminutives keep the gender and decline normally: mājiņa → mājiņā, galdiņš → uz galdiņa.
+|# Suffixes
+| Noun | Ending | Diminutive |
+| galds | -iņš | galdiņš |
+| zieds | -iņš | ziediņš |
+| brālis | -ītis | brālītis |
+| suns | -ītis | sunītis |
+| māja | -iņa | mājiņa |
+| roka | -iņa | rociņa |
+| meitene | -īte | meitenīte |
+| saule | -īte | saulīte |
+| sirds | -iņa | sirsniņa |
++ pamazināmais vārds = diminutive
++ mājiņa = little house / cottage
++ māmiņa = mum
++ sunītis = little dog / doggy
++ saulīte = (dear) sun
++ rociņa = little hand
++ kafijiņa = a (nice) little coffee
++ sirsniņa = little heart / sweetheart
+> Mums laukos ir maza mājiņa. = We have a little cottage in the country.
+> Vai vēlaties vēl kafijiņu? = Would you like a bit more coffee?
+> Saulīte spīd, putniņi dzied. = The sun is shining, the birds are singing.
+> Bērns pastiepa rociņu. = The child stretched out its little hand.
+* Diminutive of "māja"? | mājiņa | mājīte | mājiņš
+* Diminutive of "brālis"? | brālītis | brāliņa | brālīte
+* Diminutive of "roka"? | rociņa | rokiņa | rokīte
+* Diminutive of "saule"? | saulīte | sauliņš | sauliņa
+
 # Darbības vārdu konjugācijas | Verb conjugation groups
 ? Latvian verbs fall into three conjugations. 1st: one-syllable infinitives (iet, nest, celt) with stem changes. 2nd: -āt, -ēt, -īt, -ot with a regular -j- (runāt → runāju). 3rd: -ēt, -īt, -āt verbs with no -j- in some forms (redzēt → redzu, mācīt → māca).
 |# Three conjugations
@@ -192,6 +262,41 @@
 
 ## B2.2 | Independent user | Write formal texts, understand media and speak with nuance
 ### Grammar in depth
+# Nerealizētā pagātne | Unreal past: would have done
+? To talk about the past that did not happen (regret, missed chances), use "būtu" + the past participle (-is / -usi, plural -uši / -ušas): es būtu atnācis (I would have come). The participle agrees with the subject.
+? Both halves of an "if" sentence use the same form: Ja es būtu zinājis, es būtu atnācis (If I had known, I would have come). Negative: nebūtu. Ja viņa nebūtu kavējusi, mēs nebūtu nokavējuši vilcienu.
+? Mixed time: past condition, present result: Ja es būtu vairāk mācījies, tagad es runātu labāk (If I had studied more, I would speak better now).
+? Wishes and regrets with "kaut": Kaut es būtu to nedarījis! (If only I hadn't done it!). With the debitive: Man būtu bijis jāpaliek mājās (I should have stayed home).
+|# būtu + participle
+| Person | m | f |
+| es | būtu redzējis | būtu redzējusi |
+| tu | būtu redzējis | būtu redzējusi |
+| viņš / viņa | būtu redzējis | būtu redzējusi |
+| mēs | būtu redzējuši | būtu redzējušas |
+| jūs | būtu redzējuši | būtu redzējušas |
+| viņi / viņas | būtu redzējuši | būtu redzējušas |
+|# Real vs. unreal
+| Time | Example | Meaning |
+| present | Ja es zinātu, es teiktu. | If I knew, I would say. |
+| past | Ja es būtu zinājis, es būtu teicis. | If I had known, I would have said. |
+| mixed | Ja es būtu mācījies, es tagad zinātu. | If I had studied, I would know now. |
++ būtu atnācis = would have come (m)
++ būtu zinājusi = would have known (f)
++ nebūtu = would not have / would not be
++ kaut = if only
++ nožēlot = to regret
++ iespēja = chance / opportunity
++ nokavēt = to miss (a train, deadline)
+> Ja es būtu zinājis, es būtu atnācis agrāk. = If I had known, I would have come earlier.
+> Ja mēs būtu izgājuši laicīgi, mēs nebūtu nokavējuši vilcienu. = If we had left in time, we wouldn't have missed the train.
+> Kaut es būtu to nedarījusi! = If only I hadn't done that! (f)
+> Man būtu bijis jāpaliek mājās. = I should have stayed home.
+> Ja tu būtu mācījies, tu tagad zinātu atbildi. = If you had studied, you would know the answer now.
+* "If I had known…" (m) | Ja es būtu zinājis | Ja es zinātu | Ja es biju zinājis
+* "We would have seen" (f) | būtu redzējušas | būtu redzējuši | būtu redzējusi
+* "I should have stayed" | Man būtu bijis jāpaliek | Man ir jāpaliek | Es būtu palikt
+* "Kaut" here means… | if only | because | although
+
 # Divdabju sistēma | Participles in full
 ? Active present -ošs/-oša (lasošs), active past -is/-usi (izlasījis), passive present -ams/-āms (lasāms = readable/being read), passive past -ts/-ta (izlasīts), and adverbial -ot (lasot) / -dams (lasīdams).
 |# lasīt (read) participles
@@ -364,3 +469,20 @@
 * "galvenā doma" means… | main idea | main author | headline
 * "uzsvērt" means… | to emphasise | to mention | to summarise
 * "pēc autora domām" means… | in the author's opinion | after the author | the author's thoughts
+
+## B2.1
+@ Darbības vārdu valdījums
+|# Verbs and their cases
+| Verb | Case | Example |
+| palīdzēt | dative | palīdzēt draugam |
+| piederēt | dative | Māja pieder man. |
+| patikt | dative + nom. | Man patīk mūzika. |
+| ticēt | dative | Es tev ticu. |
+| baidīties no | genitive | baidīties no suņa |
+| izvairīties no | genitive | izvairīties no konflikta |
+| lepoties ar | accusative | lepoties ar bērniem |
+| interesēties par | accusative | interesēties par vēsturi |
+| domāt par | accusative | domāt par nākotni |
+| rūpēties par | accusative | rūpēties par vecākiem |
+| piedalīties | locative | piedalīties konkursā |
+| pietrūkt | dative + gen. | Man pietrūkst laika. |
