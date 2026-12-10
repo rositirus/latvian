@@ -46,7 +46,7 @@
 + ņemt = to take
 + jūra = sea
 > Mana māja ir pie jūras. = My house is by the sea.
-> Šodien ir ļoti labi. = Today is very good.
+> Šī diena ir ļoti laba. = This day is very good.
 * How is "c" in "cena" pronounced? | ts | k | s
 * Which letter sounds like English "y"? | j | g | i
 * "ļoti" means… | very | today | house
