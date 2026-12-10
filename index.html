@@ -391,7 +391,7 @@ let CD=store.get("lv-course2",{}),CT=store.get("lv-course-test2",{}),CL=store.ge
 const coKey=(si,li)=>CO[si].lv+"|"+CO[si].ls[li].t;
 const shuf=a=>a.map(x=>[Math.random(),x]).sort((p,q)=>p[0]-q[0]).map(x=>x[1]);
 const tbl=x=>`${x.h?`<h3>${esc(x.h)}</h3>`:""}<table class="tb">${x.tb.map((r,ri)=>`<tr>${r.map((c,ci)=>ri===0||ci===0?`<th>${esc(c)}</th>`:`<td>${esc(c)}</td>`).join("")}</tr>`).join("")}</table>`;
-const coWordOK=w=>w[0].length<40&&!/…|\?$/.test(w[0]);
+const coWordOK=w=>!!(w&&w[0]);
 function coDoneWords(si){const out=[];CO.forEach((c,i)=>{if(si!=null&&i!==si)return;c.ls.forEach((l,li)=>{if(CD[coKey(i,li)])l.w.filter(coWordOK).forEach(w=>out.push(w))})});return out}
 function coNextLesson(){for(let si=0;si<CO.length;si++)for(let li=0;li<CO[si].ls.length;li++)if(!CD[coKey(si,li)])return[si,li];return null}
 const coCode=lv=>lv==="A0"?"A1":lv.slice(0,2);
@@ -419,7 +419,7 @@ function coReview(si){readStop();let pool=coDoneWords(si);if(!pool.length)pool=C
    m.className="msg "+(ok?"ok":"bad");m.innerHTML=(ok?"✓ ":"")+esc(back)+"<div style='font-size:12px;opacity:.6;margin-top:4px'>Enter for next</div>";say(c[0])}}
  window.scrollTo({top:0})}
 // extra practice types inside a lesson
-function coFlip(box,l){const ws=shuf(l.w.filter(coWordOK)).slice(0,15);let i=0;const one=()=>{if(i>=ws.length){box.innerHTML=`<div class="score">Round done ✓</div><button class="btn" id="cqa">Next 15 cards</button>`;$("cqa").onclick=()=>coFlip(box,l);return}const c=ws[i];
+function coFlip(box,l){const ws=shuf(l.w.filter(coWordOK));let i=0;const one=()=>{if(i>=ws.length){box.innerHTML=`<div class="score">Round done ✓</div><button class="btn" id="cqa">Shuffle again</button>`;$("cqa").onclick=()=>coFlip(box,l);return}const c=ws[i];
   box.innerHTML=`<div class="co-ft"><span>Tap card to flip</span><span>${i+1} / ${ws.length} ${dots(c[0])}</span></div><div class="flip co-flip" id="cfc"><div class="in"><div class="face"><div class="big">${esc(c[0])}</div></div><div class="face b"><div><div class="big" style="font-size:26px">${esc(c[1])}</div><div class="en lv" style="margin-top:8px">${esc(c[0])}</div></div></div></div></div><div class="row co-fr" id="cfr"></div>`;
   say(c[0]);let fl=false;$("cfc").onclick=()=>{$("cfc").classList.toggle("on");if(!fl){fl=true;$("cfr").innerHTML=`<button class="btn" id="cfn">Again</button><button class="btn p" id="cfy">Got it</button>`;$("cfn").onclick=()=>{grade(c[0],false);ws.push(c);i++;one()};$("cfy").onclick=()=>{grade(c[0],true);i++;one()}}}};one()}
 const clean=t=>t.replace(/^[AB]:\s*/,"");
