@@ -6,7 +6,7 @@
 # Latvija un latviešu valoda | Latvia and the Latvian language
 ? Latvian (latviešu valoda) is a Baltic language spoken by about 1.5 million people. Its only living relative is Lithuanian. It uses the Latin alphabet with a few extra marks: a line over a vowel (ā, ē, ī, ū) makes it long, a hook (č, š, ž) changes the sound, and a comma under a letter (ģ, ķ, ļ, ņ) softens it.
 ? Stress is almost always on the FIRST syllable. Words change their endings depending on their role in a sentence (cases), so word order is quite free.
-? How to use this course: go through the lessons in order. Read the explanation, learn the words, listen to the dialogue, do the practice, then take the test at the end of each level (A0, A1.1, A1.2, A2.1, A2.2). Your progress is saved in this browser.
+? How to use this course: go through the lessons in order. Read the explanation, learn the words, listen to the dialogue, do the practice, then take the test at the end of each level (A0, A1.1, A1.2, A2.1, A2.2, B1.1, B1.2, B2.1, B2.2, C1.1, C1.2, C2.1, C2.2). Your progress is saved in this browser.
 + Latvija = Latvia
 + latviešu valoda = the Latvian language
 + latvietis / latviete = a Latvian (man / woman)
