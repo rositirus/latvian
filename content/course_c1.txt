@@ -1,0 +1,289 @@
+# C1 levels
+
+## C1.1 | Advanced | Use Latvian flexibly at work and in society, with precise grammar
+### Precise grammar
+# Vietniekvārdi padziļināti | Pronouns in depth: sevi, savs, kaut kas
+? "Savs" (one's own) replaces mans/tavs/viņa when it refers back to the subject: Viņš mīl savu sievu (his own wife) vs Viņš mīl viņa sievu (another man's wife!). "Sevi" = oneself. Indefinites: kaut kas (something), kaut kur (somewhere), neviens (nobody), nekas (nothing), ikviens (everyone).
++ savs / sava = one's own
++ sevi = oneself
++ kaut kas = something
++ kaut kur = somewhere
++ neviens = nobody
++ nekas = nothing
++ ikviens = everyone
++ jebkas = anything
+> Jānis satika savu brāli. = Jānis met his (own) brother.
+> Rūpējies par sevi! = Take care of yourself!
+> Neviens neko nezināja. = Nobody knew anything.
+* Anna zvana ___ mātei. (her own) | savai | viņas | manai
+* "neviens" means… | nobody | everyone | someone
+* Double negation "Neviens neko nezina" is… | correct Latvian | an error | very rare
+
+# Laika un nosacījuma palīgteikumi | Complex sentences: time and condition
++ kamēr = while / until
++ tiklīdz = as soon as
++ pirms = before
++ pēc tam, kad = after
++ ja vien = provided that
++ ja nu = what if / in case
++ kaut arī = even though
++ līdz ar to = consequently
+? Subordinate clauses are separated by a comma. Note: "pirms" and "kamēr" with negation: Kamēr tu neatnāksi, mēs nesāksim (We won't start until you come).
+> Tiklīdz saņemšu atbildi, es tev piezvanīšu. = As soon as I get an answer, I'll call you.
+> Pēc tam, kad bijām paēduši, devāmies pastaigā. = After we had eaten, we went for a walk.
+> Mēs varam to izdarīt, ja vien laiks atļaus. = We can do it, provided the weather allows.
+* "tiklīdz" means… | as soon as | while | before
+* "ja vien" means… | provided that | if only | even if
+* "līdz ar to" means… | consequently | together with | until
+
+# Vārdu kārta un uzsvars | Word order and emphasis
+? Word order is flexible: the NEW or important information goes at the end. "Grāmatu nopirka Anna" (It was ANNA who bought the book) vs "Anna nopirka grāmatu" (Anna bought a BOOK). Particles add emphasis: gan, taču, jau, tik, pat.
++ gan = indeed / though
++ taču = but / after all
++ pat = even
++ tieši = exactly / precisely
++ tikai = only
++ arī = also
++ vismaz = at least
++ jau = already / (emphasis)
+> Es taču teicu! = But I told you!
+> Pat bērni to zina. = Even children know that.
+> Tieši par to es gribēju runāt. = That's exactly what I wanted to talk about.
+* "pat" means… | even | only | exactly
+* "Es taču teicu!" expresses… | emphasis: I told you! | a question | uncertainty
+* In Latvian the new information usually goes… | at the end | at the beginning | anywhere, no difference
+
+### Professional Latvian
+# Lietišķā sarakste | Business correspondence
++ saskaņā ar = in accordance with
++ atsaucoties uz = with reference to
++ piedāvājums = offer
++ apstiprināt = to confirm
++ pasūtījums = order
++ rēķins = invoice
++ sadarbība = cooperation
++ pateicamies par = thank you for
+> Atsaucoties uz jūsu vēstuli, apstiprinām pasūtījumu. = With reference to your letter, we confirm the order.
+> Pateicamies par sadarbību! = Thank you for the cooperation!
+> Pielikumā nosūtām rēķinu. = Please find the invoice attached.
+* "atsaucoties uz" means… | with reference to | despite | instead of
+* "apstiprināt" means… | to confirm | to cancel | to order
+* "sadarbība" means… | cooperation | competition | contract
+
+# Prezentācijas un publiska runa | Public speaking
++ godātie klātesošie = dear attendees
++ ļaujiet man = allow me
++ vēlos uzsvērt = I'd like to stress
++ kā redzams slaidā = as you can see on the slide
++ pievērsīsimies = let's turn to
++ noslēgumā = to conclude
++ paldies par uzmanību = thank you for your attention
++ jautājumi = questions
+> Godātie klātesošie, ļaujiet man sākt ar statistiku. = Dear attendees, allow me to start with statistics.
+> Kā redzams slaidā, pārdošana pieauga par divdesmit procentiem. = As you can see on the slide, sales rose by 20%.
+> Paldies par uzmanību! Labprāt atbildēšu uz jautājumiem. = Thank you for your attention! I'll gladly answer questions.
+* "paldies par uzmanību" means… | thank you for your attention | thanks for coming | pay attention
+* "pievērsīsimies" means… | let's turn to | let's finish | let's repeat
+* "ļaujiet man" means… | allow me | help me | tell me
+
+# Pārrunas un kompromiss | Negotiation
++ vienoties = to agree / reach agreement
++ kompromiss = compromise
++ nosacījumi = terms / conditions
++ atlaide = discount
++ piekāpties = to concede
++ pretpiedāvājums = counter-offer
++ izdevīgs = advantageous
++ abpusēji = mutually
+> Vai mēs varētu vienoties par desmit procentu atlaidi? = Could we agree on a ten percent discount?
+> Tas ir abpusēji izdevīgs risinājums. = That's a mutually beneficial solution.
+> Esam gatavi piekāpties, ja termiņš tiks pagarināts. = We are ready to concede if the deadline is extended.
+* "vienoties" means… | to reach agreement | to unite | to be alone
+* "atlaide" means… | discount | concession | offer
+* "izdevīgs" means… | advantageous | expensive | generous
+
+### Society
+# Sabiedriskās debates | Public debate
++ sabiedrība = society
++ problēma = problem
++ risinājums = solution
++ viedokļi dalās = opinions are divided
++ uzskatīt = to consider / believe
++ iebilst = to object
++ atbalstīt = to support
++ kritizēt = to criticise
+> Viedokļi par šo reformu dalās. = Opinions on this reform are divided.
+> Daudzi iebilst pret jauno nodokli. = Many object to the new tax.
+> Es atbalstu šo iniciatīvu, tomēr ir daži riski. = I support this initiative, though there are some risks.
+* "iebilst" means… | to object | to support | to vote
+* "viedokļi dalās" means… | opinions are divided | opinions are shared | no opinions
+* "risinājums" means… | solution | problem | debate
+
+# Demogrāfija un reģioni | Demography and regions
++ iedzīvotāji = population
++ dzimstība = birth rate
++ emigrācija = emigration
++ novecošana = ageing
++ lauku apvidi = rural areas
++ urbanizācija = urbanisation
++ samazināties = to decrease
++ tendence = trend
+> Latvijas iedzīvotāju skaits pēdējās desmitgadēs ir samazinājies. = Latvia's population has fallen in recent decades.
+> Zemā dzimstība un emigrācija ir nopietnas problēmas. = Low birth rate and emigration are serious problems.
+> Jaunieši pārceļas no laukiem uz pilsētām. = Young people move from the countryside to the cities.
+* "dzimstība" means… | birth rate | death rate | population
+* "samazināties" means… | to decrease | to increase | to stay
+* "tendence" means… | trend | tendency to forget | tension
+
+# Valoda un identitāte | Language and identity
++ dzimtā valoda = mother tongue
++ valodas politika = language policy
++ divvalodība = bilingualism
++ mazākumtautības = minorities
++ latgaliešu valoda = Latgalian
++ lībieši = Livonians
++ identitāte = identity
++ saglabāt = to preserve
+? Latvian is the only state language. Latgalian is a historic variety protected by law, and Livonian (lībiešu valoda) is an indigenous Finnic language with very few speakers.
+> Latviešu valoda ir vienīgā valsts valoda Latvijā. = Latvian is the only state language in Latvia.
+> Lībiešu valodu cenšas saglabāt jaunā paaudze. = The younger generation is trying to preserve Livonian.
+> Valoda ir svarīga identitātes daļa. = Language is an important part of identity.
+* "dzimtā valoda" means… | mother tongue | foreign language | state language
+* "saglabāt" means… | to preserve | to lose | to translate
+* Livonian is… | a Finnic language | a Latvian dialect | Lithuanian
+
+## C1.2 | Proficient user | Understand complex texts and write with style and precision
+### Style
+# Valodas stili | Registers and styles
+? Latvian distinguishes sarunvaloda (colloquial), publicistika (journalistic), lietišķais stils (official), zinātniskais stils (academic) and daiļliteratūra (literary). Formal style prefers nouns and passives: "tika pieņemts lēmums" instead of "nolēma".
++ stils = style
++ sarunvaloda = colloquial speech
++ oficiāls = official
++ akadēmisks = academic
++ lēmums = decision
++ pieņemt lēmumu = to take a decision
++ veikt = to carry out
++ nodrošināt = to ensure / provide
+> Sarunvalodā: "Mēs nolēmām." Oficiāli: "Tika pieņemts lēmums." = Colloquial: "We decided." Official: "A decision was taken."
+> Pašvaldība nodrošina bezmaksas transportu skolēniem. = The municipality provides free transport for pupils.
+> Pētījums tika veikts 2024. gadā. = The study was carried out in 2024.
+* Official style prefers… | nouns and passive forms | slang | short exclamations
+* "nodrošināt" means… | to ensure / provide | to secure a door | to require
+* "pieņemt lēmumu" means… | to take a decision | to accept a gift | to reject a plan
+
+# Sinonīmi un nianses | Synonyms and nuance
++ teikt / sacīt / paziņot / apgalvot = say / say (lit.) / announce / claim
++ skatīties / raudzīties / vērot = look / gaze / observe
++ iet / doties / soļot = go / set off / march
++ liels / milzīgs / apjomīgs = big / huge / extensive
++ svarīgs / būtisks = important / essential
++ problēma / sarežģījums = problem / complication
++ sākt / uzsākt = start / launch
++ beigt / pabeigt / izbeigt = stop / finish / terminate
+> Valdība paziņoja par jaunām reformām. = The government announced new reforms.
+> Viņš ilgi vēroja putnus. = He observed the birds for a long time.
+> Ir būtiski ņemt vērā visus faktus. = It is essential to consider all the facts.
+* A more formal "important" is… | būtisks | liels | labs
+* "doties" means… | to set off | to give | to stay
+* "izbeigt" means… | to terminate | to finish a book | to begin
+
+# Frazeoloģismi | Set phrases
++ ņemt vērā = take into account
++ pievērst uzmanību = pay attention
++ likt lietā = put to use
++ dot priekšroku = give preference
++ gūt panākumus = achieve success
++ rast risinājumu = find a solution
++ celt jautājumu = raise a question
++ nākt klajā ar = come out with / publish
+> Lūdzu, pievērsiet uzmanību šim punktam. = Please pay attention to this point.
+> Uzņēmums nāca klajā ar jaunu produktu. = The company came out with a new product.
+> Mums jārod risinājums līdz piektdienai. = We have to find a solution by Friday.
+* "ņemt vērā" means… | take into account | take away | take a look
+* "gūt panākumus" means… | achieve success | lose | try hard
+* "nākt klajā ar" means… | come out with | come clean | come back
+
+### Reading
+# Publicistikas lasīšana | Reading opinion journalism
++ komentārs = opinion piece
++ redakcija = editorial team
++ virsraksts = headline
++ kontekstā = in context
++ ironija = irony
++ retorisks jautājums = rhetorical question
++ apšaubīt = to question / doubt
++ zemteksts = subtext
+? Opinion pieces use the reported mood (-ot), rhetorical questions and irony. Look for the author's stance: "diemžēl" (unfortunately), "acīmredzot" (apparently), "neapšaubāmi" (undoubtedly).
+> Vai tiešām mēs to gribam? = Do we really want that? (rhetorical)
+> Diemžēl reforma esot atlikta vēlreiz. = Unfortunately the reform has reportedly been postponed again.
+> Neapšaubāmi, situācija ir sarežģīta. = Undoubtedly, the situation is complicated.
+* "diemžēl" means… | unfortunately | apparently | undoubtedly
+* "apšaubīt" means… | to doubt | to confirm | to praise
+* "zemteksts" means… | subtext | footnote | headline
+
+# Daiļliteratūra | Reading literature
++ stāsts = short story
++ dzeja = poetry
++ metafora = metaphor
++ tēls = character / image
++ stāstītājs = narrator
++ izjūta = feeling / sense
++ simbols = symbol
++ klasika = classics
+? Latvian classics: Rainis, Aspazija, Rūdolfs Blaumanis, Regīna Ezera, Imants Ziedonis. Literary Latvian often uses diminutives and old forms.
+> Blaumanis rakstīja par lauku cilvēku dzīvi. = Blaumanis wrote about the lives of country people.
+> Ziedoņa "Epifānijas" ir īsi dzejiski teksti. = Ziedonis's "Epiphanies" are short poetic texts.
+> Stāstītājs atceras savu bērnību. = The narrator remembers his childhood.
+* "dzeja" means… | poetry | prose | drama
+* "stāstītājs" means… | narrator | storyteller's book | listener
+* "tēls" in literature means… | character / image | body | statue
+
+# Akadēmiskais teksts | Academic Latvian
++ pētījuma mērķis = aim of the study
++ metode = method
++ rezultāti liecina = the results indicate
++ secinājumi = conclusions
++ atsauce = reference / citation
++ avots = source
++ analizēt = to analyse
++ salīdzinājumā ar = compared with
+> Pētījuma mērķis ir analizēt valodas apguves paradumus. = The aim of the study is to analyse language-learning habits.
+> Rezultāti liecina, ka regulāra prakse ir būtiska. = The results indicate that regular practice is essential.
+> Salīdzinājumā ar 2010. gadu situācija ir uzlabojusies. = Compared with 2010 the situation has improved.
+* "avots" means… | source | method | result
+* "salīdzinājumā ar" means… | compared with | together with | according to
+* "atsauce" means… | reference / citation | answer | appeal
+
+### Speaking
+# Diskusijas vadīšana | Leading a discussion
++ vārds tiek dots = the floor goes to
++ lūdzu, izsakieties = please express your view
++ atgriezīsimies pie tēmas = let's return to the topic
++ apkopojot teikto = summing up what was said
++ kāds ir jūsu skatījums? = what is your view?
++ papildināt = to add
++ precizēt = to clarify
++ laiks ierobežots = time is limited
+> Vārds tiek dots nākamajam runātājam. = The floor goes to the next speaker.
+> Vai drīkstu precizēt jūsu jautājumu? = May I clarify your question?
+> Apkopojot teikto, varam secināt, ka… = Summing up what was said, we can conclude that…
+* "precizēt" means… | to clarify | to shorten | to repeat
+* "apkopojot teikto" means… | summing up what was said | collecting money | repeating
+* "papildināt" means… | to add to | to replace | to remove
+
+# Humors un ironija | Humour and irony
++ joks = joke
++ anekdote = joke / anecdote
++ ironisks = ironic
++ pasmieties = to have a laugh
++ jokot = to joke
++ nopietni? = seriously?
++ smieklīgi = funny
++ asprātīgs = witty
+? Latvian humour is often dry and understated. Irony is marked by tone: "Nu, protams, ļoti gudri…" (Oh sure, very clever…).
+> Es tikai jokoju! = I'm only joking!
+> Nopietni? Tu to izdarīji pats? = Seriously? You did it yourself?
+> Viņam ir asprātīga humora izjūta. = He has a witty sense of humour.
+* "jokot" means… | to joke | to laugh | to cry
+* "asprātīgs" means… | witty | sharp knife | serious
+* "Nu, protams, ļoti gudri…" is usually… | ironic | a compliment | a question

@@ -1,0 +1,204 @@
+# Extra lessons for A0–A2.2 (merged into the levels in course.txt)
+
+## A0
+### Welcome
+# Garie un īsie patskaņi | Long and short vowels
+? Length changes meaning in Latvian. "kazas" (goats) vs "kāzas" (wedding), "pile" (drop) vs "pīle" (duck). Listen carefully and hold the vowel with a line about twice as long.
+? Diphthongs: ai (like "eye"), ei (like "ay" in day), ie (like "ea" in "ear"), au (like "ow" in now), ui. The letter "o" is usually "uo" in Latvian words (oga = berry) but a plain "o" in borrowed words (opera).
++ kazas = goats
++ kāzas = wedding
++ zīme = sign
++ dziesma = song
++ maize = bread
++ diena = day
++ auto = car
++ oga = berry
+> Šodien ir kāzas. = Today is a wedding.
+> Dziesma ir skaista. = The song is beautiful.
+> Laba diena! = Good day!
+* "kāzas" means… | wedding | goats | cheese
+* How is "ie" in "diena" pronounced? | like "ea" in "ear" | like "eye" | like "ee-eh" separately
+* Which vowel is long? | ā | a | o
+
+# Pieklājības frāzes | Polite words
+? Latvians are polite but brief. "Lūdzu" means both "please" and "here you are / you're welcome". "Atvainojiet" is to get attention or apologise; "Piedodiet" is a stronger "sorry".
++ lūdzu = please / you're welcome
++ paldies = thank you
++ liels paldies = thank you very much
++ nav par ko = you're welcome / no problem
++ piedodiet = sorry (I apologise)
++ nekas = no problem / it's nothing
++ labprāt = gladly
++ protams = of course
+> Liels paldies! – Nav par ko. = Thank you very much! – No problem.
+> Piedodiet, es kavējos. – Nekas! = Sorry, I'm late. – No problem!
+> Vai vēlaties tēju? – Jā, labprāt. = Would you like tea? – Yes, gladly.
+* "Nav par ko" means… | you're welcome | there is nothing | not for you
+* "labprāt" means… | gladly | of course | sorry
+* "piedodiet" is used to… | apologise | say hello | order
+
+# Krāsas un pamatvārdi | Colours and basic words
+? Colour words are adjectives and change for gender: sarkans galds / sarkana soma. The basic (masculine) form ends in -s.
++ balts / balta = white
++ melns / melna = black
++ sarkans / sarkana = red
++ zils / zila = blue
++ zaļš / zaļa = green
++ dzeltens / dzeltena = yellow
++ pelēks / pelēka = grey
++ krāsa = colour
+> Latvijas karogs ir sarkans un balts. = The Latvian flag is red and white.
+> Mana soma ir zaļa. = My bag is green.
+> Kāda krāsa tev patīk? – Man patīk zila. = Which colour do you like? – I like blue.
+* "zaļš" means… | green | yellow | grey
+* Colours of the Latvian flag? | red and white | blue and white | green and red
+* ___ soma (black) | melna | melns | melni
+
+## A1.1
+### Building sentences
+# Kārtas skaitļi un datumi | Ordinal numbers and dates
+? Ordinals: pirmais (1st), otrais (2nd), trešais (3rd), ceturtais, piektais, sestais, septītais, astotais, devītais, desmitais. For dates use the ordinal: "piektais maijs" (5 May); "on 5 May" = "piektajā maijā".
++ pirmais = first
++ otrais = second
++ trešais = third
++ desmitais = tenth
++ datums = date
++ Kāds šodien ir datums? = What's the date today?
++ dzimšanas diena = birthday
++ gads = year
+> Šodien ir divdesmitais oktobris. = Today is the 20th of October.
+> Mana dzimšanas diena ir trešajā martā. = My birthday is on the 3rd of March.
+> Es dzīvoju otrajā stāvā. = I live on the second floor.
+* "pirmais" means… | first | one | once
+* "Kāds šodien ir datums?" asks… | the date | the day of the week | the time
+* "trešajā martā" means… | on 3 March | in March | three Marches
+
+# Mana diena | My daily routine
+? Combine time phrases and verbs to describe your day: no rīta (in the morning), pēc tam (after that), tad (then), vakarā (in the evening).
++ no rīta = in the morning
++ pēc tam = after that
++ tad = then
++ pusdienlaikā = at lunchtime
++ vakarā = in the evening
++ naktī = at night
++ iet gulēt = to go to bed
++ katru dienu = every day
+> No rīta es dzeru kafiju un eju uz darbu. = In the morning I drink coffee and go to work.
+> Pēc tam es strādāju līdz pieciem. = After that I work until five.
+> Vakarā es gatavoju vakariņas un lasu. = In the evening I cook dinner and read.
+> Pulksten vienpadsmitos es eju gulēt. = At eleven I go to bed.
+* "pēc tam" means… | after that | before | then again
+* "iet gulēt" means… | to go to bed | to sleep in | to get up
+* "naktī" means… | at night | in the evening | today
+
+## A1.2
+### Shopping
+# Apģērbs | Clothes
+? Clothes vocabulary is used with "valkāt" (to wear) or "uzvilkt" (to put on) + accusative. Ask for sizes: "Vai jums ir lielāks izmērs?"
++ krekls = shirt
++ bikses = trousers (plural)
++ kleita = dress
++ jaka = jacket
++ mētelis = coat
++ kurpes = shoes
++ cepure = hat
++ cimdi = gloves
++ valkāt = to wear
++ pielaikot = to try on
+> Vai es varu pielaikot šo jaku? = Can I try on this jacket?
+> Ziemā es valkāju siltu mēteli un cimdus. = In winter I wear a warm coat and gloves.
+> Vai jums ir lielāks izmērs? = Do you have a bigger size?
+* "bikses" means… | trousers | shoes | shirt
+* "pielaikot" means… | to try on | to wear | to buy
+* "cimdi" means… | gloves | hats | socks
+
+### Getting around
+# Pilsēta | Places in town
+? Use the locative to say where you are: bankā, aptiekā, bibliotēkā. "Kur atrodas …?" = Where is … located?
++ Kur atrodas …? = Where is … ?
++ bibliotēka = library
++ slimnīca = hospital
++ policija = police
++ tirgus = market
++ baznīca = church
++ muzejs = museum
++ laukums = square
++ tilts = bridge
+> Kur atrodas Centrāltirgus? = Where is the Central Market?
+> Muzejs ir blakus baznīcai. = The museum is next to the church.
+> Es gaidu tevi uz tilta. = I'm waiting for you on the bridge.
+* "slimnīca" means… | hospital | library | pharmacy
+* "Kur atrodas …?" means… | Where is …? | When is …? | What is …?
+* "laukums" means… | square | bridge | market
+
+## A2.1
+### Daily life
+# Dzīvokļa īrēšana | Renting a flat
+? When renting: "Es meklēju dzīvokli" (I'm looking for a flat), "Cik maksā īre?", "Vai komunālie maksājumi ir iekļauti?" (Are utilities included?).
++ īrēt = to rent
++ izīrētājs = landlord
++ līgums = contract
++ komunālie maksājumi = utilities
++ drošības nauda = deposit
++ mēbelēts = furnished
++ apkure = heating
++ iekļauts = included
+> Es meklēju divistabu dzīvokli centrā. = I'm looking for a two-room flat in the centre.
+> Vai apkure ir iekļauta īrē? = Is heating included in the rent?
+> Līgumu mēs parakstīsim rīt. = We will sign the contract tomorrow.
+* "līgums" means… | contract | deposit | landlord
+* "mēbelēts" means… | furnished | rented | heated
+* "drošības nauda" means… | deposit | utilities | rent
+
+# Sajūtas un emocijas | Feelings
+? Many feelings use the dative: Man ir auksti (I'm cold), Man ir garlaicīgi (I'm bored), Man ir bail (I'm afraid). Others use "būt" + adjective: Es esmu laimīgs.
++ laimīgs / laimīga = happy
++ bēdīgs / bēdīga = sad
++ dusmīgs / dusmīga = angry
++ man ir bail = I'm afraid
++ man ir garlaicīgi = I'm bored
++ uztraukties = to worry
++ nervozs = nervous
++ pārsteigts = surprised
+> Kāpēc tu esi bēdīga? = Why are you sad (f)?
+> Man ir bail no suņiem. = I'm afraid of dogs.
+> Neuztraucies, viss būs labi! = Don't worry, everything will be fine!
+* "Man ir garlaicīgi" means… | I'm bored | I'm afraid | I'm cold
+* "dusmīgs" means… | angry | happy | sad
+* "Neuztraucies!" means… | Don't worry! | Don't be late! | Don't cry!
+
+## A2.2
+### Living in Latvia
+# Daba un Latvijas novadi | Nature and regions
+? Latvia has four historic regions plus Sēlija: Kurzeme (west), Zemgale (south), Vidzeme (north-east), Latgale (east). Around half of the country is forest.
++ mežs = forest
++ ezers = lake
++ upe = river
++ jūra = sea
++ pludmale = beach
++ lauki = countryside
++ purvs = bog
++ novads = region / municipality
+> Latgali sauc par zilo ezeru zemi. = Latgale is called the land of blue lakes.
+> Vasarā mēs braucam uz pludmali Jūrmalā. = In summer we go to the beach in Jūrmala.
+> Gandrīz puse Latvijas ir mežs. = Almost half of Latvia is forest.
+* "ezers" means… | lake | river | sea
+* Which region is in the west? | Kurzeme | Latgale | Vidzeme
+* "pludmale" means… | beach | bog | forest
+
+# Netiešā runa | Reported speech (basic)
+? To report what someone says, use "ka" (that): Viņš saka, ka ir noguris. For questions use "vai" (whether): Viņa jautā, vai tu nāksi.
++ teikt = to say
++ jautāt = to ask
++ ka = that
++ vai = whether
++ atbildēt = to answer
++ stāstīt = to tell
++ solīt = to promise
++ domāt = to think
+> Anna saka, ka viņa nāks vēlāk. = Anna says that she will come later.
+> Viņš jautā, vai mums ir laiks. = He asks whether we have time.
+> Es domāju, ka tas ir labs plāns. = I think that this is a good plan.
+* "Viņš saka, ka…" means… | He says that… | He asks whether… | He tells why…
+* Which word introduces a reported yes/no question? | vai | ka | kas
+* "solīt" means… | to promise | to answer | to say

@@ -6,6 +6,7 @@ A free, minimal web app for learning Latvian, made for expats, students and anyo
 
 - 187 modules, from the alphabet and greetings through *Settling in* (documents, registering your address, bank, healthcare) to a full grammar course
 - 2,728 words and 635 example sentences, every one with audio
+- **Course**: a structured course by CEFR level (A0 and A1.1 to C2.2; 129 lessons grouped in modules: explanation, grammar tables, words, dialogues with audio, practice, and a test per level). Content in `content/course*.txt` (a level can continue in another file with just `## A1.1`)
 - Tabs (same order as German Drill): **Shuffle** (random cards on a split-flap flip board: Words or Sentences, Latvian→English or English→Latvian, Flip or Type), **Grammar** (67 modules from A1 to C2, each with rules, tables and examples), **Topics** (vocabulary), **Reading** (152 texts in three levels, read aloud sentence by sentence, 🐢 slow, show English, tap a word for its meaning), **Dictation** (hear a sentence, write it, 🐢 slow replay), **Speaking** (156 topics: questions, useful words, sentence starters and a sample answer)
 - Daily streak, voice mute toggle and flip sound toggle
 - **Modules**: Learn (list + audio), Cards, Quiz, Build (arrange words into a sentence), Write (with a Latvian letter keyboard)

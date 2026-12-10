@@ -1,0 +1,366 @@
+# B2 levels
+
+## B2.1 | Upper-intermediate | Discuss abstract topics, follow news and argue clearly
+### Grammar in depth
+# Darbības vārdu konjugācijas | Verb conjugation groups
+? Latvian verbs fall into three conjugations. 1st: one-syllable infinitives (iet, nest, celt) with stem changes. 2nd: -āt, -ēt, -īt, -ot with a regular -j- (runāt → runāju). 3rd: -ēt, -īt, -āt verbs with no -j- in some forms (redzēt → redzu, mācīt → māca).
+|# Three conjugations
+| Group | Infinitive | es | viņš |
+| 1st | nest (carry) | nesu | nes |
+| 1st | celt (lift) | ceļu | ceļ |
+| 2nd | dzīvot (live) | dzīvoju | dzīvo |
+| 3rd | redzēt (see) | redzu | redz |
+| 3rd | turēt (hold) | turu | tur |
++ nest = to carry
++ celt = to lift / build
++ turēt = to hold / keep
++ sēdēt = to sit
++ gulēt = to lie / sleep
++ mīlēt = to love
++ ticēt = to believe
++ zināt = to know
+> Viņš nes smagu somu. = He carries a heavy bag.
+> Es tev ticu. = I believe you.
+> Es turu solījumu. = I keep my promise.
+* Es ___ somu. (nest) | nesu | nestu | nesoju
+* Which conjugation is "dzīvot"? | 2nd | 1st | 3rd
+* "ticēt" means… | to believe | to hold | to sit
+
+# Īpašības vārdu noteiktā galotne | Definite adjectives
+? Adjectives have an indefinite form (-s/-a: liels) and a definite form (-ais/-ā: lielais = the big one). Use the definite after "šis/tas", possessives, and when the thing is known: mans jaunais dzīvoklis.
+|# liels – definite vs indefinite
+| Case | indefinite (m) | definite (m) | definite (f) |
+| Nom. | liels | lielais | lielā |
+| Gen. | liela | lielā | lielās |
+| Dat. | lielam | lielajam | lielajai |
+| Acc. | lielu | lielo | lielo |
+| Loc. | lielā | lielajā | lielajā |
++ lielais = the big (one)
++ jaunais = the new (one)
++ vecā = the old (one, f)
++ pirmais = the first
++ mans jaunais = my new
++ zilā = the blue (one, f)
++ labākais = the best
++ pēdējais = the last
+> Kur ir mana zilā jaka? = Where is my blue jacket?
+> Lielais veikals atrodas centrā. = The big shop is in the centre.
+> Šis ir mans jaunais kolēģis. = This is my new colleague.
+* Mans ___ dzīvoklis (new) | jaunais | jauns | jauna
+* "pēdējais" means… | the last | the first | the next
+* After "šis" adjectives are… | definite | indefinite | not used
+
+# Darbības vārdu valdījums | Verbs and their cases
+? Some verbs require a particular case. Learn them with it: palīdzēt + dative (palīdzēt draugam), baidīties no + genitive (baidīties no suņa), lepoties ar + accusative (lepoties ar bērnu), interesēties par + accusative.
++ palīdzēt kam = help someone (dat.)
++ baidīties no kā = be afraid of (gen.)
++ lepoties ar ko = be proud of (acc.)
++ interesēties par ko = be interested in (acc.)
++ pateikties kam = thank someone (dat.)
++ piedalīties kur = take part in (loc.)
++ atkarīgs no = dependent on
++ sapņot par = dream about
+> Es lepojos ar savu meitu. = I'm proud of my daughter.
+> Viņa piedalās konkursā. = She is taking part in a competition.
+> Viss ir atkarīgs no laika. = Everything depends on the weather.
+* "lepoties ar" means… | to be proud of | to be afraid of | to thank
+* Es palīdzu ___. (kaimiņš) | kaimiņam | kaimiņu | kaimiņa
+* Viņš baidās no ___. (tumsa) | tumsas | tumsai | tumsu
+
+### Topics
+# Ekonomika un finanses | Economy and money
++ ekonomika = economy
++ inflācija = inflation
++ nodokļi = taxes
++ budžets = budget
++ ienākumi = income
++ izdevumi = expenses
++ kredīts = loan
++ ieguldīt = to invest
++ bezdarbs = unemployment
++ cenas pieaug = prices are rising
+> Inflācijas dēļ cenas strauji pieauga. = Due to inflation prices rose sharply.
+> Mēs cenšamies samazināt izdevumus. = We're trying to reduce expenses.
+> Bezdarba līmenis pērn samazinājās. = The unemployment rate fell last year.
+* "nodokļi" means… | taxes | prices | savings
+* "ienākumi" means… | income | expenses | loans
+* "pieaugt" means… | to rise | to fall | to stay
+
+# Politika un sabiedrība | Politics and society
++ Saeima = Latvian parliament
++ valdība = government
++ prezidents = president
++ vēlēšanas = elections
++ balsot = to vote
++ partija = party
++ likums = law
++ pilsonis = citizen
++ tiesības = rights
++ pienākumi = duties
+? Latvia is a parliamentary republic. The 100-seat Saeima is elected every four years and elects the president.
+> Vēlēšanas notiek reizi četros gados. = Elections take place every four years.
+> Saeima pieņēma jaunu likumu. = The Saeima adopted a new law.
+> Katram pilsonim ir tiesības balsot. = Every citizen has the right to vote.
+* "Saeima" is… | the parliament | the government | the court
+* "vēlēšanas" means… | elections | laws | rights
+* "pieņemt likumu" means… | to adopt a law | to break a law | to read a law
+
+# Tehnoloģijas | Technology and the internet
++ lietotne = app
++ dators = computer
++ programmatūra = software
++ mākslīgais intelekts = artificial intelligence
++ dati = data
++ drošība = security
++ parole = password
++ lejupielādēt = to download
++ augšupielādēt = to upload
++ ekrāns = screen
+> Lejupielādē lietotni un ievadi paroli. = Download the app and enter the password.
+> Mākslīgais intelekts maina daudzas profesijas. = Artificial intelligence is changing many professions.
+> Datu drošība ir ļoti svarīga. = Data security is very important.
+* "lietotne" means… | app | screen | data
+* "lejupielādēt" means… | to download | to upload | to delete
+* "parole" means… | password | software | security
+
+# Zinātne un pētījumi | Science and research
++ zinātne = science
++ pētījums = study / research
++ zinātnieks = scientist
++ eksperiments = experiment
++ atklājums = discovery
++ secināt = to conclude
++ pierādīt = to prove
++ hipotēze = hypothesis
+> Pētījums liecina, ka kustība uzlabo atmiņu. = The study shows that exercise improves memory.
+> Zinātnieki veica eksperimentu. = The scientists carried out an experiment.
+> Šis atklājums mainīja medicīnu. = This discovery changed medicine.
+* "liecina" in "pētījums liecina" means… | shows / indicates | lies | asks
+* "atklājums" means… | discovery | experiment | scientist
+* "veikt" means… | to carry out | to prove | to find
+
+### Communication
+# Idiomas | Common idioms
+? Idioms make your Latvian sound natural. Learn them as whole phrases.
++ Nav ne jausmas. = I have no idea.
++ Tas nav mans alus. = That's not my business. (lit. not my beer)
++ Kā pa sviestu. = Smoothly. (lit. like through butter)
++ Kāpt uz galvas = to misbehave (lit. climb on the head)
++ Lauzt galvu = to rack one's brain
++ Pa pusei = half and half
++ Iet kā pa diegu = to go like clockwork
++ Ne zivs, ne gaļa = neither one thing nor the other
+> Kur ir atslēgas? – Nav ne jausmas. = Where are the keys? – No idea.
+> Projekts gāja kā pa sviestu. = The project went smoothly.
+> Ko viņš dara, tas nav mans alus. = What he does is none of my business.
+* "Tas nav mans alus" means… | It's not my business | I don't drink beer | That's not my beer glass
+* "Kā pa sviestu" means… | smoothly | slowly | badly
+* "Nav ne jausmas" means… | I have no idea | No problem | Never mind
+
+# Sarunvaloda un slengs | Colloquial Latvian
++ čau = hi / bye
++ nu = well
++ jā, jā = yeah right
++ forši = cool
++ baigi = really / super
++ nav slikti = not bad
++ okei = OK
++ džeki = guys
+? Spoken Latvian shortens and borrows: "baigi labi" (super good), "forši" (cool), "nu" as filler. Use them with friends, not in formal writing.
+> Nu, kā iet? – Baigi labi! = So, how's it going? – Really good!
+> Tas koncerts bija forši! = That concert was cool!
+> Nu, okei, tiekamies vēlāk. = Well, OK, see you later.
+* "forši" means… | cool | strange | cold
+* "baigi" means… | really / very | badly | quickly
+* Use slang in… | chats with friends | official letters | job interviews
+
+# Sarunu stratēģijas | Conversation strategies
++ Ko jūs ar to domājat? = What do you mean by that?
++ Ja pareizi saprotu, … = If I understand correctly, …
++ Citiem vārdiem = In other words
++ Atgriežoties pie … = Coming back to …
++ Starp citu = By the way
++ Vai drīkstu pārtraukt? = May I interrupt?
++ Kā jau teicu = As I said
++ Būtībā = Basically
+> Ja pareizi saprotu, jūs piedāvājat atlikt termiņu? = If I understand correctly, you're proposing to postpone the deadline?
+> Starp citu, vai tu redzēji ziņas? = By the way, did you see the news?
+> Būtībā mums vajag vairāk laika. = Basically, we need more time.
+* "Starp citu" means… | By the way | In other words | As I said
+* "Citiem vārdiem" means… | In other words | Other people | Basically
+* How do you politely interrupt? | Vai drīkstu pārtraukt? | Klusu! | Nu un?
+
+## B2.2 | Independent user | Write formal texts, understand media and speak with nuance
+### Grammar in depth
+# Divdabju sistēma | Participles in full
+? Active present -ošs/-oša (lasošs), active past -is/-usi (izlasījis), passive present -ams/-āms (lasāms = readable/being read), passive past -ts/-ta (izlasīts), and adverbial -ot (lasot) / -dams (lasīdams).
+|# lasīt (read) participles
+| Form | Example | Meaning |
+| -ošs | lasošs | reading |
+| -is | izlasījis | having read |
+| -ams | lasāms | readable / to be read |
+| -ts | izlasīts | (has been) read |
+| -ot | lasot | while reading |
+| -dams | lasīdams | while reading (subject) |
++ lasāms = readable
++ redzams = visible
++ ēdams = edible
++ dzerams ūdens = drinking water
++ neaizmirstams = unforgettable
++ izlasījis = having read
++ lasīdams = while reading (he)
++ saprotams = understandable
+> Šī sēne nav ēdama. = This mushroom is not edible.
+> Tas bija neaizmirstams vakars. = It was an unforgettable evening.
+> Izlasījis vēstuli, viņš pasmaidīja. = Having read the letter, he smiled.
+* "ēdams" means… | edible | eating | eaten
+* "neaizmirstams" means… | unforgettable | forgotten | forgetful
+* "Izlasījis vēstuli" means… | having read the letter | reading the letter | to read the letter
+
+# Vajadzības izteiksmes formas | Debitive in all tenses
+? The debitive works in every tense via "būt": man jāstrādā (now), man bija jāstrādā (had to), man būs jāstrādā (will have to), man būtu jāstrādā (would have to / should).
+|# Debitive tenses
+| Tense | Example | Meaning |
+| present | man jāiet | I have to go |
+| past | man bija jāiet | I had to go |
+| future | man būs jāiet | I will have to go |
+| conditional | man būtu jāiet | I should go |
++ man bija jā… = I had to …
++ man būs jā… = I will have to …
++ man būtu jā… = I should …
++ nebija jā… = didn't have to …
++ jāatzīst = (one) must admit
++ jāņem vērā = (one) must take into account
++ jāpievērš uzmanība = attention must be paid
++ jārēķinās = (one) must reckon with
+> Vakar man bija jāstrādā līdz vēlam vakaram. = Yesterday I had to work until late evening.
+> Mums būs jāpārceļas uz citu dzīvokli. = We'll have to move to another flat.
+> Jāatzīst, ka viņam bija taisnība. = I must admit he was right.
+* "man bija jāiet" means… | I had to go | I have to go | I will go
+* "jāņem vērā" means… | must be taken into account | must be taken away | must be noticed
+* "Tev būtu jāatpūšas" means… | You should rest | You rested | You will rest
+
+# Vārddarināšana | Word formation
+? Latvian builds words with suffixes: -tājs (doer: skolotājs), -šana (action: lasīšana), -ība (quality: brīvība), -nīca (place: kafejnīca, slimnīca), -iņš/-īte (small: mājiņa, sunītis).
+|# Common suffixes
+| Suffix | Meaning | Example |
+| -tājs / -tāja | person who does | rakstītājs (writer) |
+| -šana | the act of | peldēšana (swimming) |
+| -ība | abstract quality | brīvs → brīvība |
+| -nīca | place | grāmatnīca (bookshop) |
+| -iņš / -īte | diminutive | sunītis (doggie) |
+| ne- | negation | nelaime (misfortune) |
++ grāmatnīca = bookshop
++ brīvība = freedom
++ peldēšana = swimming
++ sunītis = doggie
++ nelaime = misfortune / accident
++ pārdevējs = seller
++ mājiņa = little house
++ draudzība = friendship
+> Bērni mīl sunīšus. = Children love little dogs.
+> Brīvības piemineklis atrodas Rīgas centrā. = The Freedom Monument is in the centre of Riga.
+> Peldēšana ir mans mīļākais sports. = Swimming is my favourite sport.
+* "-nīca" makes words for… | places | people | qualities
+* "brīvība" means… | freedom | friend | free time
+* "mājiņa" means… | little house | home | housing
+
+### Topics
+# Tiesības un likumi | Law and rights
++ tiesa = court
++ tiesnesis = judge
++ advokāts = lawyer
++ pārkāpums = offence / violation
++ sods = fine / punishment
++ līgums = contract
++ prasība = claim
++ liecinieks = witness
+> Par šo pārkāpumu draud sods. = A fine is possible for this offence.
+> Lieta tiks izskatīta tiesā. = The case will be heard in court.
+> Lūdzu, izlasiet līgumu, pirms parakstāt. = Please read the contract before signing.
+* "sods" means… | fine / punishment | court | judge
+* "liecinieks" means… | witness | lawyer | criminal
+* "tiesa" means… | court | law | truth
+
+# Veselības aprūpe | Healthcare system
++ ģimenes ārsts = GP / family doctor
++ speciālists = specialist
++ nosūtījums = referral
++ veselības apdrošināšana = health insurance
++ pacientu iemaksa = patient fee
++ neatliekamā palīdzība = emergency care
++ rinda = waiting list / queue
++ izmeklējums = examination / test
+? In Latvia you register with a ģimenes ārsts, who gives a "nosūtījums" (referral) to specialists. The emergency number is 113 (ambulance) or 112.
+> Lai pierakstītos pie speciālista, vajag nosūtījumu. = To see a specialist you need a referral.
+> Rinda pie ārsta ir trīs mēneši. = The waiting list for the doctor is three months.
+> Neatliekamās palīdzības tālrunis ir 113. = The emergency ambulance number is 113.
+* "nosūtījums" means… | referral | prescription | insurance
+* "ģimenes ārsts" is… | GP / family doctor | specialist | nurse
+* Ambulance number in Latvia? | 113 | 911 | 999
+
+# Imigrācija un integrācija | Migration and integration
++ uzturēšanās atļauja = residence permit
++ pilsonība = citizenship
++ naturalizācija = naturalisation
++ integrācija = integration
++ valsts valoda = state language
++ PMLP = Office of Citizenship and Migration Affairs
++ iesniegt dokumentus = to submit documents
++ pagarināt = to extend
+> Man jāpagarina uzturēšanās atļauja. = I need to extend my residence permit.
+> Naturalizācijai ir jānokārto valodas eksāmens. = For naturalisation you must pass a language exam.
+> Dokumentus var iesniegt PMLP nodaļā. = Documents can be submitted at an OCMA office.
+* "uzturēšanās atļauja" means… | residence permit | work permit | passport
+* "pagarināt" means… | to extend | to cancel | to submit
+* "pilsonība" means… | citizenship | integration | nationality
+
+# Māksla un literatūra | Art and literature
++ glezna = painting
++ izstāde = exhibition
++ romāns = novel
++ dzejolis = poem
++ autors = author
++ varonis = hero / character
++ sižets = plot
++ recenzija = review
+> Mākslas muzejā ir jauna izstāde. = There is a new exhibition at the art museum.
+> Romāna sižets ir sarežģīts, bet aizraujošs. = The novel's plot is complex but gripping.
+> Viņš uzrakstīja recenziju par izrādi. = He wrote a review of the performance.
+* "izstāde" means… | exhibition | painting | review
+* "sižets" means… | plot | hero | poem
+* "aizraujošs" means… | gripping | boring | difficult
+
+### Writing
+# Eseja | Writing an essay
++ ievads = introduction
++ iztirzājums = main body
++ nobeigums = conclusion
++ tēze = thesis
++ pamatot = to justify
++ apgalvot = to claim
++ turklāt = moreover
++ noslēgumā = in conclusion
+? Structure: ievads (state the thesis), iztirzājums (2–3 arguments with examples), nobeigums (summary and your view). Use linking words: pirmkārt, turklāt, tomēr, tāpēc, noslēgumā.
+> Šajā esejā es apgalvošu, ka valodas apguve paplašina redzesloku. = In this essay I will argue that learning a language broadens your horizons.
+> Turklāt tā palīdz integrēties sabiedrībā. = Moreover, it helps you integrate into society.
+> Noslēgumā jāsaka, ka ieguvumi ir lielāki par grūtībām. = In conclusion, the benefits outweigh the difficulties.
+* "ievads" means… | introduction | conclusion | main body
+* "noslēgumā" means… | in conclusion | moreover | firstly
+* "pamatot" means… | to justify | to claim | to deny
+
+# Kopsavilkums un pārstāsts | Summarising a text
++ kopsavilkums = summary
++ galvenā doma = main idea
++ autors uzskata = the author believes
++ rakstā teikts = the article says
++ īsumā = in short
++ pēc autora domām = in the author's opinion
++ minēt = to mention
++ uzsvērt = to emphasise
+> Rakstā teikts, ka pilsētās trūkst mājokļu. = The article says that cities lack housing.
+> Autors uzsver, ka problēma ir jārisina tūlīt. = The author emphasises that the problem must be solved now.
+> Īsumā, galvenā doma ir šāda… = In short, the main idea is this…
+* "galvenā doma" means… | main idea | main author | headline
+* "uzsvērt" means… | to emphasise | to mention | to summarise
+* "pēc autora domām" means… | in the author's opinion | after the author | the author's thoughts

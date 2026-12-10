@@ -1,0 +1,392 @@
+# B1 levels
+
+## B1.1 | Conversational Latvian | Express opinions, feelings and plans in longer conversations
+### Expressing opinions
+# Viedokļa izteikšana | Giving your opinion
+? To give an opinion: "Manuprāt, …" (In my opinion), "Es domāju, ka …", "Man šķiet, ka …" (It seems to me that…). To agree: "Piekrītu" / "Tev taisnība". To disagree politely: "Es tam nepiekrītu" or "Es gan domāju citādi".
++ manuprāt = in my opinion
++ man šķiet = it seems to me
++ piekrist = to agree
++ Tev taisnība. = You're right.
++ citādi = differently
++ viedoklis = opinion
++ no vienas puses … no otras puses = on the one hand … on the other
++ tomēr = however
+> Manuprāt, Rīga ir ļoti zaļa pilsēta. = In my opinion, Riga is a very green city.
+> Es tam nepiekrītu, jo sabiedriskais transports ir dārgs. = I don't agree, because public transport is expensive.
+> No vienas puses, laukos ir mierīgi, no otras puses, tur grūti atrast darbu. = On the one hand the countryside is peaceful; on the other, it's hard to find work there.
+* "manuprāt" means… | in my opinion | as I said | my mind
+* "Es tam nepiekrītu" means… | I don't agree with that | I don't understand that | I don't like that
+* "tomēr" means… | however | therefore | because
+
+# Saikļi un garāki teikumi | Linking words
+? Join ideas with conjunctions: un (and), bet (but), jo (because), tāpēc (therefore), ja (if), kad (when), lai (in order to), kaut gan (although).
++ tāpēc = therefore / that's why
++ ja = if
++ lai = in order to
++ kaut gan = although
++ vai nu … vai = either … or
++ ne tikai … bet arī = not only … but also
++ turklāt = moreover
++ tādēļ ka = because
+> Es mācos latviešu valodu, lai varētu strādāt Latvijā. = I'm learning Latvian so that I can work in Latvia.
+> Kaut gan bija auksts, mēs gājām peldēties. = Although it was cold, we went swimming.
+> Viņa runā ne tikai latviski, bet arī lietuviski. = She speaks not only Latvian but also Lithuanian.
+* "kaut gan" means… | although | because | if
+* "lai" in "lai varētu" means… | in order to | let | if
+* "turklāt" means… | moreover | however | finally
+
+### Verb forms
+# Saliktie laiki | Compound tenses: I have done
+? The perfect uses "būt" + a past participle (-is / -usi): Es esmu bijis Liepājā (I have been to Liepāja). Participle agrees with the subject: viņš ir aizgājis, viņa ir aizgājusi.
+|# Perfect tense
+| Person | m | f |
+| es | esmu redzējis | esmu redzējusi |
+| tu | esi redzējis | esi redzējusi |
+| viņš / viņa | ir redzējis | ir redzējusi |
+| mēs | esam redzējuši | esam redzējušas |
++ esmu bijis / bijusi = I have been (m / f)
++ esmu redzējis = I have seen
++ ir aizgājis = has left
++ jau = already
++ vēl ne = not yet
++ kādreiz = ever / once
++ nekad = never
++ biju bijis = I had been
+> Vai tu kādreiz esi bijis Latgalē? = Have you ever been to Latgale?
+> Es vēl neesmu redzējusi šo filmu. = I haven't seen this film yet (f).
+> Viņš jau ir aizgājis mājās. = He has already gone home.
+* Vai tu kādreiz ___ Siguldā? (have been, m) | esi bijis | biji | būsi
+* "nekad" means… | never | ever | already
+* Feminine of "esmu redzējis"? | esmu redzējusi | esmu redzēja | esmu redzējuse
+
+# Vēlējuma izteiksme | Conditional: would
+? The conditional adds -tu to the infinitive stem and has ONE form for all persons: es strādātu, tu strādātu, viņi strādātu. Use it for wishes, polite requests and unreal situations with "ja".
++ es gribētu = I would like
++ būtu = would be
++ varētu = could
++ vajadzētu = should
++ ja es būtu = if I were
++ es dotos = I would go
++ prieks = joy
++ loterija = lottery
+> Ja man būtu vairāk laika, es mācītos klavieres. = If I had more time, I would learn piano.
+> Vai jūs varētu man palīdzēt? = Could you help me?
+> Tev vajadzētu vairāk atpūsties. = You should rest more.
+> Ja es laimētu loteriju, es ceļotu pa pasauli. = If I won the lottery, I'd travel around the world.
+* "Tev vajadzētu" means… | You should | You must | You wanted
+* Ja man ___ nauda, es pirktu māju. | būtu | ir | bija
+* The conditional form of "strādāt" for "mēs"? | strādātu | strādātum | strādāsim
+
+# Darbības vārdi ar priedēkļiem | Verb prefixes (intro)
+? Prefixes change the meaning of a verb, often showing direction or completion: iet (go) → ieiet (go in), iziet (go out), aiziet (go away), atnākt (come here), pāriet (cross), noiet (go down / walk off).
+|# Prefixes with iet
+| Prefix | Verb | Meaning |
+| ie- | ieiet | go in |
+| iz- | iziet | go out |
+| aiz- | aiziet | go away |
+| at- | atiet | step away / depart |
+| pār- | pāriet | go across |
+| uz- | uziet | go up |
++ ieiet = to go in
++ iziet = to go out
++ aiziet = to go away / leave
++ atnākt = to come (here)
++ pāriet = to cross / pass
++ uzrakstīt = to write (completely)
++ izlasīt = to read (to the end)
++ nopirkt = to buy (completed)
+> Lūdzu, ieejiet! = Please come in!
+> Es izlasīju visu grāmatu vienā dienā. = I read the whole book in one day.
+> Pārejiet ielu pie luksofora. = Cross the street at the traffic light.
+* "iziet" means… | to go out | to go in | to go up
+* "nopirkt" vs "pirkt": "nopirkt" shows… | a completed action | a repeated action | a future action
+* "aiziet" means… | to go away | to come | to cross
+
+### Talking about life
+# Atmiņas un bērnība | Memories and childhood
+? Tell stories in the past tense with time words: kad es biju mazs (when I was small), agrāk (earlier), toreiz (back then), bieži (often).
++ bērnība = childhood
++ atcerēties = to remember
++ agrāk = earlier / in the past
++ toreiz = back then
++ kad es biju maza = when I was little (f)
++ vecvecāki = grandparents
++ rotaļāties = to play (as a child)
++ aizmirst = to forget
+> Kad es biju mazs, es dzīvoju pie vecvecākiem laukos. = When I was little I lived with my grandparents in the countryside.
+> Toreiz mums nebija interneta. = Back then we didn't have the internet.
+> Es labi atceros savu pirmo skolotāju. = I remember my first teacher well.
+* "atcerēties" means… | to remember | to forget | to repeat
+* "toreiz" means… | back then | now | later
+* "vecvecāki" means… | grandparents | parents | old people
+
+# Nākotnes plāni un sapņi | Plans and dreams
+? Talk about intentions with "plānot" (plan), "gribēt" (want), "sapņot par" (dream about) + accusative, and the future tense.
++ sapnis = dream
++ sapņot par = to dream about
++ mērķis = goal
++ nolemt = to decide
++ cerēt = to hope
++ izdoties = to succeed
++ nākotne = future
++ iespēja = opportunity
+> Es sapņoju par savu kafejnīcu. = I dream about my own café.
+> Mans mērķis ir nokārtot B1 eksāmenu. = My goal is to pass the B1 exam.
+> Ceru, ka man izdosies. = I hope I'll succeed.
+* "mērķis" means… | goal | dream | future
+* "cerēt" means… | to hope | to decide | to dream
+* "Man izdevās" means… | I succeeded | I gave up | I decided
+
+# Attiecības | Relationships
++ attiecības = relationship
++ precējies / precējusies = married (m / f)
++ šķīries = divorced
++ draudzība = friendship
++ iemīlēties = to fall in love
++ satikt = to meet
++ uzticēties = to trust
++ strīdēties = to argue
+? Relationship verbs are often reflexive (-ties): iepazīties (get to know), iemīlēties (fall in love), precēties (marry), strīdēties (argue).
+> Mēs iepazināmies universitātē. = We got to know each other at university.
+> Viņi ir precējušies jau desmit gadus. = They have been married for ten years.
+> Draudzībā svarīgākais ir uzticēties. = In friendship the most important thing is trust.
+* "precējies" means… | married | divorced | engaged
+* "strīdēties" means… | to argue | to trust | to fall in love
+* "draudzība" means… | friendship | relationship | love
+
+### Society
+# Izglītība | Education
++ skola = school
++ universitāte = university
++ studēt = to study (at university)
++ eksāmens = exam
++ nokārtot eksāmenu = to pass an exam
++ atzīme = grade
++ diploms = diploma
++ kursi = course(s)
+? "Mācīties" is to learn / study in general; "studēt" is to study at university. "Pamatskola" = primary + lower secondary, "vidusskola" = secondary school.
+> Es studēju ekonomiku Latvijas Universitātē. = I study economics at the University of Latvia.
+> Viņa nokārtoja eksāmenu ar teicamu atzīmi. = She passed the exam with an excellent grade.
+> Pieaugušie var apmeklēt bezmaksas valodas kursus. = Adults can attend free language courses.
+* "nokārtot eksāmenu" means… | to pass an exam | to fail an exam | to take notes
+* "atzīme" means… | grade | diploma | lesson
+* University study is… | studēt | mācīt | lasīt
+
+# Mediji un ziņas | Media and news
++ ziņas = news
++ avīze = newspaper
++ raidījums = programme / show
++ žurnālists = journalist
++ sociālie tīkli = social media
++ raksts = article
++ notikums = event
++ ziņot = to report
+? Common news verbs: ziņot (report), paziņot (announce), notikt (happen). "Saskaņā ar …" = according to … (+ dative).
+> Es katru rītu lasu ziņas telefonā. = Every morning I read the news on my phone.
+> Vakar pilsētā notika liels koncerts. = Yesterday a big concert took place in the city.
+> Saskaņā ar laika prognozi rīt līs. = According to the forecast it will rain tomorrow.
+* "notikt" means… | to happen | to report | to read
+* "raksts" means… | article | letter | report
+* "saskaņā ar" means… | according to | together with | instead of
+
+# Vide | Environment
++ vide = environment
++ daba = nature
++ atkritumi = rubbish
++ šķirot = to sort (rubbish)
++ piesārņojums = pollution
++ klimata pārmaiņas = climate change
++ taupīt = to save
++ otrreizēja pārstrāde = recycling
+? Latvians care about nature: sorting rubbish, picking up litter on the "Lielā talka" clean-up day each spring.
+> Mēs šķirojam atkritumus: papīru, stiklu un plastmasu. = We sort rubbish: paper, glass and plastic.
+> Lielajā talkā tūkstošiem cilvēku vāc atkritumus. = On the Big Clean-up thousands of people collect rubbish.
+> Lai taupītu enerģiju, izslēdz gaismu! = To save energy, turn off the light!
+* "šķirot" means… | to sort | to throw | to save
+* "piesārņojums" means… | pollution | rubbish | recycling
+* "Lielā talka" is… | a clean-up day | a song festival | a market
+
+## B1.2 | Independent communication | Handle work, formal situations and longer texts
+### Advanced verbs
+# Divdabji | Participles (intro)
+? Participles are verb-adjectives. The most common: -ošs (doing: strādājošs = working), -is/-usi (having done: nogurušais = the tired one), -ts/-ta (done: uzrakstīts = written), and -dams/-dama (while doing).
+|# Common participles
+| Type | Example | Meaning |
+| -ošs | lasošs cilvēks | a reading person |
+| -is / -usi | atbraukušie viesi | the guests who arrived |
+| -ts / -ta | slēgtas durvis | closed door |
+| -dams / -dama | ejot / iedams | while going |
++ slēgts / slēgta = closed
++ atvērts / atvērta = open
++ pārdots = sold
++ uzrakstīts = written
++ strādājošs = working
++ smaidot = smiling (while)
++ ejot = while walking
++ pazīstams = known / familiar
+> Veikals svētdienās ir slēgts. = The shop is closed on Sundays.
+> Viņa ienāca smaidot. = She came in smiling.
+> Šī grāmata ir uzrakstīta pirms simts gadiem. = This book was written a hundred years ago.
+* "slēgts" means… | closed | open | sold
+* "ejot" means… | while walking | having gone | will go
+* "pārdots" means… | sold | bought | given
+
+# Ciešamā kārta | Passive voice
+? The passive is "tikt" (to get) + -ts/-ta participle for actions, and "būt" + participle for states. Māja tiek celta (The house is being built). Māja ir uzcelta (The house has been built).
+|# tikt + participle
+| Tense | Example |
+| present | tiek celts |
+| past | tika celts |
+| future | tiks celts |
++ tikt = to get / be (passive helper)
++ tiek celts = is being built
++ tika atvērts = was opened
++ tiks paziņots = will be announced
++ celt = to build
++ izgudrot = to invent
++ dibināt = to found
++ organizēt = to organise
+> Rīga tika dibināta 1201. gadā. = Riga was founded in 1201.
+> Rezultāti tiks paziņoti rīt. = The results will be announced tomorrow.
+> Jauns tilts pašlaik tiek celts. = A new bridge is being built now.
+* "tika dibināta" means… | was founded | will be founded | is founding
+* Passive helper verb? | tikt | būt | kļūt
+* "tiks paziņots" is… | future passive | past passive | present active
+
+# Atstāstījuma izteiksme | Reported mood (-ot)
+? Latvian has a special form to report what you heard, without vouching for it: ending -ot. Viņš esot slims (He is supposedly ill). Viņi braukšot rīt (They will reportedly go tomorrow).
++ esot = supposedly is
++ bijis = supposedly was (in this mood)
++ būšot = supposedly will be
++ strādājot = supposedly works
++ runā, ka = they say that
++ it kā = as if / supposedly
++ baumas = rumours
++ ziņot = to report
+> Kaimiņš stāsta, ka viņš esot pārdevis māju. = The neighbour says that he has supposedly sold the house.
+> Rīt būšot auksts. = Tomorrow it will apparently be cold.
+> Runā, ka veikals drīz slēgšot. = They say the shop will close soon.
+* "Viņš esot slims" means… | He is supposedly ill | He was ill | He would be ill
+* The reported-mood ending is… | -ot | -tu | -iet
+* "baumas" means… | rumours | news | reports
+
+### Work
+# Darba intervija | Job interview
++ darba intervija = job interview
++ CV / dzīvesgājums = CV
++ pieredze = experience
++ prasmes = skills
++ stiprās puses = strengths
++ vājās puses = weaknesses
++ pieteikties = to apply
++ vakance = vacancy
+? Typical questions: "Pastāstiet par sevi", "Kāpēc vēlaties strādāt pie mums?", "Kāda ir jūsu pieredze?". Answer in the perfect and past tenses.
+> Man ir piecu gadu pieredze mārketingā. = I have five years of experience in marketing.
+> Es vēlos pieteikties uz vakanci. = I would like to apply for the vacancy.
+> Manas stiprās puses ir komunikācija un precizitāte. = My strengths are communication and accuracy.
+* "pieredze" means… | experience | skills | salary
+* "pieteikties" means… | to apply | to resign | to hire
+* "vakance" means… | vacancy | holiday | contract
+
+# Sapulces un prezentācijas | Meetings and presentations
++ darba kārtība = agenda
++ priekšlikums = proposal
++ apspriest = to discuss
++ termiņš = deadline
++ uzdevums = task
++ rezultāts = result
++ atbildīgs = responsible
++ kopsavilkums = summary
+? Useful phrases: "Sāksim!" (Let's start), "Kurš ir atbildīgs par …?", "Kāds ir termiņš?", "Īsumā…" (In short…).
+> Šodienas darba kārtībā ir trīs jautājumi. = There are three items on today's agenda.
+> Kurš ir atbildīgs par šo uzdevumu? = Who is responsible for this task?
+> Termiņš ir nākamā piektdiena. = The deadline is next Friday.
+* "termiņš" means… | deadline | agenda | task
+* "apspriest" means… | to discuss | to present | to decide
+* "kopsavilkums" means… | summary | proposal | result
+
+# Oficiāla vēstule | Formal letters and emails
++ iesniegums = application (official)
++ lūgums = request
++ sūdzība = complaint
++ cienījamais / cienījamā = dear (formal)
++ ar cieņu = respectfully
++ pielikumā = attached
++ informēt = to inform
++ atbilde = reply
+? Structure: greeting (Cienījamā Ozolas kundze!), reason (Rakstu, lai…), details, request (Lūdzu…), closing (Ar cieņu, name).
+> Rakstu, lai informētu jūs par adreses maiņu. = I am writing to inform you of a change of address.
+> Lūdzu, atsūtiet man rēķinu e-pastā. = Please send me the invoice by email.
+> Gaidīšu jūsu atbildi. Ar cieņu, Rosi. = I look forward to your reply. Respectfully, Rosi.
+* "sūdzība" means… | complaint | request | application
+* "Rakstu, lai…" means… | I am writing in order to… | I wrote that… | Write so that…
+* "iesniegums" means… | an official application | a newspaper | a contract
+
+### Society and culture
+# Veselīgs dzīvesveids | Healthy lifestyle
++ dzīvesveids = lifestyle
++ veselīgs = healthy
++ uzturs = diet / nutrition
++ kustēties = to move / exercise
++ stress = stress
++ miegs = sleep
++ atkarība = addiction
++ ieradums = habit
+> Veselīgam dzīvesveidam vajag pietiekami daudz miega. = A healthy lifestyle needs enough sleep.
+> Es cenšos katru dienu kustēties vismaz pusstundu. = I try to exercise at least half an hour every day.
+> Slikti ieradumi ir grūti maināmi. = Bad habits are hard to change.
+* "miegs" means… | sleep | dream | rest
+* "ieradums" means… | habit | addiction | diet
+* "censties" means… | to try | to rest | to sleep
+
+# Latvijas vēsture | Latvian history (basics)
++ vēsture = history
++ neatkarība = independence
++ okupācija = occupation
++ Dziesmotā revolūcija = the Singing Revolution
++ Baltijas ceļš = the Baltic Way
++ valsts = state / country
++ pasludināt = to proclaim
++ atjaunot = to restore
+? Key dates: 18 Nov 1918 independence proclaimed; 1940 Soviet occupation; 23 Aug 1989 the Baltic Way; 4 May 1990 independence restored; 2004 EU and NATO.
+> Latvijas neatkarība tika pasludināta 1918. gada 18. novembrī. = Latvia's independence was proclaimed on 18 November 1918.
+> Baltijas ceļā cilvēki sadevās rokās no Tallinas līdz Viļņai. = In the Baltic Way people joined hands from Tallinn to Vilnius.
+> 1990. gada 4. maijā neatkarība tika atjaunota. = On 4 May 1990 independence was restored.
+* When is Latvia's independence day? | 18 November | 4 May | 23 June
+* "neatkarība" means… | independence | history | occupation
+* "atjaunot" means… | to restore | to proclaim | to occupy
+
+# Kultūra un Dziesmu svētki | Culture and the Song Festival
++ Dziesmu un deju svētki = Song and Dance Festival
++ koris = choir
++ tautasdziesma = folk song
++ daina = Latvian folk quatrain
++ tautastērps = folk costume
++ tradīcija = tradition
++ mantojums = heritage
++ dzejnieks = poet
+? The Song and Dance Festival, held every five years, brings together tens of thousands of singers and is on UNESCO's heritage list. Over a million "dainas" have been collected by Krišjānis Barons.
+> Dziesmu svētkos dzied vairāk nekā desmit tūkstoši koristu. = More than ten thousand choir singers sing at the Song Festival.
+> Krišjānis Barons savāca latviešu dainas. = Krišjānis Barons collected Latvian dainas.
+> Rainis ir viens no slavenākajiem latviešu dzejniekiem. = Rainis is one of the most famous Latvian poets.
+* How often is the Song Festival? | every five years | every year | every ten years
+* "koris" means… | choir | costume | poet
+* "daina" is… | a folk quatrain | a dance | a costume
+
+# Diskusija un argumentēšana | Discussion and arguing a point
++ arguments = argument
++ pierādīt = to prove
++ pirmkārt / otrkārt = firstly / secondly
++ visbeidzot = finally
++ tātad = so / therefore
++ piemēram = for example
++ tieši pretēji = on the contrary
++ secinājums = conclusion
+? Structure an argument: Pirmkārt…, otrkārt…, piemēram…, tātad / secinājumā… Concede first, then argue: "Jā, taču…".
+> Pirmkārt, attālinātais darbs ietaupa laiku. Otrkārt, tas samazina izmaksas. = Firstly, remote work saves time. Secondly, it reduces costs.
+> Jā, taču ne visiem ir piemēroti apstākļi mājās. = Yes, but not everyone has suitable conditions at home.
+> Tātad, manuprāt, vislabākais ir hibrīdais modelis. = So, in my opinion, the hybrid model is best.
+* "pirmkārt" means… | firstly | finally | for example
+* "piemēram" means… | for example | therefore | on the contrary
+* "secinājums" means… | conclusion | argument | proof

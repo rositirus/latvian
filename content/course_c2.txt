@@ -1,0 +1,253 @@
+# C2 levels
+
+## C2.1 | Mastery | Understand virtually everything and express fine shades of meaning
+### Fine grammar
+# Retāki locījumu lietojumi | Rarer uses of the cases
+? The genitive also expresses quality and material: "zelta gredzens" (gold ring), "augsta līmeņa speciālists" (high-level specialist). The dative can mark purpose or possession: "Bērniem ir sava istaba". The locative marks state: "esmu labā noskaņojumā".
++ zelta gredzens = gold ring
++ koka galds = wooden table
++ augsta līmeņa = high-level
++ labā noskaņojumā = in a good mood
++ dienas laikā = during the day
++ pēc būtības = in essence
++ goda vārds = word of honour
++ ar prieku = with pleasure
+> Viņa valkā sudraba rotas. = She wears silver jewellery.
+> Šodien esmu lieliskā noskaņojumā. = Today I'm in an excellent mood.
+> Pēc būtības mēs runājam par vienu un to pašu. = In essence we're talking about the same thing.
+* "koka galds" means… | wooden table | the tree's table | table tree
+* "labā noskaņojumā" means… | in a good mood | in a good place | good-natured
+* In "zelta gredzens", "zelta" is… | genitive of material | nominative | dative
+
+# Izteiksmju sistēma | All verb moods together
+? Latvian verb moods: īstenības (indicative: strādā), atstāstījuma (reported: strādājot), vēlējuma (conditional: strādātu), vajadzības (debitive: jāstrādā), pavēles (imperative: strādā!). They can combine: "viņam esot jāstrādā" (he reportedly has to work).
+|# strādāt in every mood
+| Mood | Form | Meaning |
+| indicative | strādā | works |
+| reported | strādājot | reportedly works |
+| conditional | strādātu | would work |
+| debitive | jāstrādā | has to work |
+| imperative | strādā! / strādājiet! | work! |
+| reported debitive | esot jāstrādā | reportedly has to work |
++ īstenības izteiksme = indicative
++ atstāstījuma izteiksme = reported mood
++ vēlējuma izteiksme = conditional
++ vajadzības izteiksme = debitive
++ pavēles izteiksme = imperative
++ esot jā… = reportedly has to …
++ būtu bijis = would have been
++ lai būtu = so that it would be
+> Viņam esot jāstrādā arī svētdienās. = He reportedly has to work on Sundays as well.
+> Ja es būtu zinājis, es būtu atnācis. = If I had known, I would have come.
+> Lai būtu skaidrs: mēs to neatbalstām. = To be clear: we don't support this.
+* "Ja es būtu zinājis" means… | If I had known | If I know | If I will know
+* Which mood is "strādātu"? | conditional | reported | debitive
+* "esot jāstrādā" combines… | reported + debitive | conditional + imperative | past + future
+
+# Vārdu darināšana padziļināti | Advanced word formation
+? Prefix + suffix together create precise vocabulary: pār- (re-/over: pārdomāt = rethink), sa- (together: sanākt = gather), ap- (around: apspriest = discuss), bez- (without: bezgalīgs = endless), -ums (result: pirkums = purchase), -tājs (agent: dziedātājs = singer).
++ pārdomāt = to rethink / change one's mind
++ sanākt = to gather
++ bezgalīgs = endless
++ pirkums = purchase
++ sasniegums = achievement
++ apdomāt = to consider
++ pārvērtēt = to overestimate / re-evaluate
++ nenovērtēt = to underestimate
+> Es pārdomāju un palikšu mājās. = I changed my mind and will stay home.
+> Tas ir milzīgs sasniegums. = That's a huge achievement.
+> Nenovērtē viņa spējas! = Don't underestimate his abilities!
+* "pārdomāt" means… | to change one's mind | to think a lot | to forget
+* "sasniegums" means… | achievement | arrival | reach
+* "bezgalīgs" means… | endless | headless | careless
+
+### Language and culture
+# Dialekti un izloksnes | Dialects
++ dialekts = dialect
++ izloksne = local subdialect
++ lībiskais dialekts = Livonian-influenced dialect (Kurzeme, Vidzeme coast)
++ vidus dialekts = central dialect (basis of standard)
++ augšzemnieku dialekts = High Latvian dialect (Latgale, Sēlija)
++ latgaliski = in Latgalian
++ literārā valoda = standard language
++ akcents = accent
+? Latvian has three dialects. Standard Latvian is based on the central dialect. In the lībiskais dialekts endings are often dropped; in Latgalian "Labdīn!" is used for "Labdien!".
+> Standarta valoda balstās uz vidus dialektu. = The standard language is based on the central dialect.
+> Kurzemnieki bieži "nokož" galotnes. = People from Kurzeme often "bite off" endings.
+> Latgaliski "paldies" ir "paļdis". = In Latgalian "thank you" is "paļdis".
+* Standard Latvian is based on… | the central dialect | Latgalian | Livonian
+* "izloksne" means… | local subdialect | accent | slang
+* "augšzemnieku dialekts" is spoken in… | Latgale and Sēlija | Kurzeme | Riga only
+
+# Folklora un mitoloģija | Folklore and mythology
++ Dievs = (sky) god
++ Laima = goddess of fate
++ Māra = mother goddess
++ Pērkons = thunder god
++ teika = legend
++ pasaka = fairy tale
++ ticējums = folk belief
++ zīmes = (ornamental) signs
+? Latvian folklore is rich in dainas, legends and ornamental signs (Auseklis star, Saules zīme). Laima decides a person's fate; Pērkons fights evil with thunder.
+> Laima nosaka cilvēka likteni. = Laima determines a person's fate.
+> Auseklīša zīme sargā no ļauna. = The Auseklis sign protects against evil.
+> Tautas pasakās gudrais vienmēr uzvar. = In folk tales the clever one always wins.
+* Laima is the goddess of… | fate | thunder | the sun
+* "teika" means… | legend | song | proverb
+* "Pērkons" is the god of… | thunder | fate | the sea
+
+# Sakāmvārdi un parunas | Proverbs and sayings
++ Kas otram bedri rok, pats iekrīt. = Who digs a pit for another falls in himself.
++ Lēnām brauksi, tālāk tiksi. = Slow and steady wins the race.
++ Darbs dara darītāju. = Work makes the worker.
++ Ko sēsi, to pļausi. = You reap what you sow.
++ Kur divi strīdas, tur trešais iegūst. = When two argue, a third gains.
++ Rīta stunda – zelta stunda. = The early bird catches the worm.
++ Labāk zvirbulis rokā nekā mednis kokā. = A bird in the hand is worth two in the bush.
++ Kā sauc, tā atsaucas. = As you call, so it echoes back.
+> Nesteidzies – lēnām brauksi, tālāk tiksi. = Don't hurry: slow and steady wins.
+> Ko sēsi, to pļausi – tāda ir dzīve. = You reap what you sow: that's life.
+* "Ko sēsi, to pļausi" means… | You reap what you sow | Slow and steady wins | Work makes the worker
+* "Rīta stunda – zelta stunda" matches… | The early bird catches the worm | Time is money | Gold is precious
+* "Lēnām brauksi, tālāk tiksi" means… | Slow and steady wins | Drive fast | Don't travel far
+
+### Mastery skills
+# Tulkošana un starpniecība | Translation and mediation
++ tulkot = to translate
++ tulks = interpreter
++ tulkotājs = translator
++ burtiski = literally
++ pēc jēgas = by meaning
++ atbilsme = equivalent
++ termins = term
++ pārfrāzēt = to paraphrase
+? Good translation follows meaning, not words. "It's raining cats and dogs" is not translated "burtiski", but with a Latvian equivalent: "Līst kā pa spaini" (raining as from a bucket).
+> Šo izteicienu nevar tulkot burtiski. = This expression cannot be translated literally.
+> Latviešu atbilsme būtu "līst kā pa spaini". = The Latvian equivalent would be "it's pouring like from a bucket".
+> Vai jūs varētu to pārfrāzēt vienkāršāk? = Could you paraphrase it more simply?
+* "tulks" is… | an (oral) interpreter | a written text | a dictionary
+* "burtiski" means… | literally | by meaning | quickly
+* "līst kā pa spaini" means… | it's pouring | it's drizzling | it's snowing
+
+## C2.2 | Near-native | Write and speak with native-like precision, style and confidence
+### Writing like a native
+# Pieturzīmes | Punctuation rules
+? Latvian commas are stricter than English: always before subordinate clauses (ka, kas, kur, kad, jo, lai), around participial phrases ("Izlasījis vēstuli, viņš…"), around addresses ("Jāni, nāc!") and before "bet", "taču", "tomēr" contrasts.
++ komats = comma
++ punkts = full stop
++ kols = colon
++ domuzīme = dash
++ pēdiņas = quotation marks („…”)
++ palīgteikums = subordinate clause
++ divdabja teiciens = participial phrase
++ uzruna = form of address
+> Es zinu, ka tu esi noguris. = I know that you are tired.
+> Pārnācis mājās, viņš uzreiz aizmiga. = Having come home, he fell asleep straight away.
+> Anna, lūdzu, aizver logu! = Anna, please close the window!
+* Is a comma needed before "ka"? | always | never | only in long sentences
+* "pēdiņas" are… | quotation marks | brackets | dashes
+* "Pārnācis mājās viņš aizmiga" needs… | a comma after "mājās" | no comma | a full stop
+
+# Pareizrakstība un biežākās kļūdas | Spelling and common mistakes
+? Typical errors even natives make: garumzīmes (bērni not berni), ie vs ē, kopā vai šķirti (kaut kas — separate; nekas — together), and confusing "savs/viņa".
++ garumzīme = macron (long mark)
++ mīkstinājuma zīme = softening mark
++ kopā = written together
++ šķirti = written separately
++ kaut kas = something (separate)
++ nekas = nothing (together)
++ jebkurš = any (together)
++ tā kā = since / as (separate)
+> Pareizi: "kaut kas", nevis "kautkas". = Correct: "kaut kas", not "kautkas".
+> Tā kā bija vēls, mēs devāmies mājās. = Since it was late, we went home.
+> Garumzīme maina nozīmi: "kazas" un "kāzas". = The macron changes meaning: "goats" and "wedding".
+* Correct spelling? | kaut kas | kautkas | kaut-kas
+* "garumzīme" is… | the macron (long mark) | the softening comma | a hyphen
+* "tā kā" means… | since / as | like that | so that
+
+# Stila rediģēšana | Editing for style
++ rediģēt = to edit
++ lieki vārdi = redundant words
++ vienkāršot = to simplify
++ kanceleja = officialese
++ skaidri = clearly
++ kodolīgi = concisely
++ atkārtojums = repetition
++ vārdu krājums = vocabulary
+? Good Latvian style avoids "kanceleja" (heavy officialese like "veikt pārbaudes procesa ietvaros") and repetition. Prefer verbs: "pārbaudīt" instead of "veikt pārbaudi".
+> Nevis "veikt apmaksu", bet "samaksāt". = Not "carry out payment", but "pay".
+> Raksti kodolīgi un skaidri. = Write concisely and clearly.
+> Šajā tekstā ir pārāk daudz atkārtojumu. = There are too many repetitions in this text.
+* Better style: | samaksāt | veikt apmaksu | izdarīt maksāšanu
+* "kodolīgi" means… | concisely | loudly | correctly
+* "kanceleja" in style means… | heavy officialese | a chancellery building | clear writing
+
+### Deep culture
+# Latvija pasaulē | Latvia in the world
++ diaspora = diaspora
++ trimdas latvieši = exile Latvians
++ ārpolitika = foreign policy
++ Eiropas Savienība = European Union
++ NATO = NATO
++ vēstniecība = embassy
++ starptautisks = international
++ sadarbība = cooperation
+> Lielas latviešu kopienas dzīvo Īrijā, Lielbritānijā un ASV. = Large Latvian communities live in Ireland, the UK and the USA.
+> Kopš 2004. gada Latvija ir ES un NATO dalībvalsts. = Since 2004 Latvia has been an EU and NATO member state.
+> Trimdas latvieši saglabāja valodu un tradīcijas. = Exile Latvians preserved the language and traditions.
+* "vēstniecība" means… | embassy | foreign policy | diaspora
+* "trimdas latvieši" are… | Latvians in exile | Latvian tourists | rural Latvians
+* Latvia joined the EU in… | 2004 | 1991 | 2014
+
+# Filozofiski un abstrakti temati | Abstract topics
++ brīvība = freedom
++ atbildība = responsibility
++ taisnīgums = justice
++ vērtības = values
++ jēga = meaning / point
++ apziņa = consciousness
++ morāle = morals
++ pretruna = contradiction
+> Brīvība nav iedomājama bez atbildības. = Freedom is unthinkable without responsibility.
+> Kāda ir dzīves jēga? = What is the meaning of life?
+> Šajā argumentā ir iekšēja pretruna. = There's an internal contradiction in this argument.
+* "atbildība" means… | responsibility | answer | freedom
+* "jēga" means… | meaning / point | joke | sense of smell
+* "pretruna" means… | contradiction | argument | agreement
+
+# Spontāna runa | Spontaneous speech and fillers
++ nu, redz… = well, you see…
++ kā lai saka… = how should I put it…
++ tā teikt = so to speak
++ zini, … = you know, …
++ patiesībā = actually
++ principā = in principle
++ jebkurā gadījumā = in any case
++ ja godīgi = to be honest
+? Natives buy time with fillers: "nu", "kā lai saka", "tā teikt". Using them naturally (not too much!) makes your speech sound fluent.
+> Ja godīgi, es par to vēl neesmu domājis. = To be honest, I haven't thought about it yet.
+> Kā lai saka… tas nav tik vienkārši. = How should I put it… it's not that simple.
+> Jebkurā gadījumā mēs to izdarīsim. = In any case we'll do it.
+* "ja godīgi" means… | to be honest | if possible | in fact
+* "kā lai saka" means… | how should I put it | how do you say | what did he say
+* "jebkurā gadījumā" means… | in any case | by chance | in that case
+
+### C2 exam
+# C2 eksāmena prakse | C-level exam practice
+? The C-level state language test checks: understanding long, complex texts and fast speech; writing an argumentative essay (250+ words); and a speaking part with a monologue and a discussion. Practise every task under time pressure.
+? Writing task: "Vai valsts valodas zināšanām jābūt obligātām visiem iedzīvotājiem?" Write an essay with an introduction, three arguments and a conclusion.
+? Speaking task: talk for 3 minutes about "Tehnoloģiju ietekme uz cilvēku attiecībām", then defend your view against counter-arguments.
++ argumentatīva eseja = argumentative essay
++ monologs = monologue
++ diskusija = discussion
++ pretarguments = counter-argument
++ laika ierobežojums = time limit
++ vērtēšanas kritēriji = assessment criteria
++ valodas pareizība = language accuracy
++ saturs = content
+> Manuprāt, šim jautājumam ir vairākas puses. = In my view, this question has several sides.
+> Pretarguments varētu būt šāds… = A counter-argument could be the following…
+> Noslēgumā gribu uzsvērt, ka… = In conclusion I'd like to emphasise that…
+* "pretarguments" means… | counter-argument | main argument | proof
+* "valodas pareizība" means… | language accuracy | language policy | spelling only
+* "monologs" is… | speaking alone at length | a dialogue | an essay

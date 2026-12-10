@@ -1,0 +1,1094 @@
+# Structured course (CEFR A0–A2.2)
+# Format: ## LEVEL | title | can-do · ### Module · # Lesson | English · ? text · + word = en · > line = en · |table · * question | right | wrong | wrong
+
+## A0 | Getting started | Read and pronounce Latvian and use your first phrases
+### Welcome
+# Latvija un latviešu valoda | Latvia and the Latvian language
+? Latvian (latviešu valoda) is a Baltic language spoken by about 1.5 million people. Its only living relative is Lithuanian. It uses the Latin alphabet with a few extra marks: a line over a vowel (ā, ē, ī, ū) makes it long, a hook (č, š, ž) changes the sound, and a comma under a letter (ģ, ķ, ļ, ņ) softens it.
+? Stress is almost always on the FIRST syllable. Words change their endings depending on their role in a sentence (cases), so word order is quite free.
+? How to use this course: go through the lessons in order. Read the explanation, learn the words, listen to the dialogue, do the practice, then take the test at the end of each level (A0, A1.1, A1.2, A2.1, A2.2). Your progress is saved in this browser.
++ Latvija = Latvia
++ latviešu valoda = the Latvian language
++ latvietis / latviete = a Latvian (man / woman)
++ Rīga = Riga
++ jā = yes
++ nē = no
++ paldies = thank you
++ lūdzu = please / you're welcome
+> Es mācos latviešu valodu. = I am learning Latvian.
+> Latvijas galvaspilsēta ir Rīga. = The capital of Latvia is Riga.
+> Paldies! – Lūdzu! = Thank you! – You're welcome!
+* Where is stress in most Latvian words? | on the first syllable | on the last syllable | on the second syllable
+* What does the line in "ā" mean? | the vowel is long | the vowel is silent | the vowel is stressed
+* "Paldies" means… | thank you | please | hello
+
+# Alfabēts | Alphabet and pronunciation
+? Latvian is written almost exactly as it is pronounced. Learn the special letters once and you can read any word aloud.
+? Long vowels (ā ē ī ū) are held about twice as long. "c" is always "ts", "č" is "ch", "š" is "sh", "ž" is like the "s" in pleasure, "j" is like English "y". "ģ" and "ķ" are soft, close to "dy" and "ty"; "ļ" is like "lli" in million and "ņ" like "ny" in canyon.
+|# Special letters
+| Letter | Sounds like | Example |
+| ā | a in father | māja (house) |
+| c | ts in cats | cena (price) |
+| č | ch in church | četri (four) |
+| š | sh in ship | šodien (today) |
+| ž | s in pleasure | žurnāls (magazine) |
+| j | y in yes | jā (yes) |
+| ģ | dy | ģimene (family) |
+| ķ | ty | ķirsis (cherry) |
+| ļ | lli in million | ļoti (very) |
+| ņ | ny in canyon | ņemt (to take) |
++ māja = house
++ cena = price
++ četri = four
++ šodien = today
++ ģimene = family
++ ļoti = very
++ ņemt = to take
++ jūra = sea
+> Mana māja ir pie jūras. = My house is by the sea.
+> Šodien ir ļoti labi. = Today is very good.
+* How is "c" in "cena" pronounced? | ts | k | s
+* Which letter sounds like English "y"? | j | g | i
+* "ļoti" means… | very | today | house
+* How do you write the "sh" sound? | š | ž | č
+
+# Pirmie vārdi | First useful phrases
+? Before any grammar, learn a handful of phrases that help in every conversation: how to say you don't understand, ask someone to slow down, or ask how to say something in Latvian.
++ atvainojiet = excuse me / sorry (polite)
++ Es nesaprotu. = I don't understand.
++ Lūdzu, runājiet lēnāk. = Please speak more slowly.
++ Lūdzu, atkārtojiet. = Please repeat.
++ Kā to saka latviski? = How do you say that in Latvian?
++ Ko tas nozīmē? = What does that mean?
++ Es runāju tikai mazliet latviski. = I only speak a little Latvian.
++ Vai jūs runājat angliski? = Do you speak English?
+> Atvainojiet, es nesaprotu. = Sorry, I don't understand.
+> Lūdzu, runājiet lēnāk. = Please speak more slowly.
+> Kā to saka latviski? – Tas ir "ābols". = How do you say that in Latvian? – That's "ābols".
+* "Es nesaprotu" means… | I don't understand | I don't know | I can't
+* How do you ask someone to speak more slowly? | Lūdzu, runājiet lēnāk. | Lūdzu, atkārtojiet. | Kā to saka latviski?
+* "atvainojiet" means… | excuse me | thank you | goodbye
+
+## A1.1 | First conversations | Introduce yourself, talk about family, count and tell the time
+### Introducing yourself
+# Iepazīšanās | Introductions and greetings
+? To greet someone say "Labdien!" (good day, polite) or "Sveiki!" (hi). "Čau!" is very informal. Latvian has two "you": "tu" for friends, family and children, and "jūs" for strangers, older people and more than one person.
+? To give your name say "Mani sauc …" (literally "they call me …"). To ask: "Kā tevi sauc?" (informal) or "Kā jūs sauc?" (polite).
++ labdien = good day / hello
++ labrīt = good morning
++ labvakar = good evening
++ sveiki = hi
++ uz redzēšanos = goodbye
++ ar labunakti = good night
++ Kā tevi sauc? = What is your name? (informal)
++ Mani sauc … = My name is …
++ Kā jums iet? = How are you? (polite)
++ Labi, paldies. = Fine, thank you.
++ Patīkami iepazīties. = Nice to meet you.
+> A: Labdien! Mani sauc Anna. Kā jūs sauc? = A: Good day! My name is Anna. What is your name?
+> B: Labdien! Mani sauc Jānis. = B: Good day! My name is Jānis.
+> A: Patīkami iepazīties! Kā jums iet? = A: Nice to meet you! How are you?
+> B: Labi, paldies. Un jums? = B: Fine, thank you. And you?
+> A: Arī labi. Uz redzēšanos! = A: Also fine. Goodbye!
+* You meet your new boss. You say… | Labdien! | Čau! | Ar labunakti!
+* "Mani sauc Anna" means… | My name is Anna | I call Anna | Anna is calling
+* Which "you" is polite? | jūs | tu | viņš
+* How do you say "goodbye"? | uz redzēšanos | labrīt | lūdzu
+
+# Darbības vārds "būt" | The verb "to be"
+? "Būt" (to be) is irregular. Note that "he/she/they" all share one form: "ir". The negative is "neesmu, neesi, nav…".
+|# būt – present
+| Person | yes | no |
+| es (I) | esmu | neesmu |
+| tu (you) | esi | neesi |
+| viņš / viņa (he / she) | ir | nav |
+| mēs (we) | esam | neesam |
+| jūs (you pl./polite) | esat | neesat |
+| viņi / viņas (they) | ir | nav |
++ es esmu = I am
++ tu esi = you are
++ viņš ir = he is
++ viņa ir = she is
++ mēs esam = we are
++ jūs esat = you are (pl.)
++ viņi ir = they are
++ nav = is not / are not
++ noguris / nogurusi = tired (m / f)
++ priecīgs / priecīga = happy (m / f)
+> Es esmu Anna. = I am Anna.
+> Mēs esam draugi. = We are friends.
+> Viņš nav mājās. = He is not at home.
+> Vai tu esi noguris? – Nē, es neesmu noguris. = Are you tired? – No, I am not tired.
+* Mēs ___ studenti. | esam | ir | esat
+* Viņa ___ mājās. (is not) | nav | neesmu | neesi
+* Tu ___ priecīgs. | esi | esmu | ir
+* "viņi ir" means… | they are | we are | he is
+
+# No kurienes tu esi? | Where are you from?
+? "No kurienes tu esi?" = Where are you from? Answer "Es esmu no …" + country in the genitive (most end in -as / -es / -s): no Latvijas, no Vācijas, no Anglijas. Nationalities have m/f forms.
++ No kurienes jūs esat? = Where are you from? (polite)
++ Es esmu no … = I am from …
++ no Latvijas = from Latvia
++ no Anglijas = from England
++ no Amerikas = from America
++ no Vācijas = from Germany
++ no Krievijas = from Russia
++ angļu valoda = English (language)
++ Vai jūs runājat angliski? = Do you speak English?
++ Es runāju mazliet latviski. = I speak a little Latvian.
+> A: No kurienes tu esi? = A: Where are you from?
+> B: Es esmu no Anglijas, bet es dzīvoju Rīgā. = B: I'm from England, but I live in Riga.
+> A: Tu runā latviski ļoti labi! = A: You speak Latvian very well!
+> B: Paldies, es runāju tikai mazliet. = B: Thanks, I only speak a little.
+* "Es esmu no Vācijas" means… | I am from Germany | I live in Germany | I speak German
+* "latviski" means… | in Latvian | Latvia | a Latvian man
+* How do you ask a stranger where they are from? | No kurienes jūs esat? | Kā tevi sauc? | Kur tu dzīvo?
+
+### People and family
+# Ģimene | Family
+? Nouns have gender. Most masculine nouns end in -s, -š or -is (brālis, tēvs); most feminine nouns end in -a or -e (māsa, māte). "Man ir …" means "I have …".
++ māte / mamma = mother / mum
++ tēvs / tētis = father / dad
++ brālis = brother
++ māsa = sister
++ dēls = son
++ meita = daughter
++ vīrs = husband
++ sieva = wife
++ bērns / bērni = child / children
++ vecmāmiņa = grandmother
++ vectēvs = grandfather
+> Šī ir mana ģimene. = This is my family.
+> Man ir viens brālis un divas māsas. = I have one brother and two sisters.
+> Mans tēvs ir ārsts, un mana māte ir skolotāja. = My father is a doctor and my mother is a teacher.
+> Vai tev ir bērni? – Jā, man ir dēls. = Do you have children? – Yes, I have a son.
+* "brālis" means… | brother | father | son
+* "meita" is… | daughter | wife | sister
+* "Man ir māsa" means… | I have a sister | I am a sister | My sister is
+* Which word is feminine? | sieva | vīrs | dēls
+
+# Lietvārdi | Nouns: gender and plural
+? Every noun is masculine or feminine. The ending tells you which, and the plural is made by changing the ending.
+|# Singular → plural
+| Ending | Singular | Plural |
+| -s (m) | galds (table) | galdi |
+| -š (m) | vējš (wind) | vēji |
+| -is (m) | brālis | brāļi |
+| -us (m) | tirgus (market) | tirgi |
+| -a (f) | grāmata (book) | grāmatas |
+| -e (f) | upe (river) | upes |
+? Masculine -s/-š/-is → -i. Feminine -a/-e → -as/-es. A few words like "sirds" (heart, f) end in -s but are feminine — learn them as exceptions.
++ galds = table
++ krēsls = chair
++ grāmata = book
++ pildspalva = pen
++ logs = window
++ durvis = door (always plural)
++ dators = computer
++ telefons = phone
++ soma = bag
++ istaba = room
+> Istabā ir galds un divi krēsli. = In the room there is a table and two chairs.
+> Uz galda ir grāmatas. = There are books on the table.
+> Kur ir mana soma? = Where is my bag?
+* Plural of "galds"? | galdi | galdas | galdes
+* Plural of "grāmata"? | grāmatas | grāmati | grāmates
+* "krēsls" is… | masculine | feminine | neuter
+* "durvis" means… | door | window | room
+
+# Piederības vietniekvārdi | My, your, his…
+? "Mans" (my) and "tavs" (your) change with gender and number like adjectives. "Viņa" (his/her) and "mūsu, jūsu, viņu" (our, your, their) never change.
+|# Possessives
+|  | m. sg | f. sg | m. pl | f. pl |
+| my | mans | mana | mani | manas |
+| your (tu) | tavs | tava | tavi | tavas |
+| his / her | viņa | viņas | viņa | viņas |
+| our / your / their | mūsu / jūsu / viņu | (same) | (same) | (same) |
++ mans / mana = my (m / f)
++ tavs / tava = your (m / f)
++ viņa = his
++ viņas = her
++ mūsu = our
++ jūsu = your (pl. / polite)
++ viņu = their
++ draugs / draudzene = friend (m / f)
+> Šī ir mana draudzene Līga. = This is my friend Līga.
+> Vai tas ir tavs telefons? = Is that your phone?
+> Mūsu dzīvoklis ir mazs. = Our flat is small.
+> Viņas brālis dzīvo Liepājā. = Her brother lives in Liepāja.
+* ___ māja (my) | mana | mans | mani
+* ___ draugi (your, tu) | tavi | tavs | tava
+* "mūsu" means… | our | my | their
+* "viņas māte" means… | her mother | his mother | their mother
+
+### Numbers and time
+# Skaitļa vārds | Numbers
+? 1–9 have m/f forms when used with a noun: viens galds / viena grāmata, divi galdi / divas grāmatas. 11–19 end in -padsmit, tens end in -desmit.
+|# Numbers
+| 1 viens / viena | 2 divi / divas | 3 trīs | 4 četri / četras |
+| 5 pieci / piecas | 6 seši / sešas | 7 septiņi / septiņas | 8 astoņi / astoņas |
+| 9 deviņi / deviņas | 10 desmit | 11 vienpadsmit | 12 divpadsmit |
+| 20 divdesmit | 30 trīsdesmit | 100 simts | 1000 tūkstotis |
++ viens = one
++ divi = two
++ trīs = three
++ četri = four
++ pieci = five
++ seši = six
++ septiņi = seven
++ astoņi = eight
++ deviņi = nine
++ desmit = ten
++ divdesmit = twenty
++ simts = hundred
++ Cik? = How many? / How much?
+> Cik tev ir gadu? – Man ir divdesmit pieci gadi. = How old are you? – I'm 25.
+> Mans telefona numurs ir divi, seši, četri… = My phone number is two, six, four…
+> Cik maksā? – Trīs eiro. = How much is it? – Three euros.
+* 7 = | septiņi | seši | astoņi
+* 12 = | divpadsmit | divdesmit | divi
+* ___ grāmatas (2) | divas | divi | viena
+* "Cik tev ir gadu?" asks… | your age | your name | the time
+
+# Laiks | Time, days and months
+? "Cik ir pulkstenis?" = What time is it? Answer "Pulkstenis ir trīs" (It's three). "Half past" is said towards the next hour: "pusčetri" = 3:30 (half to four). Days and months are written with a small letter.
++ Cik ir pulkstenis? = What time is it?
++ pulkstenis ir … = it is … o'clock
++ pusdivi = half past one
++ pirmdiena = Monday
++ otrdiena = Tuesday
++ trešdiena = Wednesday
++ ceturtdiena = Thursday
++ piektdiena = Friday
++ sestdiena = Saturday
++ svētdiena = Sunday
++ šodien / rīt / vakar = today / tomorrow / yesterday
++ janvāris = January
++ maijs = May
+> Cik ir pulkstenis? – Pulkstenis ir desmit. = What time is it? – It's ten.
+> Šodien ir piektdiena. = Today is Friday.
+> Mēs tiekamies rīt pusseptiņos. = We meet tomorrow at half past six.
+> Mana dzimšanas diena ir maijā. = My birthday is in May.
+* "pusdivi" is… | 1:30 | 2:30 | 12:30
+* The day after "pirmdiena"? | otrdiena | trešdiena | svētdiena
+* "rīt" means… | tomorrow | yesterday | today
+* "Cik ir pulkstenis?" means… | What time is it? | How much is it? | How old are you?
+
+### Building sentences
+# Darbības vārdi | Verbs in the present tense
+? Verbs change by person. Three common patterns: runāt (to speak) → es runāju, tu runā, viņš runā, mēs runājam, jūs runājat, viņi runā. Notice that he/she/they share a form, as with "būt".
+|# runāt (to speak) / dzīvot (to live) / lasīt (to read)
+| es | runāju | dzīvoju | lasu |
+| tu | runā | dzīvo | lasi |
+| viņš/viņa/viņi | runā | dzīvo | lasa |
+| mēs | runājam | dzīvojam | lasām |
+| jūs | runājat | dzīvojat | lasāt |
++ runāt = to speak
++ dzīvot = to live
++ lasīt = to read
++ strādāt = to work
++ mācīties = to study / learn
++ gatavot = to cook
++ skatīties = to watch
++ klausīties = to listen
++ katru dienu = every day
++ vakarā = in the evening
+> Es dzīvoju Rīgā un strādāju birojā. = I live in Riga and work in an office.
+> Vakarā mēs skatāmies filmu. = In the evening we watch a film.
+> Ko tu dari? – Es lasu grāmatu. = What are you doing? – I'm reading a book.
+> Viņi runā latviski un angliski. = They speak Latvian and English.
+* Mēs ___ Rīgā. (dzīvot) | dzīvojam | dzīvo | dzīvoju
+* Es ___ latviski. (runāt) | runāju | runā | runājam
+* Viņa ___ grāmatu. (lasīt) | lasa | lasu | lasām
+* "gatavot" means… | to cook | to read | to work
+
+# Jautājumi un noliegums | Questions and negative sentences
+? Yes/no questions start with "Vai": Vai tu runā latviski? (Do you speak Latvian?). Word order stays the same as in a statement.
+? Question words: kas (what/who), kur (where), kad (when), kāpēc (why), kā (how), cik (how much/many), kurš/kura (which).
+? To make a verb negative, add "ne-" directly to it: runāju → nerunāju, strādā → nestrādā. "Būt" is special: ir → nav.
++ vai = (question word for yes/no)
++ kas = what / who
++ kur = where
++ kad = when
++ kāpēc = why
++ kā = how
++ kurš / kura = which (m / f)
++ nerunāju = I don't speak
+> Vai tu strādā? – Nē, es nestrādāju, es mācos. = Do you work? – No, I don't work, I study.
+> Kad tu nāc mājās? = When are you coming home?
+> Kāpēc tu mācies latviešu valodu? = Why are you learning Latvian?
+> Es nezinu, kur viņš ir. = I don't know where he is.
+* Which word starts a yes/no question? | Vai | Kas | Kur
+* Negative of "es strādāju"? | es nestrādāju | es ne strādāju | es strādāju nē
+* "kāpēc" means… | why | when | how
+* "Kad?" asks about… | time | place | reason
+
+# Tas, tā, tie, tās | This, that, these
+? "Tas" (that/it) and "šis" (this) change with gender and number. Use "tas" for masculine, "tā" for feminine, "tie" for masculine plural, "tās" for feminine plural. "Kas tas ir?" = What is that?
+|# Demonstratives
+|  | masc. | fem. |
+| that (sg) | tas | tā |
+| those (pl) | tie | tās |
+| this (sg) | šis | šī |
+| these (pl) | šie | šīs |
++ Kas tas ir? = What is that?
++ tas = that / it (m)
++ tā = that / it (f)
++ tie = those (m)
++ tās = those (f)
++ šis = this (m)
++ šī = this (f)
++ kas = what / who
+> Kas tas ir? – Tas ir dators. = What is that? – That is a computer.
+> Kas tā ir? – Tā ir soma. = What is that? – That is a bag.
+> Šīs grāmatas ir jaunas. = These books are new.
+> Šis telefons ir mans. = This phone is mine.
+* ___ ir grāmata. (that, feminine) | Tā | Tas | Tie
+* ___ ir krēsli. (those, masculine) | Tie | Tās | Tā
+* "šī soma" means… | this bag | that bag | these bags
+* "Kas tas ir?" means… | What is that? | Who are you? | Where is it?
+
+# Profesijas | Jobs
+? Most jobs have a masculine and feminine form: skolotājs / skolotāja. Ask "Ko jūs darāt?" (What do you do?) or "Par ko jūs strādājat?" (What do you work as?). Answer "Es strādāju par …" + job in the accusative-like form ending in -u: par skolotāju, par ārstu.
++ skolotājs / skolotāja = teacher (m / f)
++ ārsts / ārste = doctor
++ students / studente = student
++ pārdevējs / pārdevēja = shop assistant
++ programmētājs = programmer
++ inženieris = engineer
++ šoferis = driver
++ medmāsa = nurse
++ strādāt = to work
++ Par ko jūs strādājat? = What do you work as?
+> A: Par ko tu strādā? = A: What do you work as?
+> B: Es strādāju par programmētāju. Un tu? = B: I work as a programmer. And you?
+> A: Es esmu studente. Es studēju medicīnu. = A: I am a student (f). I study medicine.
+* Feminine of "skolotājs"? | skolotāja | skolotājis | skolotāje
+* "Es strādāju par ārstu" means… | I work as a doctor | I go to the doctor | The doctor works
+* "medmāsa" is… | nurse | sister | doctor
+
+## A1.2 | Survival Latvian | Shop, order food, find your way and describe people
+### Having and liking
+# Man ir / man patīk | I have, I like
+? Latvian says "to me is" for "I have": man ir. "I like" is "man patīk" (to me it pleases). The person goes in the dative: man (to me), tev (to you), viņam (to him), viņai (to her), mums, jums, viņiem.
+|# Dative pronouns
+| es → man | tu → tev | viņš → viņam | viņa → viņai |
+| mēs → mums | jūs → jums | viņi → viņiem | viņas → viņām |
++ man ir = I have
++ man nav = I don't have
++ man patīk = I like
++ man nepatīk = I don't like
++ tev patīk = you like
++ kafija = coffee
++ tēja = tea
++ mūzika = music
++ sports = sport
++ suns = dog
++ kaķis = cat
+> Man ir suns un divi kaķi. = I have a dog and two cats.
+> Man nav mašīnas. = I don't have a car.
+> Vai tev patīk kafija? – Nē, man patīk tēja. = Do you like coffee? – No, I like tea.
+> Viņai ļoti patīk mūzika. = She really likes music.
+* "Man patīk sports" means… | I like sport | I do sport | I have sport
+* ___ ir kaķis. (he has) | Viņam | Viņš | Viņai
+* "Man nav suņa" means… | I don't have a dog | My dog isn't here | I am not a dog
+* How do you say "we have"? | mums ir | mēs esam | mums patīk
+
+# Ēdienreizes | Meals and food
+? Meals: brokastis (breakfast), pusdienas (lunch), vakariņas (dinner) — all are plural words. "Ēst brokastis" = to eat breakfast. "Labu apetīti!" = Enjoy your meal!
++ brokastis = breakfast
++ pusdienas = lunch
++ vakariņas = dinner
++ gaļa = meat
++ zivs = fish
++ dārzeņi = vegetables
++ augļi = fruit
++ zupa = soup
++ kartupeļi = potatoes
++ rupjmaize = rye bread
++ garšīgs / garšīga = tasty
++ Labu apetīti! = Enjoy your meal!
+> Brokastīs es ēdu putru un dzeru kafiju. = For breakfast I eat porridge and drink coffee.
+> Pusdienās mēs ēdam zupu. = For lunch we eat soup.
+> Šī zupa ir ļoti garšīga! = This soup is very tasty!
+> Vai tu ēd gaļu? – Nē, es esmu veģetāriete. = Do you eat meat? – No, I'm a vegetarian (f).
+* "vakariņas" are… | dinner | lunch | breakfast
+* "garšīgs" means… | tasty | hungry | sweet
+* What do you say before eating? | Labu apetīti! | Daudz laimes! | Uz redzēšanos!
+
+# Laikapstākļi | Weather and seasons
+? To talk about weather Latvian often uses "ir" + adjective or a verb: Ir silts (It's warm), Līst (It's raining), Snieg (It's snowing). "Kāds šodien ir laiks?" = What's the weather like today?
++ Kāds ir laiks? = What's the weather like?
++ silts / auksts = warm / cold
++ karsts = hot
++ līst = it's raining
++ snieg = it's snowing
++ saule spīd = the sun is shining
++ vējš = wind
++ ziema = winter
++ pavasaris = spring
++ vasara = summer
++ rudens = autumn
++ grādi = degrees
+> Kāds šodien ir laiks? – Šodien ir auksts un līst. = What's the weather like today? – It's cold and raining.
+> Ziemā Latvijā bieži snieg. = In winter it often snows in Latvia.
+> Vasarā ir silts, un saule spīd. = In summer it's warm and the sun shines.
+> Ārā ir mīnus desmit grādi. = It's minus ten degrees outside.
+* "līst" means… | it's raining | it's snowing | it's windy
+* "ziemā" means… | in winter | in summer | in spring
+* "auksts" means… | cold | hot | warm
+
+### Shopping
+# Akuzatīvs | The accusative (direct object)
+? The thing you buy, see, eat or want is in the accusative. Singular endings: -s/-š/-is → -u, -a → -u, -e → -i. Plural: -i → -us, -as → -as, -es → -es. Prepositions "par", "pa", "caur" and "uz" (onto) are also used with the accusative in the singular.
+|# Accusative singular
+| Nominative | Accusative |
+| galds | galdu |
+| brālis | brāli |
+| kafija | kafiju |
+| maize | maizi |
+| tirgus | tirgu |
++ pirkt = to buy
++ ēst = to eat
++ dzert = to drink
++ gribēt = to want
++ redzēt = to see
++ maize = bread
++ piens = milk
++ ābols = apple
++ siers = cheese
++ ūdens = water
+> Es gribu kafiju. = I want a coffee.
+> Viņš ēd maizi ar sieru. = He eats bread with cheese.
+> Mēs pērkam pienu un ābolus. = We are buying milk and apples.
+> Vai tu redzi manu brāli? = Do you see my brother?
+* Es dzeru ___. (kafija) | kafiju | kafija | kafijas
+* Viņš ēd ___. (maize) | maizi | maizu | maize
+* Es redzu ___. (galds) | galdu | galdi | galds
+* "Es gribu ūdeni" means… | I want water | I have water | Water is here
+
+# Iepirkšanās | Shopping, café and restaurant
+? Useful patterns: "Es vēlos …" / "Es gribētu …" (I would like …) + accusative. "Cik tas maksā?" = How much does it cost? "Vai var maksāt ar karti?" = Can I pay by card?
++ veikals = shop
++ kafejnīca = café
++ restorāns = restaurant
++ Cik tas maksā? = How much does it cost?
++ Es gribētu … = I would like …
++ rēķins = the bill
++ Lūdzu, rēķinu! = The bill, please!
++ maksāt ar karti = to pay by card
++ skaidrā naudā = in cash
++ izmērs = size
++ dārgs / lēts = expensive / cheap
++ maisiņš = (shopping) bag
+> A: Labdien! Ko jūs vēlaties? = A: Hello! What would you like?
+> B: Es gribētu vienu kafiju ar pienu un kūku, lūdzu. = B: I'd like one coffee with milk and a cake, please.
+> A: Lūdzu. Tas būs pieci eiro. = A: Here you are. That will be five euros.
+> B: Vai var maksāt ar karti? = B: Can I pay by card?
+> A: Jā, protams. Vai vajag maisiņu? = A: Yes, of course. Do you need a bag?
+* "Cik tas maksā?" means… | How much does it cost? | What time is it? | What is that?
+* How do you ask for the bill? | Lūdzu, rēķinu! | Lūdzu, kafiju! | Paldies, nē!
+* "lēts" means… | cheap | expensive | size
+* "skaidrā naudā" means… | in cash | by card | for free
+
+# Cilvēki | People and appearance
+? Adjectives agree with the noun: garš vīrietis (tall man), gara sieviete (tall woman). Masculine adjectives end in -s/-š, feminine in -a.
++ vīrietis = man
++ sieviete = woman
++ garš / gara = tall
++ īss / īsa = short
++ jauns / jauna = young
++ vecs / veca = old
++ skaists / skaista = beautiful
++ draudzīgs / draudzīga = friendly
++ mati = hair
++ acis = eyes
++ zils / zila = blue
++ brūns / brūna = brown
+> Mana māsa ir gara, un viņai ir gari, brūni mati. = My sister is tall and has long brown hair.
+> Viņš ir jauns un ļoti draudzīgs. = He is young and very friendly.
+> Viņai ir zilas acis. = She has blue eyes.
+* ___ sieviete (tall) | gara | garš | gari
+* "draudzīgs" means… | friendly | young | beautiful
+* "acis" means… | eyes | hair | face
+
+### Getting around
+# Darbības vārds "iet" | The verb "to go"
+? "Iet" (to go on foot) is irregular. "Braukt" means to go by vehicle. Use "uz" + accusative for "to": uz darbu (to work), uz veikalu (to the shop).
+|# iet / braukt
+| es | eju | braucu |
+| tu | ej | brauc |
+| viņš/viņa/viņi | iet | brauc |
+| mēs | ejam | braucam |
+| jūs | ejat | braucat |
++ iet = to go (on foot)
++ braukt = to go (by vehicle), drive
++ nākt = to come
++ uz darbu = to work
++ uz mājām = home(wards)
++ uz skolu = to school
++ kājām = on foot
++ šodien vakarā = this evening
+> Es eju uz darbu kājām. = I walk to work.
+> Rīt mēs braucam uz Jūrmalu. = Tomorrow we're going to Jūrmala.
+> Vai tu nāc? – Jā, es nāku! = Are you coming? – Yes, I'm coming!
+* Es ___ uz veikalu. (iet) | eju | iet | ejam
+* Mēs ___ uz Siguldu ar vilcienu. | braucam | ejam | braucu
+* "nākt" means… | to come | to go | to drive
+
+# Kur un uz kurieni? | Where and where to
+? "Kur?" asks where something is; the answer uses the locative: -ā / -ē / -ī / -ū (Rīgā, skolā, mājā). "Uz kurieni?" asks where to; the answer uses "uz" + accusative (uz Rīgu, uz skolu).
+|# Locative singular
+| Nominative | Locative (in/at) |
+| Rīga | Rīgā |
+| veikals | veikalā |
+| skola | skolā |
+| pilsēta | pilsētā |
+| parks | parkā |
++ Kur? = Where?
++ Uz kurieni? = Where to?
++ pa labi = on the right
++ pa kreisi = on the left
++ taisni = straight on
++ tuvu / tālu = near / far
++ blakus = next to
++ iela = street
++ centrs = centre
++ stacija = station
+> Kur ir stacija? – Taisni un tad pa labi. = Where is the station? – Straight on and then right.
+> Es dzīvoju centrā, blakus parkam. = I live in the centre, next to the park.
+> Uz kurieni tu ej? – Uz bibliotēku. = Where are you going? – To the library.
+* Es dzīvoju ___. (Rīga, in) | Rīgā | Rīgu | Rīga
+* Es braucu ___ Rīgu. | uz | no | ar
+* "pa kreisi" means… | on the left | on the right | straight on
+* "tālu" means… | far | near | next to
+
+# Ar un par | With and about
+? "Ar" (with, by) takes the accusative in the singular: ar draugu (with a friend), ar autobusu (by bus). "Par" means "about" or "for": runāt par darbu (talk about work), paldies par palīdzību (thanks for the help).
++ ar = with / by
++ par = about / for
++ ar draugu = with a friend
++ ar autobusu = by bus
++ runāt par = to talk about
++ domāt par = to think about
++ paldies par … = thanks for …
++ bez = without
+> Es eju uz kino ar draudzeni. = I'm going to the cinema with a friend (f).
+> Mēs runājam par ceļojumu. = We are talking about the trip.
+> Paldies par dāvanu! = Thanks for the present!
+> Kafiju bez cukura, lūdzu. = Coffee without sugar, please.
+* Es braucu ___ vilcienu. (by) | ar | par | uz
+* Paldies ___ palīdzību. | par | ar | uz
+* "bez" means… | without | with | about
+
+# Transports | Transport
+? Riga has buses (autobuss), trams (tramvajs) and trolleybuses (trolejbuss). You buy a ticket (biļete) and validate it. "Kura pietura?" = Which stop?
++ autobuss = bus
++ tramvajs = tram
++ trolejbuss = trolleybus
++ vilciens = train
++ taksometrs = taxi
++ lidmašīna = plane
++ biļete = ticket
++ pietura = stop
++ lidosta = airport
++ izkāpt = to get off
++ Kad atiet vilciens? = When does the train leave?
+> Vienu biļeti uz Siguldu, lūdzu. = One ticket to Sigulda, please.
+> Kurš autobuss iet uz lidostu? – Divdesmit otrais. = Which bus goes to the airport? – Number 22.
+> Man jāizkāpj nākamajā pieturā. = I have to get off at the next stop.
+* "pietura" means… | stop | ticket | station
+* "lidosta" means… | airport | plane | taxi
+* "vilciens" means… | train | tram | bus
+
+### Everyday verbs and home
+# Neregulārie darbības vārdi | Irregular verbs
+? A few very common verbs are irregular. Learn them as a set: ēst (eat), dzert (drink), dot (give), gribēt (want), varēt (can).
+|# Present tense
+| es | ēdu | dzeru | dodu | gribu | varu |
+| tu | ēd | dzer | dod | gribi | vari |
+| viņš/viņi | ēd | dzer | dod | grib | var |
+| mēs | ēdam | dzeram | dodam | gribam | varam |
+| jūs | ēdat | dzerat | dodat | gribat | varat |
++ ēst = to eat
++ dzert = to drink
++ dot = to give
++ gribēt = to want
++ varēt = can / to be able
++ zināt = to know
++ Es nezinu. = I don't know.
++ Vai es varu …? = Can I …?
+> Vai es varu jums palīdzēt? = Can I help you?
+> Mēs ēdam pusdienas pulksten divos. = We eat lunch at two.
+> Viņš dod man grāmatu. = He gives me a book.
+* Tu ___ kafiju? (dzert) | dzer | dzeru | dzeram
+* Es ___ runāt latviski. (varēt) | varu | var | vari
+* "Es nezinu" means… | I don't know | I can't | I don't want
+
+# Mana māja | My home
+? "Dzīvoklis" is a flat, "māja" a house. Use the locative for rooms: virtuvē (in the kitchen), guļamistabā (in the bedroom).
++ dzīvoklis = flat / apartment
++ virtuve = kitchen
++ guļamistaba = bedroom
++ dzīvojamā istaba = living room
++ vannasistaba = bathroom
++ balkons = balcony
++ stāvs = floor / storey
++ īre = rent
++ gulta = bed
++ ledusskapis = fridge
++ dīvāns = sofa
+> Mans dzīvoklis ir trešajā stāvā. = My flat is on the third floor.
+> Tajā ir divas istabas, virtuve un vannasistaba. = It has two rooms, a kitchen and a bathroom.
+> Virtuvē ir liels ledusskapis. = There's a big fridge in the kitchen.
+> Īre ir četri simti eiro mēnesī. = The rent is 400 euros a month.
+* "virtuve" means… | kitchen | bedroom | bathroom
+* Es gulu ___. (guļamistaba, in) | guļamistabā | guļamistabu | guļamistabas
+* "īre" means… | rent | floor | flat
+
+## A2.1 | Everyday Latvian | Talk about the past and future, compare things, handle work and health
+### Past and future
+# Pagātne | Past tense: what did you do?
+? Most verbs form the past by adding -u/-i/-a/-ām/-āt to a past stem. For many -āt / -ēt / -īt / -ot verbs the stem is the infinitive without -t, and he/she/they gets "-ja": strādāt → es strādāju, viņš strādāja.
+? Watch out: for these verbs "es strādāju" is both present and past — context tells you which. Irregular: būt → biju, iet → gāju, ēst → ēdu, dzert → dzēru, braukt → braucu.
+|# strādāt (to work) – past
+| Person | Past |
+| es | strādāju |
+| tu | strādāji |
+| viņš / viņa / viņi | strādāja |
+| mēs | strādājām |
+| jūs | strādājāt |
+|# Common irregular past forms
+| Infinitive | es | viņš |
+| būt (be) | biju | bija |
+| iet (go) | gāju | gāja |
+| ēst (eat) | ēdu | ēda |
+| redzēt (see) | redzēju | redzēja |
++ vakar = yesterday
++ pagājušajā nedēļā = last week
++ es biju = I was
++ tas bija = it was
++ es gāju = I went
++ es redzēju = I saw
++ Ko tu darīji? = What did you do?
++ pirms gada = a year ago
+> Ko tu darīji vakar? – Vakar es strādāju un vakarā gāju uz kino. = What did you do yesterday? – Yesterday I worked and in the evening went to the cinema.
+> Filma bija ļoti laba. = The film was very good.
+> Pagājušajā nedēļā mēs bijām Siguldā. = Last week we were in Sigulda.
+> Viņa vakar neatnāca. = She didn't come yesterday.
+* Vakar es ___ mājās. (būt) | biju | esmu | būšu
+* Viņš vakar ___ uz darbu. (iet) | gāja | iet | ies
+* "Ko tu darīji?" means… | What did you do? | What are you doing? | What will you do?
+* "vakar" means… | yesterday | tomorrow | today
+
+# Nākotne | Future tense: plans
+? The future is formed with -š-: strādāt → es strādāšu, tu strādāsi, viņš strādās, mēs strādāsim, jūs strādāsiet. "Būt" → būšu, būsi, būs. Use it for plans and promises.
+|# strādāt / būt – future
+| Person | strādāt | būt |
+| es | strādāšu | būšu |
+| tu | strādāsi | būsi |
+| viņš / viņa / viņi | strādās | būs |
+| mēs | strādāsim | būsim |
+| jūs | strādāsiet | būsiet |
++ rīt = tomorrow
++ nākamnedēļ = next week
++ nākamgad = next year
++ es būšu = I will be
++ es braukšu = I will go (by vehicle)
++ es iešu = I will go (on foot)
++ plānot = to plan
++ atvaļinājums = holiday / vacation
+> Ko tu darīsi nedēļas nogalē? = What will you do at the weekend?
+> Sestdien es braukšu uz laukiem. = On Saturday I will go to the countryside.
+> Rīt būs silts. = Tomorrow it will be warm.
+> Nākamgad mēs brauksim atvaļinājumā uz Grieķiju. = Next year we'll go on holiday to Greece.
+* Rīt es ___ mājās. (būt) | būšu | biju | esmu
+* Mēs ___ uz Rīgu. (braukt, future) | brauksim | braucām | braucam
+* "nākamgad" means… | next year | last year | this year
+
+# Stāstu par sevi | Talking about yourself
+? In the exam you must talk about yourself for about two minutes. Use a simple plan: name, age, origin, where you live, family, job/studies, free time, why you learn Latvian.
++ Es dzīvoju Latvijā … gadus. = I have lived in Latvia for … years.
++ brīvajā laikā = in my free time
++ hobijs = hobby
++ ceļot = to travel
++ man patīk staigāt = I like walking
++ es mācos latviešu valodu, jo … = I learn Latvian because …
++ darbs = work / job
++ draugi = friends
+> Mani sauc Marija, man ir trīsdesmit gadu. = My name is Marija, I'm 30.
+> Es esmu no Spānijas, bet jau trīs gadus dzīvoju Rīgā. = I'm from Spain but have lived in Riga for three years.
+> Es strādāju IT uzņēmumā. = I work at an IT company.
+> Brīvajā laikā man patīk lasīt un ceļot. = In my free time I like reading and travelling.
+> Es mācos latviešu valodu, jo gribu runāt ar kolēģiem. = I'm learning Latvian because I want to talk with colleagues.
+* "brīvajā laikā" means… | in my free time | at work | every day
+* "jo" means… | because | but | and
+* "ceļot" means… | to travel | to walk | to read
+
+### New cases
+# Ģenitīvs | The genitive ("of", whose)
+? The genitive shows owner and quantity and comes BEFORE the noun: Jāņa māja (Jānis's house), Rīgas centrs (Riga's centre). Endings: -s/-š → -a, -is → -a (with sound change: brālis → brāļa), -a → -as, -e → -es. Also after "no" (from), "bez" (without, sg), "pie" (at), and quantities: kilograms ābolu.
+|# Genitive singular
+| Nominative | Genitive |
+| draugs | drauga |
+| brālis | brāļa |
+| Rīga | Rīgas |
+| māte | mātes |
++ Kā …? = Whose …?
++ drauga dzīvoklis = friend's flat
++ pilsētas centrs = city centre
++ kilograms = kilogram
++ glāze ūdens = a glass of water
++ pudele = bottle
++ daudz = a lot (of)
++ maz = little / few
++ pie ārsta = at the doctor's
+> Šī ir mana brāļa mašīna. = This is my brother's car.
+> Es eju pie ārsta. = I'm going to the doctor's.
+> Lūdzu, kilogramu ābolu un pudeli ūdens. = A kilo of apples and a bottle of water, please.
+> Man ir daudz darba. = I have a lot of work.
+* ___ māja (Anna's) | Annas | Annai | Annu
+* Es esmu no ___. (Rīga) | Rīgas | Rīgā | Rīgu
+* "glāze piena" means… | a glass of milk | milk glass shop | milk and a glass
+* Es eju pie ___. (ārsts) | ārsta | ārstam | ārstu
+
+# Datīvs | The dative (to / for someone)
+? The dative answers "to whom? for whom?" Endings: -s/-š → -am, -is → -im, -a → -ai, -e → -ei. Plural: -iem (m), -ām / -ēm (f). Verbs like dot (give), teikt (say), zvanīt (call), palīdzēt (help) and "patīk" use it.
+|# Dative singular
+| Nominative | Dative |
+| draugs | draugam |
+| brālis | brālim |
+| māsa | māsai |
+| māte | mātei |
++ dot kādam = give to someone
++ zvanīt = to phone
++ palīdzēt = to help
++ teikt = to say
++ rakstīt = to write
++ dāvana = present
++ vajag = (one) needs
+> Es zvanu mātei katru vakaru. = I call my mother every evening.
+> Mēs dodam dāvanu draugam. = We are giving a present to a friend.
+> Brālim patīk futbols. = My brother likes football.
+> Man vajag palīdzību. = I need help.
+* Es zvanu ___. (māsa) | māsai | māsu | māsā
+* Es palīdzu ___. (draugs) | draugam | draugu | draugi
+* "Man vajag" means… | I need | I want | I have
+
+# Šis / tas | This vs that, in all cases
+? "Šis" = this (near), "tas" = that (far). They decline like adjectives. Most common forms: šo / to (accusative), šajā / tajā (locative m), šajā / tajā (locative f, same).
+|# šis / šī
+| Case | m | f |
+| Nom. | šis | šī |
+| Acc. | šo | šo |
+| Loc. | šajā | šajā |
+| Dat. | šim | šai |
++ šis / šī = this
++ tas / tā = that
++ šo = this (acc.)
++ to = that (acc.)
++ šajā = in this
++ tajā = in that
++ šodien = today (this day)
++ šogad = this year
+> Es gribu šo kleitu, nevis to. = I want this dress, not that one.
+> Šajā mājā dzīvo mana vecmāmiņa. = My grandmother lives in this house.
+> Šogad mēs brauksim uz Itāliju. = This year we will go to Italy.
+* Es pērku ___ grāmatu. (this, acc.) | šo | šis | šī
+* "šogad" means… | this year | today | that year
+* ___ pilsētā (in this) | šajā | šis | šo
+
+### Daily life
+# Salīdzināšana | Comparing: bigger, the biggest
+? Comparative: add -āks / -āka to the adjective stem: liels → lielāks (bigger), lēts → lētāks (cheaper). "Than" is "nekā": Rīga ir lielāka nekā Jelgava.
+? Superlative: put "vis-" in front and use the definite ending: vislielākais / vislielākā (the biggest).
+|# Adjective degrees
+| Base | Comparative | Superlative |
+| liels (big) | lielāks | vislielākais |
+| mazs (small) | mazāks | vismazākais |
+| labs (good) | labāks | vislabākais |
+| dārgs (expensive) | dārgāks | visdārgākais |
++ lielāks = bigger
++ mazāks = smaller
++ labāks = better
++ lētāks = cheaper
++ nekā = than
++ vislabākais = the best
++ ātrs = fast
++ lēns = slow
+> Rīga ir lielāka nekā Liepāja. = Riga is bigger than Liepāja.
+> Vilciens ir lētāks nekā taksometrs. = The train is cheaper than a taxi.
+> Šī ir vislabākā kafejnīca pilsētā. = This is the best café in the city.
+* Comparative of "lēts"? | lētāks | vislētākais | lētis
+* "nekā" means… | than | not | nothing
+* "vislielākais" means… | the biggest | bigger | very big
+
+# Pie ārsta | At the doctor's: health
+? "Man sāp …" = My … hurts (literally "to me hurts …"). The body part is in the nominative: Man sāp galva (I have a headache). For appointments say "Es gribētu pierakstīties pie ārsta."
++ Man sāp galva. = I have a headache.
++ galva = head
++ vēders = stomach
++ kakls = throat / neck
++ mugura = back
++ zobs = tooth
++ temperatūra = fever / temperature
++ slims / slima = ill (m / f)
++ zāles = medicine
++ aptieka = pharmacy
++ recepte = prescription
++ pierakstīties = to make an appointment
+> Kas jums kaiš? – Man sāp kakls, un man ir temperatūra. = What's wrong? – I have a sore throat and a fever.
+> Es esmu slima, šodien es nevaru iet uz darbu. = I'm ill (f), today I can't go to work.
+> Šīs zāles var nopirkt aptiekā. = You can buy this medicine at the pharmacy.
+* "Man sāp zobs" means… | I have toothache | I have a tooth | My tooth is fine
+* "aptieka" means… | pharmacy | hospital | prescription
+* "slims" means… | ill | tired | sad
+
+# Darbs | Work and the office
+? Useful work phrases: "Es strādāju birojā / no mājām" (I work in an office / from home), "Man ir sapulce" (I have a meeting), "darba diena" (working day).
++ birojs = office
++ kolēģis / kolēģe = colleague (m / f)
++ priekšnieks = boss
++ sapulce = meeting
++ alga = salary
++ strādāt no mājām = to work from home
++ darba laiks = working hours
++ uzņēmums = company
++ e-pasts = email
++ atvaļinājums = leave / vacation
+> Mans darba laiks ir no deviņiem līdz pieciem. = My working hours are from nine to five.
+> Šodien man ir trīs sapulces. = Today I have three meetings.
+> Piektdienās es strādāju no mājām. = On Fridays I work from home.
+> Mani kolēģi ir ļoti draudzīgi. = My colleagues are very friendly.
+* "sapulce" means… | meeting | salary | office
+* "kolēģe" is… | a female colleague | a boss | a company
+* "no deviņiem līdz pieciem" means… | from nine to five | nine or five | at nine-five
+
+# Brīvais laiks | Free time and hobbies
+? "Man patīk" + infinitive = I like doing: Man patīk peldēt (I like swimming). "Es spēlēju …" + accusative for games and sports: spēlēju futbolu, basketbolu.
++ brīvais laiks = free time
++ peldēt = to swim
++ skriet = to run
++ dziedāt = to sing
++ dejot = to dance
++ spēlēt = to play
++ zīmēt = to draw
++ sēņot = to go mushroom picking
++ nedēļas nogale = weekend
++ bieži / reti = often / rarely
+> Brīvajā laikā es bieži skrienu parkā. = In my free time I often run in the park.
+> Rudenī latvieši mīl sēņot. = In autumn Latvians love picking mushrooms.
+> Vai tu spēlē kādu instrumentu? – Jā, es spēlēju ģitāru. = Do you play an instrument? – Yes, I play the guitar.
+* "dziedāt" means… | to sing | to dance | to swim
+* "reti" means… | rarely | often | always
+* Es spēlēju ___. (futbols) | futbolu | futbols | futbolam
+
+## A2.2 | Independent daily life | Give instructions, say what you must do and manage life in Latvia
+### Verb moods
+# Atgriezeniskie darbības vārdi | Reflexive verbs (-ties)
+? Reflexive verbs end in -ties and often describe actions you do to yourself: mazgāties (to wash oneself), celties (to get up), ģērbties (to get dressed), mācīties (to study). In the present the ending is -os, -ies, -as, -amies, -aties.
+|# mācīties (to study) – present
+| es | mācos |
+| tu | mācies |
+| viņš / viņa / viņi | mācās |
+| mēs | mācāmies |
+| jūs | mācāties |
++ celties = to get up
++ mazgāties = to wash (oneself)
++ ģērbties = to get dressed
++ mācīties = to study
++ satikties = to meet (each other)
++ priecāties = to be glad
++ smieties = to laugh
++ interesēties = to be interested
+> Es ceļos pulksten septiņos un mazgājos. = I get up at seven and wash.
+> Mēs satiekamies pie kafejnīcas. = We meet by the café.
+> Es priecājos tevi redzēt! = I'm glad to see you!
+> Viņa interesējas par mākslu. = She is interested in art.
+* Es ___ latviešu valodu. (mācīties) | mācos | mācies | mācās
+* "celties" means… | to get up | to get dressed | to wash
+* Mēs ___ rīt. (satikties) | satiksimies | satiekos | satikties
+
+# Pavēles izteiksme | Imperative: giving instructions
+? For "tu" the imperative usually equals the present "tu" form: nāc! (come!), skaties! (look!). For "jūs" (polite or plural) add -iet: nāciet!, skatieties!, runājiet! "Let's…" uses the "mēs" form without "mēs": ejam! (let's go!).
++ nāc! / nāciet! = come!
++ skaties! = look!
++ klausies! = listen!
++ pagaidiet! = wait!
++ apsēdieties! = sit down! (polite)
++ ejam! = let's go!
++ nedari tā! = don't do that!
++ pagriezieties pa labi = turn right (polite)
+> Lūdzu, apsēdieties! = Please sit down!
+> Pagaidiet mirkli, lūdzu. = Wait a moment, please.
+> Ejam pastaigāties! = Let's go for a walk!
+> Brauciet taisni un tad pa kreisi. = Drive straight on and then left.
+* Polite form of "come!"? | nāciet! | nāc! | nākt!
+* "Ejam!" means… | Let's go! | Go away! | We went!
+* "pagaidiet" means… | wait | sit down | listen
+
+# Vajadzības izteiksme | Debitive: I have to
+? To say "must / have to", Latvian uses "jā-" + the verb's 3rd person and puts the person in the dative: man jāstrādā (I have to work), tev jāiet (you have to go). The thing you must do something to stays in the nominative: man jāpērk maize.
+|# The debitive
+| Person | Example |
+| man (I) | man jāstrādā |
+| tev (you) | tev jāiet |
+| viņam / viņai | viņam jābrauc |
+| mums | mums jāmācās |
+| jums | jums jāgaida |
++ man jāiet = I have to go
++ man jāstrādā = I have to work
++ tev jāatpūšas = you need to rest
++ mums jāpērk = we have to buy
++ nav jā… = don't have to …
++ obligāti = definitely / necessarily
+> Man jāiet, uz redzēšanos! = I have to go, goodbye!
+> Rīt mums jāceļas agri. = Tomorrow we have to get up early.
+> Tev nav jāmaksā, tas ir bez maksas. = You don't have to pay, it's free.
+> Man jāpērk piens un maize. = I have to buy milk and bread.
+* "Man jāstrādā" means… | I have to work | I want to work | I worked
+* ___ jāiet uz skolu. (he) | Viņam | Viņš | Viņu
+* "Tev nav jāmaksā" means… | You don't have to pay | You can't pay | You didn't pay
+
+### All the cases
+# Visi locījumi | All cases together
+? Latvian has seven cases. You have now met them all. Use this table as your map.
+|# Cases — galds (m) and māja (f)
+| Case | Question | galds | māja | Used for |
+| Nominative | kas? | galds | māja | subject |
+| Genitive | kā? | galda | mājas | of, from, quantities |
+| Dative | kam? | galdam | mājai | to / for someone |
+| Accusative | ko? | galdu | māju | direct object, ar, uz |
+| Instrumental | ar ko? | ar galdu | ar māju | with (= ar + acc.) |
+| Locative | kur? | galdā | mājā | in / at |
+| Vocative | – | galds! | māja! | calling someone |
++ nominatīvs = nominative
++ ģenitīvs = genitive
++ datīvs = dative
++ akuzatīvs = accusative
++ lokatīvs = locative
++ locījums = case
+> Māja ir liela. Es dzīvoju mājā. Mājas durvis ir zilas. = The house is big. I live in the house. The house's door is blue.
+> Es dodu grāmatu draugam. = I give a book to a friend.
+> Es eju uz veikalu ar māsu. = I'm going to the shop with my sister.
+* Which case answers "kur?" | locative | dative | genitive
+* Es dodu ziedus ___. (māte) | mātei | mātes | māti
+* Es dzīvoju ___. (māja) | mājā | māju | mājas
+* Es redzu ___. (māja) | māju | mājā | mājai
+
+# Uzrunas locījums | Vocative: calling someone
+? When you address someone directly, many names and nouns drop their ending: Jānis → Jāni!, Pēteris → Pēter!, Anna → Anna! (feminine usually stays the same). Common: "Mīļā …" / "Mīļais …" (Dear …), "Kungs / Kundze" (Mr / Mrs).
++ Jāni! = Jānis! (calling)
++ Pēter! = Pēteris! (calling)
++ mīļais / mīļā = dear (m / f)
++ kungs = Mr / sir
++ kundze = Mrs / madam
++ Cienījamais … = Dear … (formal letter)
++ draugi! = friends! (addressing)
+> Jāni, nāc šurp! = Jānis, come here!
+> Labdien, Bērziņa kungs! = Good day, Mr Bērziņš!
+> Mīļā mamma, paldies par visu! = Dear mum, thanks for everything!
+* Calling "Jānis", you say… | Jāni! | Jānis! | Jānim!
+* "kundze" means… | Mrs / madam | Mr | dear
+* "Mīļā" is used… | to open a friendly letter to a woman | to say goodbye | to order food
+
+### Living in Latvia
+# Ceļošana | Travel and hotels
+? At a hotel: "Man ir rezervācija" (I have a reservation), "Vienvietīgs / divvietīgs numurs" (single / double room). Travel words often combine with "uz" + accusative and the future tense.
++ ceļot = to travel
++ viesnīca = hotel
++ rezervācija = reservation
++ numurs = (hotel) room
++ pase = passport
++ bagāža = luggage
++ ceļojums = trip
++ karte = map / card
++ apskatīt = to see / visit (sights)
++ ekskursija = tour
+> Labvakar, man ir rezervācija uz vārda Rosi. = Good evening, I have a reservation under the name Rosi.
+> Cikos ir brokastis? = What time is breakfast?
+> Mēs gribam apskatīt vecpilsētu. = We want to see the old town.
+> Ceļojums uz Kurzemi bija brīnišķīgs. = The trip to Kurzeme was wonderful.
+* "viesnīca" means… | hotel | reservation | trip
+* "pase" means… | passport | map | luggage
+* "Man ir rezervācija" means… | I have a reservation | I need a room | I am travelling
+
+# Iestādes | Bank, post office and offices
+? Settling in means dealing with institutions: bank (banka), post office (pasts), local council (dome / pašvaldība). Useful phrases: "Es gribētu atvērt kontu" (I'd like to open an account), "Kur jāaizpilda?" (Where do I fill it in?).
++ banka = bank
++ konts = account
++ pasts = post office
++ paka = parcel
++ veidlapa = form
++ aizpildīt = to fill in
++ paraksts = signature
++ personas kods = personal ID code
++ dokumenti = documents
++ rinda = queue
+> Es gribētu atvērt bankas kontu. = I'd like to open a bank account.
+> Lūdzu, aizpildiet šo veidlapu un parakstieties šeit. = Please fill in this form and sign here.
+> Es gribētu nosūtīt paku uz Vāciju. = I'd like to send a parcel to Germany.
+> Kādi dokumenti man ir vajadzīgi? = What documents do I need?
+* "veidlapa" means… | form | queue | parcel
+* "aizpildīt" means… | to fill in | to sign | to send
+* "konts" means… | account | bank | document
+
+# Telefons un e-pasts | Phone calls and emails
+? On the phone Latvians answer "Hallo!" or "Klausos!" (I'm listening). To leave a message: "Lūdzu, pasakiet, ka zvanīja …". Emails start with "Labdien," and end with "Ar cieņu," (formal) or "Sveiki," … "Ar sveicieniem," (friendly).
++ zvanīt = to call
++ Klausos! = Hello? (answering the phone)
++ atzvanīt = to call back
++ ziņa = message
++ Vai varu runāt ar …? = May I speak to …?
++ Ar cieņu = Kind regards (formal)
++ pielikums = attachment
++ atbildēt = to answer / reply
+> Klausos! – Labdien, vai varu runāt ar Ilzi? = Hello? – Good day, may I speak to Ilze?
+> Viņas šobrīd nav. Vai jūs varētu atzvanīt vēlāk? = She's not here right now. Could you call back later?
+> Labdien! Pielikumā sūtu dokumentus. Ar cieņu, Rosi. = Good day! I'm sending the documents attached. Kind regards, Rosi.
+* "atzvanīt" means… | to call back | to answer | to send
+* How do you close a formal email? | Ar cieņu | Čau | Labu apetīti
+* "pielikums" means… | attachment | message | signature
+
+# Svētki | Holidays and traditions
+? The biggest Latvian celebration is Jāņi (Midsummer, 23–24 June): bonfires, oak-leaf wreaths, songs, cheese with caraway (Jāņu siers) and beer. Independence Day is 18 November. Christmas is Ziemassvētki.
++ svētki = holiday / celebration
++ Jāņi = Midsummer
++ Ziemassvētki = Christmas
++ Lieldienas = Easter
++ Jaunais gads = New Year
++ dzimšanas diena = birthday
++ Daudz laimes! = Happy birthday! / Best wishes!
++ Priecīgus Ziemassvētkus! = Merry Christmas!
++ svinēt = to celebrate
++ dāvana = present
++ ugunskurs = bonfire
+> Jāņos mēs svinam laukos pie ugunskura. = At Midsummer we celebrate in the countryside by a bonfire.
+> Astoņpadsmitajā novembrī ir Latvijas dzimšanas diena. = 18 November is Latvia's birthday.
+> Daudz laimes dzimšanas dienā! = Happy birthday!
+* "Ziemassvētki" are… | Christmas | Easter | Midsummer
+* What do you say on someone's birthday? | Daudz laimes! | Labu apetīti! | Uz redzēšanos!
+* "svinēt" means… | to celebrate | to sing | to give
+
+### A2 exam
+# Eksāmena prakse | Exam practice: reading, writing, speaking
+? The A2 state language exam has four parts: listening (klausīšanās), reading (lasīšana), writing (rakstīšana) and speaking (runāšana). Use the "Final test" below for listening + reading style questions, then do the writing and speaking tasks here on your own. Speak out loud and time yourself.
+? Writing task: write a short letter (6–8 sentences) to a friend inviting them to your birthday. Say when, where, what you will do and what they should bring.
+? Speaking task 1 (2 minutes): talk about yourself — name, origin, family, home, work, free time.
+? Speaking task 2 (30 seconds each): answer short questions: Kur tu dzīvo? Ko tu dari brīvajā laikā? Kāds šodien ir laiks? Ko tu ēd brokastīs?
++ klausīšanās = listening
++ lasīšana = reading
++ rakstīšana = writing
++ runāšana = speaking
++ eksāmens = exam
++ vēstule = letter
++ ielūgt = to invite
++ Mīļā Līga! = Dear Līga! (letter opening)
++ Ar cieņu / Ar sveicieniem = Regards / Greetings (letter closing)
+> Mīļā Līga! Sestdien man ir dzimšanas diena. = Dear Līga! On Saturday it's my birthday.
+> Es gribu tevi ielūgt uz ballīti pulksten sešos manā dzīvoklī. = I want to invite you to a party at six in my flat.
+> Mēs ēdīsim torti un dziedāsim. Lūdzu, paņem līdzi labu garastāvokli! = We'll eat cake and sing. Please bring a good mood!
+> Gaidu tevi! Ar sveicieniem, Anna. = Waiting for you! Greetings, Anna.
+* "rakstīšana" is the ___ part | writing | reading | speaking
+* "vēstule" means… | letter | exam | invitation
+* "ielūgt" means… | to invite | to write | to bring
