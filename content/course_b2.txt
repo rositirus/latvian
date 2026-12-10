@@ -486,3 +486,98 @@
 | rūpēties par | accusative | rūpēties par vecākiem |
 | piedalīties | locative | piedalīties konkursā |
 | pietrūkt | dative + gen. | Man pietrūkst laika. |
+
+## B2.1
+### Grammar in depth
+# Priedēkļi padziļināti | Verb prefixes in depth
+? Latvian prefixes do two jobs. They add a meaning (direction, place) and they make the action complete. rakstīt = to write / be writing; uzrakstīt = to write (and finish). In the past this is the difference between "I was writing" and "I wrote it".
+? The same prefix keeps a similar meaning across verbs, so learning the prefix helps with hundreds of verbs. The negative "ne" goes before the prefix: neizlasīju.
+? Many prefixed verbs have an idiomatic meaning you must learn: pārdot (sell), atvērt (open), aizvērt (close), aizmirst (forget), saprast (understand).
+|# Prefix meanings
+| Prefix | Basic meaning | Examples |
+| aiz- | away, behind, closing | aiziet (leave), aizvērt (close), aizmirst (forget) |
+| ap- | around, covering | apiet (go around), apskatīt (look over), apēst (eat up) |
+| at- | here, back, opening | atnākt (come), atdot (give back), atvērt (open) |
+| ie- | into | ieiet (enter), ielikt (put in), ieteikt (recommend) |
+| iz- | out, through to the end | iziet (go out), izlasīt (read through), izdzert (drink up) |
+| no- | down, off, done | nokāpt (climb down), nopirkt (buy), nolemt (decide) |
+| pa- | a little, a while, under | parunāt (talk a bit), pagaidīt (wait a moment), palīst (crawl under) |
+| pār- | across, over, re- | pāriet (cross), pārrakstīt (rewrite), pārdot (sell) |
+| pie- | to, up to, attach | pienākt (come up), piezvanīt (call), pierakstīt (write down) |
+| sa- | together, fully | sanākt (gather), satikt (meet), saprast (understand) |
+| uz- | up, onto, finished | uzkāpt (climb up), uzrakstīt (write), uzcelt (build) |
+|# Without vs with prefix
+| Ongoing | Completed |
+| Es lasīju grāmatu. (was reading) | Es izlasīju grāmatu. (read it all) |
+| Viņš rakstīja vēstuli. | Viņš uzrakstīja vēstuli. |
+| Mēs ēdām vakariņas. | Mēs paēdām vakariņas. |
+| Viņi cēla māju. | Viņi uzcēla māju. |
++ priedēklis = prefix
++ aizvērt = to close
++ atvērt = to open
++ aizmirst = to forget
++ atdot = to give back
++ ieteikt = to recommend
++ izlasīt = to read through
++ nolemt = to decide
++ pagaidīt = to wait a moment
++ pārdot = to sell
++ pierakstīt = to write down
++ saprast = to understand
++ uzcelt = to build
+> Es izlasīju visu grāmatu vienā vakarā. = I read the whole book in one evening.
+> Lūdzu, pagaidiet mirkli! = Please wait a moment!
+> Vai tu vari aizvērt logu? = Can you close the window?
+> Viņš pārdeva savu veco mašīnu. = He sold his old car.
+> Pieraksti manu numuru! = Write down my number!
+> Es aizmirsu atslēgas mājās. = I forgot my keys at home.
+* "izlasīt" vs "lasīt": izlasīt means… | read to the end | read aloud | read again
+* "pārdot" means… | to sell | to give back | to hand over
+* "pagaidīt" means… | to wait a moment | to wait forever | to expect
+* "I forgot" is… | aizmirsu | izmirsu | nomirsu
+* "atvērt" means… | to open | to close | to turn
+
+# Atgriezeniskie darbības vārdi ar priedēkļiem | Reflexive verbs with prefixes
+? Reflexive verbs (-ties) take prefixes too. The prefix goes in front, the reflexive ending stays at the end: ģērbties → apģērbties (get dressed), tikties → satikties (meet up), mosties → pamosties (wake up).
+? Conjugation is the same as the verb without prefix: es sagatavojos, tu sagatavojies, viņš sagatavojas, mēs sagatavojamies, jūs sagatavojaties, viņi sagatavojas.
+? Negative: "ne" before the prefix: Es neapģērbos. Many common verbs exist only with a prefix: atvainoties (apologise), piedalīties (take part), iepazīties (get to know).
+|# sagatavoties (to get ready)
+| Person | Present | Past | Future |
+| es | sagatavojos | sagatavojos | sagatavošos |
+| tu | sagatavojies | sagatavojies | sagatavosies |
+| viņš / viņa | sagatavojas | sagatavojās | sagatavosies |
+| mēs | sagatavojamies | sagatavojāmies | sagatavosimies |
+| jūs | sagatavojaties | sagatavojāties | sagatavosieties |
+| viņi / viņas | sagatavojas | sagatavojās | sagatavosies |
+|# Common prefixed reflexive verbs
+| Verb | Meaning |
+| apģērbties | to get dressed |
+| pamosties | to wake up |
+| atvainoties | to apologise |
+| iepazīties | to get to know |
+| piedalīties | to take part |
+| satikties | to meet up |
+| apprecēties | to get married |
+| sadraudzēties | to become friends |
+| uzvesties | to behave |
+| izšķirties | to decide; to break up |
++ apģērbties = to get dressed
++ pamosties = to wake up
++ atvainoties = to apologise
++ iepazīties = to get to know
++ piedalīties = to take part
++ satikties = to meet up
++ apprecēties = to get married
++ sadraudzēties = to become friends
++ uzvesties = to behave
++ sagatavoties = to get ready
+> Es pamostos septiņos un ātri apģērbjos. = I wake up at seven and get dressed quickly.
+> Atvainojos, es nokavēju. = Sorry, I'm late.
+> Prieks iepazīties! = Nice to meet you!
+> Viņi apprecējās pagājušajā vasarā. = They got married last summer.
+> Vai tu piedalīsies sacensībās? = Will you take part in the competition?
+> Uzvedies labi! = Behave yourself!
+* "to wake up" is… | pamosties | pamodināt | mosties ap
+* "Prieks iepazīties!" means… | Nice to meet you! | Glad to help! | See you!
+* Negative of "es apģērbjos" is… | es neapģērbjos | es apneģērbjos | es apģērbjos ne
+* "they got married" is… | viņi apprecējās | viņi apprecas | viņi precēs

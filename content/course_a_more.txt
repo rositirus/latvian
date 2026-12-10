@@ -202,3 +202,184 @@
 * "Viņš saka, ka…" means… | He says that… | He asks whether… | He tells why…
 * Which word introduces a reported yes/no question? | vai | ka | kas
 * "solīt" means… | to promise | to answer | to say
+
+## A2.1
+### New cases
+# Prievārdi un locījumi | Prepositions and their cases
+? Every preposition asks for one case. Learn it together with the word: "no" + genitive (no Rīgas), "ar" + accusative (ar draugu).
+? Golden rule: in the PLURAL every preposition takes the dative: no mājas → no mājām, ar draugu → ar draugiem, pie galda → pie galdiem.
+? "uz" has two meanings: uz + genitive = on (uz galda), uz + accusative = to, towards (uz Rīgu, uz veikalu). "pa" + accusative = along, through, by (pa ielu, pa telefonu).
+|# Prepositions with the genitive (singular)
+| Preposition | Meaning | Example |
+| no | from, of | no Rīgas, no darba |
+| pie | at, by, at someone's | pie loga, pie ārsta |
+| bez | without | bez cukura |
+| līdz | until, as far as | līdz rītam, līdz centram |
+| pēc | after, for (fetch) | pēc darba |
+| pirms | before | pirms brokastīm (plural → dative) |
+| aiz | behind | aiz mājas |
+| zem | under | zem galda |
+| virs | above | virs durvīm |
+| uz | on | uz galda |
+| priekš | for | priekš bērna |
+| dēļ (after the noun) | because of | lietus dēļ |
+|# Prepositions with the accusative (singular)
+| Preposition | Meaning | Example |
+| ar | with, by | ar draugu, ar autobusu |
+| par | about, for, as | par filmu, par skolotāju |
+| uz | to, towards | uz veikalu |
+| pa | along, through, by | pa ielu, pa telefonu |
+| caur | through | caur parku |
+| gar | along, past | gar upi |
+| ap | around | ap māju |
+| pret | against, towards | pret sienu |
+| starp | between | starp mani un tevi |
+|# Singular vs plural
+| Singular | Plural (dative) |
+| no drauga | no draugiem |
+| ar māsu | ar māsām |
+| pie kaimiņa | pie kaimiņiem |
+| bez bērna | bez bērniem |
++ prievārds = preposition
++ bez = without
++ līdz = until, as far as
++ aiz = behind
++ zem = under
++ virs = above
++ caur = through
++ gar = along, past
++ ap = around
++ pret = against
++ starp = between
++ dēļ = because of
+> Grāmata ir uz galda. = The book is on the table.
+> Es eju uz veikalu. = I'm going to the shop.
+> Kafiju bez cukura, lūdzu. = Coffee without sugar, please.
+> Mēs ejam pa ielu gar upi. = We're walking along the street by the river.
+> Es runāju ar draugiem. = I'm talking with friends.
+> Lietus dēļ mēs palikām mājās. = Because of the rain we stayed at home.
+* "bez" takes which case in the singular? | genitive | accusative | dative
+* With friends (plural) is… | ar draugiem | ar draugus | ar draugu
+* "uz galda" means… | on the table | to the table | under the table
+* "uz veikalu" means… | to the shop | on the shop | from the shop
+* In the plural, prepositions take… | the dative | the genitive | the accusative
+
+# Personvietniekvārdi visos locījumos | Personal pronouns in all cases
+? Pronouns change like nouns. You already know "man ir" (dative) and "mani sauc" (accusative). Here is the full set.
+? After prepositions use the case the preposition wants: ar mani (acc), bez manis (gen), pie tevis (gen), par viņu (acc). In the plural "mūsu, jūsu" double as possessives: mūsu māja = our house.
+|# Singular
+| Case | es | tu | viņš | viņa | (self) |
+| Nom. | es | tu | viņš | viņa | – |
+| Gen. | manis | tevis | viņa | viņas | sevis |
+| Dat. | man | tev | viņam | viņai | sev |
+| Acc. | mani | tevi | viņu | viņu | sevi |
+| Loc. | manī | tevī | viņā | viņā | sevī |
+|# Plural
+| Case | mēs | jūs | viņi | viņas |
+| Nom. | mēs | jūs | viņi | viņas |
+| Gen. | mūsu | jūsu | viņu | viņu |
+| Dat. | mums | jums | viņiem | viņām |
+| Acc. | mūs | jūs | viņus | viņas |
+| Loc. | mūsos | jūsos | viņos | viņās |
++ manis = of me (genitive)
++ mani = me (accusative)
++ man = to me (dative)
++ tevis = of you (genitive)
++ tevi = you (accusative)
++ tev = to you (dative)
++ viņam = to him
++ viņai = to her
++ mūs = us
++ mums = to us
++ viņiem = to them
+> Vai tu nāksi ar mani? = Will you come with me?
+> Es tevi mīlu. = I love you.
+> Bez tevis ir garlaicīgi. = It's boring without you.
+> Iedod viņai grāmatu! = Give her the book!
+> Viņi mūs gaida. = They are waiting for us.
+> Nāc pie mums ciemos! = Come and visit us!
+* "with me" is… | ar mani | ar man | ar manis
+* "without you" is… | bez tevis | bez tevi | bez tev
+* "Es tevi mīlu" — "tevi" is in the… | accusative | dative | genitive
+* "to them (men)" is… | viņiem | viņus | viņu
+
+# Skaitļa vārdi locījumos | Numbers in all cases
+? Only some numbers change form. "viens / viena" (1) and 2–9 (divi, trīs, četri…) agree with the noun in gender and case. 10–19 (desmit, vienpadsmit…), tens (divdesmit, trīsdesmit) and "simts" in counting phrases usually stay the same.
+? The noun after a number is in the plural, in the same case as the number: divi gadi, ar diviem draugiem, pirms trim dienām. But numbers ending in 1 (except 11) take the singular: divdesmit viens gads.
+? "trīs" is special: Nom./Acc. trīs, Gen. triju, Dat. trim, Loc. trijos / trijās.
+|# 1, 2 and 3
+| Case | viens (m) | viena (f) | divi (m) | divas (f) | trīs |
+| Nom. | viens | viena | divi | divas | trīs |
+| Gen. | viena | vienas | divu | divu | triju |
+| Dat. | vienam | vienai | diviem | divām | trim |
+| Acc. | vienu | vienu | divus | divas | trīs |
+| Loc. | vienā | vienā | divos | divās | trijos / trijās |
+|# 4–9 follow "divi / divas"
+| Masc. | Fem. | Example |
+| četri | četras | ar četriem bērniem |
+| pieci | piecas | pēc piecām minūtēm |
+| seši | sešas | sešos vakarā |
+| septiņi | septiņas | septiņas dienas |
+| astoņi | astoņas | astoņos no rīta |
+| deviņi | deviņas | deviņu gadu vecumā |
++ ar diviem draugiem = with two friends
++ pirms trim dienām = three days ago
++ pēc divām nedēļām = in two weeks
++ divdesmit viens gads = twenty-one years
++ divu gadu vecumā = at the age of two
++ astoņos no rīta = at eight in the morning
+> Man ir divas māsas un viens brālis. = I have two sisters and one brother.
+> Es atbraucu pirms trim dienām. = I arrived three days ago.
+> Tiekamies pēc divām nedēļām. = See you in two weeks.
+> Viņam ir divdesmit viens gads. = He is twenty-one.
+> Veikals atveras deviņos. = The shop opens at nine.
+* "three days ago" is… | pirms trim dienām | pirms trīs dienas | pirms triju dienu
+* "with two friends" is… | ar diviem draugiem | ar divi draugi | ar divus draugus
+* 21 years is… | divdesmit viens gads | divdesmit viens gadi | divdesmit vienu gadu
+
+### Daily life
+# Apstākļa vārdi | Adverbs: how, when, where
+? Most adverbs of manner come from adjectives: drop -s / -š and add -i. labs → labi (well), ātrs → ātri (fast), skaļš → skaļi (loudly), lēns → lēni (slowly).
+? Compare adverbs with -āk (more) and vis-…-āk (most): ātri → ātrāk → visātrāk. Irregular: labi → labāk → vislabāk, daudz → vairāk → visvairāk, maz → mazāk → vismazāk.
+? "Ir" + adverb describes a situation: Ir auksti (It's cold). Man ir grūti (It's hard for me).
+|# Adjective → adverb
+| Adjective | Adverb | More | Most |
+| ātrs | ātri | ātrāk | visātrāk |
+| lēns | lēni | lēnāk | vislēnāk |
+| labs | labi | labāk | vislabāk |
+| slikts | slikti | sliktāk | vissliktāk |
+| skaļš | skaļi | skaļāk | visskaļāk |
+| – | daudz | vairāk | visvairāk |
+| – | maz | mazāk | vismazāk |
+|# Adverbs of time and place
+| Time | Place |
+| šodien – today | šeit – here |
+| vakar – yesterday | tur – there |
+| rīt – tomorrow | augšā – upstairs |
+| tagad – now | lejā – downstairs |
+| vienmēr – always | iekšā – inside |
+| bieži – often | ārā – outside |
+| reti – rarely | tuvu – near |
+| nekad – never | tālu – far |
++ apstākļa vārds = adverb
++ ātri = fast
++ lēni = slowly
++ skaļi = loudly
++ klusi = quietly
++ labāk = better
++ vislabāk = best
++ vairāk = more
++ mazāk = less
++ bieži = often
++ reti = rarely
++ ārā = outside
++ iekšā = inside
+> Lūdzu, runājiet lēnāk! = Please speak more slowly!
+> Viņa dzied ļoti skaisti. = She sings very beautifully.
+> Man vislabāk patīk vasara. = I like summer best.
+> Šodien ārā ir auksti. = It's cold outside today.
+> Es bieži braucu ar velosipēdu. = I often ride a bike.
+* The adverb from "ātrs" is… | ātri | ātrs | ātrā
+* "more slowly" is… | lēnāk | lēnāks | vislēni
+* "best" (adverb) is… | vislabāk | labāks | visslabāki
+* "Ir auksti" means… | It's cold | He is cold | Cold is

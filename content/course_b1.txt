@@ -688,3 +688,36 @@
 | viņš bija | viņš esot bijis | he was (they say) |
 | viņš brauks | viņš braukšot | he will go (they say) |
 | viņš mācās | viņš mācoties | he studies (they say) |
+
+## B1.1
+### Expressing opinions
+# Palīgteikumi ar "lai" | "lai": purpose, wishes and "let"
+? "lai" + conditional (-tu) = in order to / so that. The verb after "lai" is ALWAYS conditional, whatever the tense of the main sentence: Es mācos, lai strādātu Rīgā. Es zvanīju, lai tu zinātu.
+? "lai" + present tense of the 3rd person gives a wish or "let …": Lai tev veicas! (Good luck!), Lai viņš nāk! (Let him come). Lai dzīvo Latvija! (Long live Latvia!)
+? "lai gan" = although (Lai gan līst, mēs ejam). "lai kas / lai kur / lai kad" = whatever / wherever / whenever: Lai kas notiktu, es tev palīdzēšu.
+? Always put a comma before "lai" when it starts a clause.
+|# Uses of "lai"
+| Pattern | Example | Meaning |
+| lai + conditional | Mācos, lai saprastu. | I study in order to understand. |
+| lai + conditional (other person) | Runāju lēni, lai tu saprastu. | I speak slowly so that you understand. |
+| lai + 3rd person | Lai tev veicas! | Good luck! |
+| lai + 3rd person | Lai viņi gaida. | Let them wait. |
+| lai gan | Lai gan noguris, viņš strādā. | Although tired, he works. |
+| lai kas + conditional | Lai kas notiktu… | Whatever happens… |
+| lai kur | Lai kur tu būtu… | Wherever you are… |
++ lai = in order to, so that
++ lai gan = although
++ Lai tev veicas! = Good luck!
++ Lai dzīvo! = Long live!
++ lai kas notiktu = whatever happens
++ lai kur = wherever
++ lai kad = whenever
+> Es mācos latviešu valodu, lai varētu runāt ar kaimiņiem. = I'm learning Latvian so that I can talk with my neighbours.
+> Viņa piezvanīja, lai pateiktu labo ziņu. = She called to tell the good news.
+> Lai tev veicas eksāmenā! = Good luck in the exam!
+> Lai gan bija auksti, mēs gājām pastaigāties. = Although it was cold, we went for a walk.
+> Lai kas notiktu, es būšu blakus. = Whatever happens, I'll be there.
+* After "lai" (in order to) the verb is… | conditional | present | future
+* "Lai tev veicas!" means… | Good luck! | Let's go! | Be careful!
+* "lai gan" means… | although | in order to | whatever
+* Choose: Es mācos, lai ___ Rīgā. | strādātu | strādāju | strādāšu

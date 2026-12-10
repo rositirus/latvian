@@ -367,3 +367,46 @@
 | around insertions | Viņš, protams, nenāca. |
 | NOT before "un" joining words | maize un piens |
 | paired conjunctions | gan šodien, gan rīt |
+
+## C2.1
+### Fine grammar
+# Daļas ģenitīvs | Partitive genitive: some, none, how much
+? When we talk about an amount of something (not the whole thing), Latvian uses the genitive. Mass nouns go in the genitive singular (ūdens, laika, naudas), countable nouns in the genitive plural (cilvēku, ābolu).
+? Quantity words always take the genitive: daudz, maz, nedaudz, mazliet, pāris, vairāk, mazāk, cik, tik: daudz cilvēku, maz laika, cik naudas?
+? After negated "būt" (nav, nebija, nebūs) the missing thing is in the genitive: Man nav laika. Mājās nebija neviena. Compare: Laiks ir (there is time) → Laika nav.
+? Containers and measures too: glāze ūdens, kilograms ābolu, pudele vīna. Verbs of lack or need: trūkt, pietikt: Mums trūkst naudas. Ar to pietiek. "pilns" + genitive: istaba pilna cilvēku.
+|# Partitive genitive
+| Trigger | Example | Meaning |
+| daudz / maz | daudz cilvēku, maz laika | many people, little time |
+| cik | Cik tev ir gadu? | How old are you? |
+| measure | glāze ūdens, kilograms ābolu | a glass of water, a kilo of apples |
+| nav / nebija | Man nav naudas. | I have no money. |
+| nav neviena / nekā | Tur nebija neviena. | There was nobody there. |
+| trūkt | Viņam trūkst pieredzes. | He lacks experience. |
+| pilns | pilns ūdens | full of water |
+|# Positive vs negative
+| Positive (nominative) | Negative (genitive) |
+| Man ir laiks. | Man nav laika. |
+| Mājās ir maize. | Mājās nav maizes. |
+| Tur bija cilvēki. | Tur nebija cilvēku. |
+| Būs problēmas. | Nebūs problēmu. |
++ daļas ģenitīvs = partitive genitive
++ daudz cilvēku = many people
++ maz laika = little time
++ glāze ūdens = a glass of water
++ kilograms ābolu = a kilo of apples
++ Man nav laika. = I have no time.
++ Nav problēmu. = No problem.
++ trūkt = to lack
++ pietikt = to be enough
++ pilns cilvēku = full of people
+> Šodien man nav laika. = I don't have time today.
+> Veikalā bija daudz cilvēku. = There were a lot of people in the shop.
+> Lūdzu, glāzi ūdens! = A glass of water, please!
+> Viņam trūkst pieredzes, bet netrūkst motivācijas. = He lacks experience but not motivation.
+> Ar to pietiek. = That's enough.
+> Mājās nebija neviena. = There was nobody at home.
+* "I have no money" is… | Man nav naudas. | Man nav nauda. | Man nav naudu.
+* "many people" is… | daudz cilvēku | daudz cilvēki | daudz cilvēkus
+* After "nav" the missing thing is in the… | genitive | nominative | accusative
+* "Ar to pietiek" means… | That's enough | That's missing | That's full
