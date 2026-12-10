@@ -239,6 +239,9 @@ html.light .rule{background:#fbf1ee;border-left-color:#c2414d}
 html.light .co-rvc,html.light .co-go{background:linear-gradient(135deg,#fdf4f1,#f6e0e1)}
 html.light .tb th{background:#f8e6e5}
 html.light .sec,html.light .co h3{color:#c2414d}
+
+@media (max-width:520px){.co-pt{display:grid;grid-template-columns:repeat(3,1fr);gap:2px;overflow:visible}.co-pt button{padding:8px 4px}
+.co-sn .li{flex-wrap:wrap;row-gap:2px}.co-sn .li .a{flex:1 1 calc(100% - 50px)}.co-sn .li .b{flex-basis:100%;text-align:left;padding-left:42px}}
 </style>
 <!-- PostHog analytics (same project as rositirus.com) -->
 <script>
@@ -276,6 +279,7 @@ html.light .sec,html.light .co h3{color:#c2414d}
 <div class="panel" id="panel"></div>
 </section>
 <div class="note" id="note"></div>
+<div class="co-bk"><span><b>Use another device?</b><span id="cbt0">Copy your code here, paste it there.</span></span><div><button id="cexp">Copy my code</button><button id="cimp">Paste a code</button></div></div><div class="co-sec co-box" id="cbx" hidden></div>
 <footer class="about">Made with ♡ by <a href="https://rositirus.com" target="_blank" rel="noopener">Rosi Tirus</a>.<br>If it’s helping you, you can <a href="https://ko-fi.com/rositirus" target="_blank" rel="noopener">☕ buy me a kafija</a></footer>
 
 </main>
@@ -447,10 +451,14 @@ function coDoneWords(si){const out=[];CO.forEach((c,i)=>{if(si!=null&&i!==si)ret
 function coNextLesson(){for(let si=0;si<CO.length;si++)for(let li=0;li<CO[si].ls.length;li++)if(!CD[coKey(si,li)])return[si,li];return null}
 const coCode=lv=>lv==="A0"?"A1":lv.slice(0,2);
 function goView(v){const b=[...$("nav").children].find(x=>x.dataset.v===v);b&&b.click()}
-function coBackup(exp){const bx=$("cbx");if(!bx)return;let code="";if(exp){const o={};for(let i=0;i<localStorage.length;i++){const k=localStorage.key(i);if(k.startsWith("lv-"))o[k]=localStorage.getItem(k)}code=btoa(unescape(encodeURIComponent(JSON.stringify(o))));try{navigator.clipboard.writeText(code).catch(()=>{})}catch(e){}}
+function coBackup(exp){const bx=$("cbx");if(!bx)return;let code="";if(exp){const o={};for(let i=0;i<localStorage.length;i++){const k=localStorage.key(i);if(k.startsWith("lv-"))o[k]=localStorage.getItem(k)}code=btoa(unescape(encodeURIComponent(JSON.stringify(o))));const done=()=>{bx.hidden=true;$("cbt0").innerHTML="Copied ✓ Now paste it on your other device.";clearTimeout(coBackup.t);coBackup.t=setTimeout(()=>{$("cbt0").textContent="Copy your code here, paste it there."},6000)};
+ if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(code).then(done,()=>coBackupShow(code));return}return coBackupShow(code)}
+ coBackupShow(null)}
+function coBackupShow(code){const bx=$("cbx"),exp=code!=null;code=code||"";
  bx.hidden=false;bx.innerHTML=`<p>${exp?"Copied! Now tap Paste a code on your other device.":"Paste your code:"}</p><textarea id="cbt" rows="4"${exp?" readonly":""}>${code}</textarea><div class="sm">${exp?`<button class="btn" id="cbc">Copy</button>`:`<button class="btn p" id="cbi">Load my progress</button>`}<button class="btn" id="cbx2">Close</button></div><div class="msg bad" id="cbm"></div>`;
  $("cbx2").onclick=()=>{bx.hidden=true};if(exp){$("cbt").select();$("cbc").onclick=()=>{$("cbt").select();try{navigator.clipboard.writeText(code)}catch(e){document.execCommand("copy")}$("cbc").textContent="Copied ✓"}}
- else $("cbi").onclick=()=>{try{const o=JSON.parse(decodeURIComponent(escape(atob($("cbt").value.trim()))));Object.keys(o).forEach(k=>{if(k.startsWith("lv-"))localStorage.setItem(k,o[k])});sessionStorage.setItem("lv-goto","course");location.reload()}catch(e){$("cbm").textContent="That code doesn't look right."}}}
+ else $("cbi").onclick=()=>{try{const o=JSON.parse(decodeURIComponent(escape(atob($("cbt").value.trim()))));Object.keys(o).forEach(k=>{if(k.startsWith("lv-"))localStorage.setItem(k,o[k])});location.reload()}catch(e){$("cbm").textContent="That code doesn't look right."}}}
+$("cexp").onclick=()=>coBackup(true);$("cimp").onclick=()=>coBackup(false);
 // review: spaced repetition over words from finished lessons
 let RV=store.get("lv-crv",{mode:"flip"});
 function coReview(si,keep){readStop();let pool=CO.filter((c,i)=>si==null||i===si).flatMap(c=>c.ls.flatMap(l=>l.w.filter(coWordOK)));const nd=pool.filter(w=>due(w[0])).length,lab=si==null?"All levels":CO[si].lv;
@@ -496,9 +504,9 @@ function coHome(){readStop();const si=CL=Math.min(CL,CO.length-1),c=CO[si],dn=c.
  $("courseView").innerHTML=`<div class="ctrl"><div class="seg" id="clv">${CO.map((x,i)=>`<button data-i="${i}" data-b="${x.lv[0]==="A"?"a":x.lv[0]==="B"?"b":"c"}" class="${i===si?"on":""}">${x.lv}</button>`).join("")}</div></div>
  <h2 class="co-h">${esc(c.t)}</h2><div class="co-d">${esc(c.d)}</div><div class="co-prog"><i style="width:${dn/c.ls.length*100}%"></i></div>${h}
  <button class="co-rvc" id="crlv"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 0 1 15.5-6.2L21 8"/><path d="M21 3v5h-5"/><path d="M21 12a9 9 0 0 1-15.5 6.2L3 16"/><path d="M3 21v-5h5"/></svg></span><span class="tx"><b>Review ${c.lv} words</b><small>${c.ls.reduce((a,l)=>a+l.w.filter(coWordOK).length,0)} words</small></span><span class="ar">→</span></button>
- <div class="co-bk"><span><b>Use another device?</b>Copy your code here, paste it there.</span><div><button id="cexp">Copy my code</button><button id="cimp">Paste a code</button></div></div><div class="co-sec co-box" id="cbx" hidden></div>`;
+`;
  if($("crlv"))$("crlv").onclick=()=>coReview(si);
- $("cexp").onclick=()=>coBackup(true);$("cimp").onclick=()=>coBackup(false);
+
  {const o=$("clv").querySelector(".on");o&&o.scrollIntoView({block:"nearest",inline:"center"})}$("clv").onclick=e=>{const b=e.target.closest("button");if(!b)return;CL=+b.dataset.i;store.set("lv-clv",CL);coHome()};
  $("courseView").querySelectorAll(".co-l[data-l],.co-l[data-t]").forEach(b=>b.onclick=()=>b.dataset.t?coTest(si):coLesson(si,+b.dataset.l))}
 function coNext(si,li){if(li+1<CO[si].ls.length)return coLesson(si,li+1);coTest(si)}
@@ -515,7 +523,7 @@ function coLesson(si,li){readStop();const c=CO[si],l=c.ls[li],k=coKey(si,li);
  flapIn($("cti"),l.t);
  const learn=q=>{q.innerHTML=`${l.x.map(x=>`<p class="x">${esc(x)}</p>`).join("")}${l.tbs.map(tbl).join("")}
  <h3>Words</h3><div class="list co-list">${l.w.map(x=>`<div class="li" data-say="${encodeURIComponent(x[0])}"><span class="ic">${SPK}</span><span class="a">${esc(x[0])}</span><span class="b">${esc(x[1])}</span></div>`).join("")}</div>
- ${l.s.length?`<h3>Sentences</h3><div class="list co-list">${l.s.map(x=>`<div class="li" data-say="${encodeURIComponent(x[0])}"><span class="ic">${SPK}</span><span class="a">${esc(x[0])}</span><span class="b">${esc(x[1])}</span></div>`).join("")}</div>`:""}`;
+ ${l.s.length?`<h3>Sentences</h3><div class="list co-list co-sn">${l.s.map(x=>`<div class="li" data-say="${encodeURIComponent(x[0])}"><span class="ic">${SPK}</span><span class="a">${esc(x[0])}</span><span class="b">${esc(x[1])}</span></div>`).join("")}</div>`:""}`;
  q.querySelectorAll("[data-lv]").forEach(el=>el.onclick=()=>say(el.dataset.lv,true));
  if($("cpl"))$("cpl").onclick=()=>{let i=0;const ps=[...q.querySelectorAll(".dl p")];const nx=()=>{if(i>=ps.length)return;const a=clip(ps[i].dataset.lv);i++;if(a){au.pause();au=a;a.currentTime=0;a.playbackRate=1;a.onended=()=>setTimeout(nx,350);a.play().catch(()=>{})}else{say(ps[i-1].dataset.lv,true);setTimeout(nx,3000)}};nx()}};
  const fin=(ok,n)=>{$("cq").innerHTML=`<div class="score">${ok} / ${n}</div><button class="btn" id="cqa">Again</button>`;$("cqa").onclick=()=>coQuiz($("cq"),shuf([...l.q,...vocabQs(l.w,4)]),fin)};learn($("cq"));
