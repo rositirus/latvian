@@ -399,7 +399,7 @@ function coBackup(exp){const bx=$("cbx");if(!bx)return;let code="";if(exp){const
  else $("cbi").onclick=()=>{try{const o=JSON.parse(decodeURIComponent(escape(atob($("cbt").value.trim()))));Object.keys(o).forEach(k=>{if(k.startsWith("lv-"))localStorage.setItem(k,o[k])});location.reload()}catch(e){$("cbm").textContent="That code doesn't look right."}}}
 // review: spaced repetition over words from finished lessons
 let RV=store.get("lv-crv",{mode:"flip"});
-function coReview(si){readStop();const pool=coDoneWords(si),nd=pool.filter(w=>due(w[0])).length,lab=si==null?"All levels":CO[si].lv;
+function coReview(si){readStop();let pool=coDoneWords(si);if(!pool.length)pool=CO.filter((c,i)=>si==null||i===si).flatMap(c=>c.ls.flatMap(l=>l.w.filter(coWordOK)));const nd=pool.filter(w=>due(w[0])).length,lab=si==null?"All levels":CO[si].lv;
  if(!pool.length){$("courseView").innerHTML=`<button class="co-back" id="cob">← Course</button><div class="rd co"><h2>Review</h2><p class="x">Finish a lesson first. Its words land here and come back after 1, 3, 7, 16 and 35 days.</p></div>`;$("cob").onclick=coHome;return}
  const c=pickFrom(pool),rev=Math.random()<.5;
  $("courseView").innerHTML=`<button class="co-back" id="cob">← Course</button><div class="ctrl"><div class="seg" id="rvm">${[["flip","Flip"],["type","Type"]].map(([v,l])=>`<button data-v="${v}" class="${RV.mode===v?"on":""}">${l}</button>`).join("")}</div></div>
@@ -442,7 +442,7 @@ function coHome(){readStop();const si=CL=Math.min(CL,CO.length-1),c=CO[si],dn=c.
  
  $("courseView").innerHTML=`<div class="ctrl"><div class="seg" id="clv">${CO.map((x,i)=>`<button data-i="${i}" class="${i===si?"on":""}">${x.lv}</button>`).join("")}</div></div>
  <h2 class="co-h">${esc(c.t)}</h2><div class="co-d">${esc(c.d)}</div><div class="co-prog"><i style="width:${dn/c.ls.length*100}%"></i></div>${h}
- ${dueLv?`<button class="co-l" id="crlv"><span class="ck">🔁</span><span>Review ${c.lv} words</span></button>`:""}
+ ${1?`<button class="co-l" id="crlv"><span class="ck">🔁</span><span>Review ${c.lv} words</span></button>`:""}
  <div class="co-bk"><button id="cexp">Export progress</button> · <button id="cimp">Import progress</button></div><div class="co-sec co-box" id="cbx" hidden></div>`;
  if($("crlv"))$("crlv").onclick=()=>coReview(si);
  $("cexp").onclick=()=>coBackup(true);$("cimp").onclick=()=>coBackup(false);
@@ -478,11 +478,14 @@ function coTest(si){readStop();const c=CO[si],ls=c.ls,n=Math.min(20,Math.max(10,
 let view="home";
 $("nav").onclick=e=>{const b=e.target.closest("button");if(!b)return;view=b.dataset.v;if(b.dataset.k){KIND=b.dataset.k;store.set("lv-kind",KIND);if(isG(M[cur])!==(KIND==="gram")){const k=store.get("lv-cur-"+KIND,-1);cur=M[k]&&isG(M[k])===(KIND==="gram")?k:M.findIndex(m=>isG(m)===(KIND==="gram"));bi=0;store.set("lv-cur",cur);head();render()}}[...$("nav").children].forEach(x=>x.classList.toggle("on",x===b));$("home").hidden=view!=="home";$("modsView").hidden=view!=="mods";$("lisView").hidden=view!=="lis";$("readView").hidden=view!=="read";$("speakView").hidden=view!=="speak";$("courseView").hidden=view!=="course";if(view==="course")coHome();if(view!=="read")readStop();if(view==="read"){const k=RI[RL];R[k]&&R[k].l===RL?readText(k):readHome()}if(view==="speak"){const k=SI[SL];SP[k]&&SP[k].l===SL?speakTopic(k):speakHome()}if(view==="home")home();if(view==="lis")lisHome()};
 // ---- practice (random, flip board)
-let H=Object.assign({src:"words",show:"lv",mode:"flip",sfx:"on"},store.get("lv-home",{}));if(H.src!=="sent"&&H.src!=="course")H.src="words";let hc=null,hn=0,flapT=[];
+let H=Object.assign({src:"words",show:"lv",mode:"flip",sfx:"on"},store.get("lv-home",{}));if(H.src!=="sent")H.src="words";let hc=null,hn=0,flapT=[];
 const ALPHA="AĀBCČDEĒFGĢHIĪJKĶLĻMNŅOPRSŠTUŪVZŽ";
-function randItem(){if(H.src==="course"){const P=coDoneWords();if(P.length){const c=pickFrom(P);return{c,i:-1,t:"Course"}}}const V=M.map((m,i)=>i).filter(i=>!M[i].n);for(let k=0;k<8;k++){const i=V[Math.floor(Math.random()*V.length)],m=M[i];
-  const pool=H.src!=="sent"?m.w.filter(x=>x[0].split(" ").length<3):H.src==="sent"?m.s:[...m.w,...m.s];if(!pool.length)continue;
-  const c=pool[Math.floor(Math.random()*pool.length)];if(due(c[0])||k>5)return{c,i}}return{c:M[V[0]].w[0],i:V[0]}}
+let SRC=null;
+function srcs(){if(SRC)return SRC;SRC=M.map((m,i)=>({i,t:m.t,w:m.w,s:m.s,n:m.n})).filter(x=>!x.n);
+ CO.forEach(c=>c.ls.forEach(l=>SRC.push({i:-1,t:c.lv+" · "+l.t,w:l.w.filter(coWordOK),s:l.s.filter(x=>!/^[AB]:/.test(x[0]))})));return SRC}
+function randItem(){const V=srcs();for(let k=0;k<8;k++){const m=V[Math.floor(Math.random()*V.length)];
+  const pool=H.src==="sent"?m.s:m.w.filter(x=>x[0].split(" ").length<3);if(!pool.length)continue;
+  const c=pool[Math.floor(Math.random()*pool.length)];if(due(c[0])||k>5)return{c,i:m.i,t:m.t}}return{c:M[V[0].i].w[0],i:V[0].i,t:V[0].t}}
 let AC=null;
 function tick(t0,i){const c=AC,len=.018,b=c.createBuffer(1,Math.floor(c.sampleRate*len),c.sampleRate),d=b.getChannelData(0);for(let k=0;k<d.length;k++)d[k]=(Math.random()*2-1)*Math.pow(1-k/d.length,3);
  const src=c.createBufferSource();src.buffer=b;const f=c.createBiquadFilter();f.type="bandpass";f.frequency.value=2600+Math.random()*900;f.Q.value=1.4;const g=c.createGain();g.gain.value=.05*(1-i*.06);src.connect(f).connect(g).connect(c.destination);src.start(t0)}
@@ -495,7 +498,7 @@ function flapIn(el,text,done){flapT.forEach(clearTimeout);flapT=[];el.innerHTML=
  scrambleSound(total);if(done)flapT.push(setTimeout(done,total+60))}
 function seg(key,opts){return `<div class="seg" data-k="${key}">${opts.map(([v,l])=>`<button data-v="${v}" class="${H[key]===v?"on":""}">${l}</button>`).join("")}</div>`}
 function home(next){if(next||!hc){hc=randItem();hn++}const{c,i}=hc,front=H.show==="lv"?c[0]:c[1],back=H.show==="lv"?c[1]:c[0];
- $("home").innerHTML=`<div class="ctrl">${seg("src",[["words","Words"],["sent","Sentences"],["course","Course"]])}${seg("show",[["lv","Latvian"],["en","English"]])}${seg("mode",[["flip","Flip"],["type","Type"]])}</div>
+ $("home").innerHTML=`<div class="ctrl">${seg("src",[["words","Words"],["sent","Sentences"]])}${seg("show",[["lv","Latvian"],["en","English"]])}${seg("mode",[["flip","Flip"],["type","Type"]])}</div>
  <div class="board"><div class="bt"><span>${String(hn).padStart(2,"0")} · ${dots(c[0])}</span><span><span class="chip">${esc(hc.t||M[i].t)}</span><button class="spk tg${H.sfx==="off"?" off":""}" id="sfx" title="Flip sound on/off" aria-label="Flip sound" aria-pressed="${H.sfx!=="off"}">♪</button><button class="spk tg${MUTE?" off":""}" id="hm" title="Voice on/off" aria-label="Voice" aria-pressed="${!MUTE}">${MUTE?SPKM:SPK}</button></span></div>
  <div class="flapline"><div class="flap" id="flap"></div><button class="spk" id="rp" title="Listen again" aria-label="Listen again">${SPK}</button></div>
  ${H.mode==="flip"?`<button class="revealBox" id="rv">▸ REVEAL TRANSLATION</button>`:`<input class="field" id="in" placeholder="Type the ${H.show==="lv"?"English":"Latvian"}…" autocomplete="off" autocapitalize="off" spellcheck="false">${H.show==="en"?`<div class="keys" id="k"></div>`:""}<div class="msg" id="m" style="text-align:center"></div>`}
