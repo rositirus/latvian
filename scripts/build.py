@@ -130,11 +130,16 @@ def parse_course():
             if line.startswith("### "):
                 mod = line[4:].strip()
                 continue
+            if line.startswith("@ "):  # add to an existing lesson of this level
+                t = line[2:].strip()
+                cur = next(x for x in lvl["ls"] if x["t"] == t)
+                continue
             if line.startswith("# "):
                 t, _, e = line[2:].partition("|")
-                lvl["ls"].append({"m": mod, "t": t.strip(), "e": e.strip(), "x": [], "w": [], "s": [], "tbs": [], "q": []})
+                cur = {"m": mod, "t": t.strip(), "e": e.strip(), "x": [], "w": [], "s": [], "tbs": [], "q": []}
+                lvl["ls"].append(cur)
                 continue
-            L = lvl["ls"][-1]
+            L = cur
             if line.startswith("? "):
                 L["x"].append(line[2:])
             elif line.startswith("|# "):
@@ -148,6 +153,16 @@ def parse_course():
             elif line.startswith("+ ") or line.startswith("> "):
                 lv, en = [x.strip() for x in line[2:].split(" = ", 1)]
                 L["w" if line[0] == "+" else "s"].append([lv, en])
+    seen = set()
+    for k in COURSE_LEVELS:
+        for L in levels.get(k, {"ls": []})["ls"]:
+            ws = []
+            for w in L["w"]:
+                key = w[0].lower()
+                if key not in seen:
+                    seen.add(key)
+                    ws.append(w)
+            L["w"] = ws
     out = []
     for k in COURSE_LEVELS:
         if k in levels:

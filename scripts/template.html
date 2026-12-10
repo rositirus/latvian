@@ -419,7 +419,7 @@ function coReview(si){readStop();let pool=coDoneWords(si);if(!pool.length)pool=C
    m.className="msg "+(ok?"ok":"bad");m.innerHTML=(ok?"✓ ":"")+esc(back)+"<div style='font-size:12px;opacity:.6;margin-top:4px'>Enter for next</div>";say(c[0])}}
  window.scrollTo({top:0})}
 // extra practice types inside a lesson
-function coFlip(box,l){const ws=shuf(l.w.filter(coWordOK));let i=0;const one=()=>{if(i>=ws.length){box.innerHTML=`<div class="score">All ${ws.length} cards ✓</div><button class="btn" id="cqa">Again</button>`;$("cqa").onclick=()=>coFlip(box,l);return}const c=ws[i];
+function coFlip(box,l){const ws=shuf(l.w.filter(coWordOK)).slice(0,15);let i=0;const one=()=>{if(i>=ws.length){box.innerHTML=`<div class="score">Round done ✓</div><button class="btn" id="cqa">Next 15 cards</button>`;$("cqa").onclick=()=>coFlip(box,l);return}const c=ws[i];
   box.innerHTML=`<div class="co-ft"><span>Tap card to flip</span><span>${i+1} / ${ws.length} ${dots(c[0])}</span></div><div class="flip co-flip" id="cfc"><div class="in"><div class="face"><div class="big">${esc(c[0])}</div></div><div class="face b"><div><div class="big" style="font-size:26px">${esc(c[1])}</div><div class="en lv" style="margin-top:8px">${esc(c[0])}</div></div></div></div></div><div class="row co-fr" id="cfr"></div>`;
   say(c[0]);let fl=false;$("cfc").onclick=()=>{$("cfc").classList.toggle("on");if(!fl){fl=true;$("cfr").innerHTML=`<button class="btn" id="cfn">Again</button><button class="btn p" id="cfy">Got it</button>`;$("cfn").onclick=()=>{grade(c[0],false);ws.push(c);i++;one()};$("cfy").onclick=()=>{grade(c[0],true);i++;one()}}}};one()}
 const clean=t=>t.replace(/^[AB]:\s*/,"");
