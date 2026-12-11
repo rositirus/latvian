@@ -56,23 +56,6 @@
 
 ## A1.1
 ### Building sentences
-# Kārtas skaitļi un datumi | Ordinal numbers and dates
-? Ordinals: pirmais (1st), otrais (2nd), trešais (3rd), ceturtais, piektais, sestais, septītais, astotais, devītais, desmitais. For dates use the ordinal: "piektais maijs" (5 May); "on 5 May" = "piektajā maijā".
-+ pirmais = first
-+ otrais = second
-+ trešais = third
-+ desmitais = tenth
-+ datums = date
-+ Kāds šodien ir datums? = What's the date today?
-+ dzimšanas diena = birthday
-+ gads = year
-> Šodien ir divdesmitais oktobris. = Today is the 20th of October.
-> Mana dzimšanas diena ir trešajā martā. = My birthday is on the 3rd of March.
-> Es dzīvoju otrajā stāvā. = I live on the second floor.
-* "pirmais" means… | first | one | once
-* "Kāds šodien ir datums?" asks… | the date | the day of the week | the time
-* "trešajā martā" means… | on 3 March | in March | three Marches
-
 # Mana diena | My daily routine
 ? Combine time phrases and verbs to describe your day: no rīta (in the morning), pēc tam (after that), tad (then), vakarā (in the evening).
 + no rīta = in the morning
@@ -168,7 +151,7 @@
 * "Neuztraucies!" means… | Don't worry! | Don't be late! | Don't cry!
 
 ## A2.2
-### Living in Latvia
+### Travel and culture
 # Daba un Latvijas novadi | Nature and regions
 ? Latvia has four historic regions plus Sēlija: Kurzeme (west), Zemgale (south), Vidzeme (north-east), Latgale (east). Around half of the country is forest.
 + mežs = forest
@@ -186,6 +169,7 @@
 * Which region is in the west? | Kurzeme | Latgale | Vidzeme
 * "pludmale" means… | beach | bog | forest
 
+### Verb moods
 # Netiešā runa | Reported speech (basic)
 ? To report what someone says, use "ka" (that): Viņš saka, ka ir noguris. For questions use "vai" (whether): Viņa jautā, vai tu nāksi.
 + teikt = to say
@@ -383,3 +367,68 @@
 * "more slowly" is… | lēnāk | lēnāks | vislēni
 * "best" (adverb) is… | vislabāk | labāks | visslabāki
 * "Ir auksti" means… | It's cold | He is cold | Cold is
+
+## A1.2
+### Having and liking
+# Man, tevi, viņu | Me, you, him: pronoun basics
+? Pronouns change form like nouns. For now you need three forms: who does it (es), to/for whom (man) and the object (mani). "Man ir" (I have) and "man patīk" (I like) use the "to me" form.
+? Careful with jūs: the object form is also "jūs" (Es jūs redzu = I see you). The full table with all cases comes in A2.1.
+|# Pronouns: three forms
+| Who | To / for (dative) | Object (accusative) |
+| es (I) | man | mani |
+| tu (you) | tev | tevi |
+| viņš (he) | viņam | viņu |
+| viņa (she) | viņai | viņu |
+| mēs (we) | mums | mūs |
+| jūs (you, pl.) | jums | jūs |
+| viņi (they, m) | viņiem | viņus |
+| viņas (they, f) | viņām | viņas |
++ man = to me / for me
++ mani = me (object)
++ tev = to you / for you
++ tevi = you (object)
++ viņam / viņai = to him / to her
++ viņu = him / her (object)
++ mums = to us
++ mūs = us (object)
+> Man patīk kafija. = I like coffee.
+> Mums ir suns. = We have a dog.
+> Es tevi redzu. = I see you.
+> Vai tu viņu pazīsti? = Do you know him?
+> Dod man, lūdzu, ūdeni. = Give me some water, please.
+* "I like tea" is… | Man patīk tēja. | Es patīk tēja. | Mani patīk tēja.
+* "We have a car" is… | Mums ir auto. | Mēs ir auto. | Mūs ir auto.
+* "I see her" is… | Es viņu redzu. | Es viņai redzu. | Es viņa redzu.
+
+### Getting around
+# Prievārdi: pirmie soļi | Prepositions: the basics
+? Each preposition asks for a case. In the singular: uz, ar and par take the accusative (uz veikalu, ar draugu); no, pie and bez take the genitive (no Rīgas, pie ārsta); līdz takes the dative (līdz stacijai).
+? Easy rule for the plural: after ANY preposition use the dative plural: ar draugiem, uz veikaliem, no draugiem.
+? "In" usually needs no preposition at all: use the locative ending: Rīgā (in Riga), veikalā (in the shop), mājā (in the house).
+|# Prepositions in the singular
+| Preposition | Meaning | Case | Example |
+| uz | to, onto | accusative | uz veikalu |
+| ar | with, by | accusative | ar autobusu |
+| par | about, for | accusative | par darbu |
+| no | from | genitive | no Rīgas |
+| pie | at, near | genitive | pie ārsta |
+| bez | without | genitive | bez cukura |
+| līdz | until, as far as | dative | līdz stacijai |
++ uz = to / onto
++ ar = with / by (transport)
++ par = about / for
++ no = from
++ pie = at / near / at someone's place
++ bez = without
++ līdz = until / as far as
++ ar draugiem = with friends
+> Es eju uz veikalu. = I am going to the shop.
+> Viņa brauc ar autobusu. = She goes by bus.
+> Es esmu no Indonēzijas. = I am from Indonesia.
+> Rīt es eju pie ārsta. = Tomorrow I'm going to the doctor.
+> Kafiju bez cukura, lūdzu. = Coffee without sugar, please.
+> Es dzīvoju Rīgā. = I live in Riga.
+* "to the shop" is… | uz veikalu | uz veikals | uz veikalā
+* "from Riga" is… | no Rīgas | no Rīga | no Rīgā
+* "with friends" is… | ar draugiem | ar draugus | ar draugi
+* "in Riga" is… | Rīgā | uz Rīga | pie Rīga

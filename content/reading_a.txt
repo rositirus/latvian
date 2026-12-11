@@ -1,307 +1,307 @@
 # More A1–A2 reading texts. Same format as reading.txt.
 
-# A1 | Mans kaķis | My cat
+# A1.2 | Mans kaķis | My cat | Mana māja
 Man ir kaķis. Viņu sauc Mincis. | I have a cat. His name is Mincis.
 Mincis ir pelēks un ļoti resns. | Mincis is grey and very fat.
 Viņš visu dienu guļ uz dīvāna. | He sleeps on the sofa all day.
 Vakarā viņš grib ēst un skaļi ņaud. | In the evening he wants to eat and meows loudly.
 Man patīk, kad viņš sēž man klēpī. | I like it when he sits on my lap.
 
-# A2 | Brīvdiena | A day off
+# A2.1 | Brīvdiena | A day off | Brīvais laiks
 Šodien ir svētdiena, un man nav jāstrādā. | Today is Sunday and I don't have to work.
 Es guļu ilgi un ceļos tikai desmitos. | I sleep in and only get up at ten.
 Pēc brokastīm es eju pastaigā pa parku. | After breakfast I go for a walk in the park.
 Pēcpusdienā es zvanu mammai. | In the afternoon I call my mum.
 Vakarā es lasu grāmatu un dzeru tēju. | In the evening I read a book and drink tea.
 
-# A1 | Autobusā | On the bus
+# A1.2 | Autobusā | On the bus | Transports
 Katru rītu es braucu ar autobusu numur trīs. | Every morning I take bus number three.
 Autobusā vienmēr ir daudz cilvēku. | There are always a lot of people on the bus.
 Es nopērku biļeti ar telefonu. | I buy a ticket with my phone.
 Brauciens ilgst divdesmit minūtes. | The ride takes twenty minutes.
 Es izkāpju pie stacijas un eju uz biroju. | I get off at the station and walk to the office.
 
-# A1 | Mana draudzene | My friend
+# A1.2 | Mana draudzene | My friend | Cilvēki
 Manu draudzeni sauc Kristīne. | My friend is called Kristīne.
 Viņa ir latviete, un viņai ir divdesmit pieci gadi. | She is Latvian and she is twenty-five.
 Kristīne strādā par skolotāju. | Kristīne works as a teacher.
 Viņai ir gari, gaiši mati un zilas acis. | She has long fair hair and blue eyes.
 Mēs bieži kopā dzeram kafiju un runājam latviski. | We often drink coffee together and speak Latvian.
 
-# A1 | Lietus | Rain
+# A1.2 | Lietus | Rain | Laikapstākļi
 Šodien līst visu dienu. | It's raining all day today.
 Ārā ir auksti un slapjš. | Outside it's cold and wet.
 Es paņemu lietussargu un gumijas zābakus. | I take an umbrella and rubber boots.
 Bērni lēkā pa peļķēm un smejas. | The children jump in the puddles and laugh.
 Mājās es uzvāru karstu zupu. | At home I make hot soup.
 
-# A2 | Dzimšanas diena | A birthday
+# A2.2 | Dzimšanas diena | A birthday | Kārtas skaitļa vārdi un datumi
 Rīt ir mana dēla dzimšanas diena. | Tomorrow is my son's birthday.
 Viņam būs septiņi gadi. | He will be seven.
 Es cepu šokolādes kūku. | I'm baking a chocolate cake.
 Pie mums nāks viņa draugi no skolas. | His friends from school will come to us.
 Mēs dziedāsim „Daudz laimes dzimšanas dienā!” | We will sing "Happy birthday!"
 
-# A1 | Veikalā | In the shop
+# A1.2 | Veikalā | In the shop | Iepirkšanās
 Es eju uz veikalu, jo mājās nav maizes. | I go to the shop because there's no bread at home.
 Es nopērku rupjmaizi, sviestu un sieru. | I buy rye bread, butter and cheese.
 Arī banāni šodien ir lēti. | Bananas are cheap today too.
 Pie kases es maksāju ar karti. | At the till I pay by card.
 Pārdevēja saka: „Paldies, uz redzēšanos!” | The cashier says: "Thank you, goodbye!"
 
-# A1 | Mana istaba | My room
+# A1.2 | Mana istaba | My room | Mana māja
 Mana istaba nav liela. | My room isn't big.
 Pie loga ir galds un krēsls. | By the window there's a table and a chair.
 Pie sienas ir gulta un skapis. | Against the wall there's a bed and a wardrobe.
 Uz galda stāv lampa un dators. | A lamp and a computer stand on the table.
 Uz grīdas ir zils paklājs. | There's a blue rug on the floor.
 
-# A1 | Pie jūras | At the sea
+# A1.2 | Pie jūras | At the sea | Laikapstākļi
 Vasarā mēs braucam uz Jūrmalu. | In summer we go to Jūrmala.
 Tur ir gara, balta pludmale. | There's a long white beach there.
 Ūdens ir vēss, bet es tomēr peldos. | The water is cool, but I swim anyway.
 Bērni būvē pilis no smiltīm. | The children build castles from sand.
 Vakarā mēs skatāmies saulrietu. | In the evening we watch the sunset.
 
-# A2 | Rīts | Morning
+# A2.2 | Rīts | Morning | Atgriezeniskie darbības vārdi
 Mans modinātājs zvana sešos trīsdesmit. | My alarm clock rings at six thirty.
 Es negribu celties, bet man jāiet uz darbu. | I don't want to get up, but I have to go to work.
 Es eju dušā un ģērbjos. | I have a shower and get dressed.
 Brokastīs es ēdu putru ar ogām. | For breakfast I eat porridge with berries.
 Septiņos trīsdesmit es izeju no mājas. | At seven thirty I leave the house.
 
-# A1 | Mans darbs | My job
+# A1.1 | Mans darbs | My job | Profesijas
 Es strādāju par pavāru restorānā. | I work as a cook in a restaurant.
 Mans darbs sākas divpadsmitos. | My work starts at twelve.
 Es gatavoju zupas, salātus un zivis. | I make soups, salads and fish.
 Darbs ir grūts, bet interesants. | The work is hard but interesting.
 Man patīk mani kolēģi. | I like my colleagues.
 
-# A1 | Nedēļas nogale | The weekend
+# A1.1 | Nedēļas nogale | The weekend | Mana diena
 Sestdienā es tīru dzīvokli un mazgāju veļu. | On Saturday I clean the flat and do the washing.
 Pēc tam es eju uz tirgu. | After that I go to the market.
 Vakarā es satieku draugus bārā. | In the evening I meet friends in a bar.
 Svētdienā es braucu pie vecākiem uz laukiem. | On Sunday I go to my parents in the countryside.
 Tur ir mierīgi un kluss. | It's calm and quiet there.
 
-# A2 | Saaukstēšanās | A cold
+# A2.1 | Saaukstēšanās | A cold | Pie ārsta
 Man sāp galva un kakls. | I have a headache and a sore throat.
 Es eju pie ārsta. | I go to the doctor.
 Ārsts saka: „Jums ir saaukstēšanās.” | The doctor says: "You have a cold."
 Man jādzer daudz tējas un jāguļ. | I have to drink lots of tea and sleep.
 Pēc trim dienām es jūtos labāk. | After three days I feel better.
 
-# A2 | Rudens | Autumn
+# A2.2 | Rudens | Autumn | Daba un Latvijas novadi
 Rudenī lapas kļūst dzeltenas un sarkanas. | In autumn the leaves turn yellow and red.
 Dienas kļūst īsākas. | The days get shorter.
 Bieži līst un pūš vējš. | It often rains and the wind blows.
 Mežā aug daudz sēņu. | Lots of mushrooms grow in the forest.
 Septembrī bērni atkal iet uz skolu. | In September the children go back to school.
 
-# A2 | Pavasaris | Spring
+# A2.2 | Pavasaris | Spring | Daba un Latvijas novadi
 Pavasarī sniegs kūst. | In spring the snow melts.
 Saule spīd ilgāk, un kļūst siltāks. | The sun shines longer and it gets warmer.
 Kokiem ir jaunas, zaļas lapas. | The trees have new green leaves.
 Putni atkal dzied. | The birds sing again.
 Cilvēki ir priecīgi un vairāk smaida. | People are happy and smile more.
 
-# A1 | Vasara | Summer
+# A1.2 | Vasara | Summer | Laikapstākļi
 Vasarā ir silti un gaiši. | In summer it's warm and light.
 Naktis ir ļoti īsas. | The nights are very short.
 Es ēdu daudz zemeņu un saldējuma. | I eat a lot of strawberries and ice cream.
 Brīvdienās mēs braucam pie ezera. | On days off we go to the lake.
 Vasara Latvijā ir īsa, bet skaista. | Summer in Latvia is short but beautiful.
 
-# A1 | Mana māja laukos | My house in the countryside
+# A1.2 | Mana māja laukos | My house in the countryside | Mana māja
 Manai ģimenei ir māja laukos. | My family has a house in the countryside.
 Tā ir veca koka māja. | It's an old wooden house.
 Pie mājas ir dārzs ar āboliem. | By the house there's a garden with apples.
 Netālu ir mežs un upe. | Nearby there's a forest and a river.
 Tur nav interneta, bet tas nekas. | There's no internet there, but that's fine.
 
-# A1 | Vakariņas | Dinner
+# A1.2 | Vakariņas | Dinner | Ēdienreizes
 Šovakar es gatavoju vakariņas draugiem. | Tonight I'm cooking dinner for friends.
 Es gatavoju kartupeļus ar gaļu un salātus. | I'm making potatoes with meat and a salad.
 Draugi atnes vīnu un kūku. | My friends bring wine and cake.
 Mēs ēdam, runājam un smejamies. | We eat, talk and laugh.
 Vakars ir ļoti jauks. | The evening is very nice.
 
-# A2 | Mans brālis | My brother
+# A2.1 | Mans brālis | My brother | Stāstu par sevi
 Manu brāli sauc Andris. | My brother is called Andris.
 Viņš ir vecāks par mani. | He is older than me.
 Andris dzīvo Liepājā ar sievu un bērniem. | Andris lives in Liepāja with his wife and children.
 Viņš strādā ostā. | He works at the port.
 Mēs satiekamies divas reizes gadā. | We meet twice a year.
 
-# A2 | Kafija | Coffee
+# A2.1 | Kafija | Coffee | Ģenitīvs
 Es ļoti mīlu kafiju. | I really love coffee.
 Es dzeru trīs tases dienā. | I drink three cups a day.
 No rīta es dzeru melnu kafiju bez cukura. | In the morning I drink black coffee without sugar.
 Pēcpusdienā es dzeru kafiju ar pienu. | In the afternoon I drink coffee with milk.
 Vakarā es kafiju nedzeru, jo citādi nevaru aizmigt. | In the evening I don't drink coffee because otherwise I can't fall asleep.
 
-# A2 | Velosipēds | The bicycle
+# A2.1 | Velosipēds | The bicycle | Pagātne
 Man ir jauns, zils velosipēds. | I have a new blue bicycle.
 Vasarā es braucu ar to uz darbu. | In summer I ride it to work.
 Tas ir ātrāk nekā ar autobusu. | It's faster than by bus.
 Rīgā ir daudz velosipēdu celiņu. | There are many bike paths in Riga.
 Ziemā gan es braucu ar tramvaju. | In winter, though, I take the tram.
 
-# A2 | Valodas kursi | Language course
+# A2.1 | Valodas kursi | Language course | Stāstu par sevi
 Es mācos latviešu valodu kursos. | I study Latvian on a course.
 Nodarbības ir otrdienās un ceturtdienās. | Lessons are on Tuesdays and Thursdays.
 Mūsu grupā ir desmit cilvēki no dažādām valstīm. | There are ten people from different countries in our group.
 Skolotāja ir ļoti laipna un pacietīga. | The teacher is very kind and patient.
 Mājās es atkārtoju jaunos vārdus. | At home I go over the new words.
 
-# A2 | Telefona zvans | A phone call
+# A1.2 | Telefona zvans | A phone call | Telefons un e-pasts
 Zvana telefons. Tā ir mana māsa. | The phone rings. It's my sister.
 „Sveika! Kā tev iet?” viņa jautā. | "Hi! How are you?" she asks.
 „Labi, paldies. Un tev?” es atbildu. | "Fine, thanks. And you?" I answer.
 Viņa grib rīt kopā iet uz kino. | She wants to go to the cinema together tomorrow.
 Mēs norunājam satikties sešos. | We agree to meet at six.
 
-# A1 | Apģērbs | Clothes
+# A1.2 | Apģērbs | Clothes | Apģērbs
 Šodien ir auksti, tāpēc es velku siltas drēbes. | It's cold today, so I put on warm clothes.
 Es velku džemperi, bikses un mēteli. | I put on a jumper, trousers and a coat.
 Man ir arī cepure un cimdi. | I also have a hat and gloves.
 Vasarā es valkāju kleitas un sandales. | In summer I wear dresses and sandals.
 Mana mīļākā krāsa ir zaļa. | My favourite colour is green.
 
-# A1 | Viesnīcā | At the hotel
+# A1.2 | Viesnīcā | At the hotel | Kur un uz kurieni?
 Mēs esam viesnīcā Rīgas centrā. | We are at a hotel in the centre of Riga.
 Mūsu istaba ir piektajā stāvā. | Our room is on the fifth floor.
 No loga var redzēt veco pilsētu. | You can see the old town from the window.
 Brokastis ir no septiņiem līdz desmitiem. | Breakfast is from seven to ten.
 Administrators runā latviski, angliski un krieviski. | The receptionist speaks Latvian, English and Russian.
 
-# A2 | Bibliotēkā | At the library
+# A1.2 | Bibliotēkā | At the library | Iestādes
 Es bieži eju uz bibliotēku. | I often go to the library.
 Rīgā ir liela, moderna bibliotēka pie Daugavas. | In Riga there's a big modern library by the Daugava.
 Cilvēki to sauc par Gaismas pili. | People call it the Castle of Light.
 Tur var lasīt, mācīties un strādāt. | You can read, study and work there.
 Grāmatas var ņemt uz mājām bez maksas. | You can take books home for free.
 
-# A2 | Mans suns | My dog
+# A2.1 | Mans suns | My dog | Sajūtas un emocijas
 Mums ir suns, kuru sauc Reksis. | We have a dog called Reksis.
 Viņš ir liels, brūns un ļoti draudzīgs. | He is big, brown and very friendly.
 Katru rītu un vakaru es eju ar viņu pastaigāties. | Every morning and evening I take him for a walk.
 Reksim patīk skriet un spēlēties ar bumbu. | Reksis likes running and playing with a ball.
 Bērni viņu ļoti mīl. | The children love him very much.
 
-# A2 | Ziemassvētki | Christmas
+# A2.2 | Ziemassvētki | Christmas | Svētki
 Ziemassvētkos visa ģimene ir kopā. | At Christmas the whole family is together.
 Mēs pušķojam eglīti ar rotājumiem un svecītēm. | We decorate the tree with ornaments and candles.
 Uz galda ir pelēkie zirņi, kāposti un pīrāgi. | On the table there are grey peas, cabbage and pīrāgi.
 Bērni skaita dzejoli un saņem dāvanas. | The children recite a poem and get presents.
 Ārā snieg, bet mājā ir silti. | Outside it's snowing, but inside it's warm.
 
-# A2 | Pīrāgi | Pīrāgi
+# A2.2 | Pīrāgi | Pīrāgi | Pavēles izteiksme
 Pīrāgi ir tradicionāls latviešu ēdiens. | Pīrāgi are a traditional Latvian food.
 Tās ir mazas maizītes ar speķi un sīpoliem. | They're small buns with bacon and onions.
 Mana vecmāmiņa cep vislabākos pīrāgus. | My grandma bakes the best pīrāgi.
 Viņa tos cep svētkos. | She bakes them for holidays.
 Es varu apēst desmit pīrāgus vienā reizē! | I can eat ten pīrāgi in one go!
 
-# A2 | Jauns kaimiņš | A new neighbour
+# A2.2 | Jauns kaimiņš | A new neighbour | Uzrunas locījums
 Mūsu mājā dzīvo jauns kaimiņš. | A new neighbour lives in our building.
 Viņu sauc Toms, un viņš ir no Īrijas. | His name is Toms and he's from Ireland.
 Viņš vēl nerunā latviski, tikai angliski. | He doesn't speak Latvian yet, only English.
 Es viņam palīdzu atrast veikalu un aptieku. | I help him find the shop and the pharmacy.
 Rīt mēs kopā dzersim tēju. | Tomorrow we'll have tea together.
 
-# A2 | Pastā | At the post office
+# A1.2 | Pastā | At the post office | Iestādes
 Man jānosūta paciņa uz Vāciju. | I have to send a parcel to Germany.
 Es eju uz pastu netālu no mājām. | I go to the post office near my home.
 Rindā ir tikai divi cilvēki. | There are only two people in the queue.
 Paciņa maksā astoņus eiro. | The parcel costs eight euros.
 Tā būs Vācijā pēc piecām dienām. | It will be in Germany in five days.
 
-# A1 | Sports | Sport
+# A1.1 | Sports | Sport | Darbības vārdi
 Es spēlēju basketbolu divas reizes nedēļā. | I play basketball twice a week.
 Basketbols Latvijā ir ļoti populārs. | Basketball is very popular in Latvia.
 Ziemā daudzi cilvēki skatās hokeju. | In winter many people watch hockey.
 Kad Latvija spēlē, visi skatās televizoru. | When Latvia plays, everyone watches TV.
 Es arī skrienu parkā katru rītu. | I also run in the park every morning.
 
-# A1 | Tirgus diena | Market day
+# A1.2 | Tirgus diena | Market day | Iepirkšanās
 Sestdienās es eju uz tirgu. | On Saturdays I go to the market.
 Tur var nopirkt svaigus dārzeņus un augļus. | You can buy fresh vegetables and fruit there.
 Zemnieki pārdod medu, olas un pienu. | Farmers sell honey, eggs and milk.
 Vasarā ir daudz zemeņu un ķiršu. | In summer there are lots of strawberries and cherries.
 Viss ir garšīgs un ne pārāk dārgs. | Everything is tasty and not too expensive.
 
-# A1 | Skolā | At school
+# A1.1 | Skolā | At school | Darbības vārdi
 Mana meita mācās trešajā klasē. | My daughter is in third grade.
 Viņas skola ir tuvu mājām. | Her school is near home.
 Mācības sākas astoņos trīsdesmit. | Lessons start at eight thirty.
 Viņai patīk matemātika un zīmēšana. | She likes maths and drawing.
 Pēc skolas viņa iet uz dejošanu. | After school she goes to dancing.
 
-# A2 | Dzīvoklis Rīgā | A flat in Riga
+# A2.1 | Dzīvoklis Rīgā | A flat in Riga | Dzīvokļa īrēšana
 Es meklēju dzīvokli Rīgā. | I'm looking for a flat in Riga.
 Es gribu divistabu dzīvokli netālu no centra. | I want a two-room flat not far from the centre.
 Īre nedrīkst būt dārgāka par četrsimt eiro. | The rent mustn't be more than four hundred euros.
 Šodien es apskatīšu divus dzīvokļus. | Today I'll look at two flats.
 Es ceru, ka viens man patiks. | I hope I'll like one of them.
 
-# A1 | Mana mamma | My mum
+# A1.1 | Mana mamma | My mum | Ģimene
 Mana mamma ir ļoti mīļa un gudra. | My mum is very sweet and clever.
 Viņa strādā bankā. | She works in a bank.
 Viņai patīk dārzs un puķes. | She likes the garden and flowers.
 Svētdienās viņa cep kūku. | On Sundays she bakes a cake.
 Es zvanu viņai katru vakaru. | I call her every evening.
 
-# A2 | Laiks | The weather
+# A2.1 | Laiks | The weather | Nākotne
 Šodien ir saulains un silts. | Today it's sunny and warm.
 Termometrs rāda divdesmit grādus. | The thermometer shows twenty degrees.
 Rīt būs mākoņains, un var līt. | Tomorrow it'll be cloudy and it may rain.
 Nedēļas beigās būs atkal saulains. | At the end of the week it'll be sunny again.
 Es vienmēr skatos laika prognozi telefonā. | I always check the weather forecast on my phone.
 
-# A2 | Kino | The cinema
+# A2.1 | Kino | The cinema | Brīvais laiks
 Vakar mēs bijām kino. | Yesterday we were at the cinema.
 Mēs skatījāmies latviešu filmu. | We watched a Latvian film.
 Filma bija par zēnu un viņa suni. | The film was about a boy and his dog.
 Tā bija ļoti skaista, bet mazliet skumja. | It was very beautiful but a little sad.
 Pēc filmas mēs gājām ēst picu. | After the film we went for pizza.
 
-# A2 | Mans telefons | My phone
+# A1.2 | Mans telefons | My phone | Telefons un e-pasts
 Vakar es pazaudēju telefonu. | Yesterday I lost my phone.
 Es to meklēju visur: mājās, darbā, mašīnā. | I looked for it everywhere: at home, at work, in the car.
 Beigās es to atradu jakas kabatā! | In the end I found it in my jacket pocket!
 Es biju ļoti priecīgs. | I was very happy.
 Tagad es vienmēr pārbaudu kabatas. | Now I always check my pockets.
 
-# A2 | Ezerā | At the lake
+# A2.2 | Ezerā | At the lake | Daba un Latvijas novadi
 Latvijā ir vairāk nekā divi tūkstoši ezeru. | There are more than two thousand lakes in Latvia.
 Vasarā mēs bieži braucam pie ezera. | In summer we often go to a lake.
 Tētis makšķerē, un mamma lasa grāmatu. | Dad fishes and mum reads a book.
 Es peldos un braucu ar laivu. | I swim and go out in a boat.
 Vakarā mēs cepam desiņas pie ugunskura. | In the evening we grill sausages by the fire.
 
-# A1 | Pirts | The sauna
+# A1.2 | Pirts | The sauna | Man ir / man patīk
 Latvieši ļoti mīl pirti. | Latvians really love the sauna.
 Pirtī ir ļoti karsti. | It's very hot in the sauna.
 Cilvēki pērās ar bērzu slotām. | People beat themselves with birch whisks.
 Pēc tam viņi lec aukstā ūdenī vai sniegā. | After that they jump into cold water or snow.
 Pirts ir laba veselībai. | The sauna is good for your health.
 
-# A2 | Lidostā | At the airport
+# A2.2 | Lidostā | At the airport | Ceļošana
 Rīt es lidoju uz Londonu. | Tomorrow I'm flying to London.
 Lidmašīna izlido deviņos no rīta. | The plane takes off at nine in the morning.
 Man jābūt lidostā divas stundas agrāk. | I have to be at the airport two hours early.
 Es braukšu uz lidostu ar taksi. | I'll go to the airport by taxi.
 Manā somā ir tikai drēbes un grāmata. | In my bag there are only clothes and a book.
 
-# A1 | Kafejnīca pie stūra | The café on the corner
+# A1.2 | Kafejnīca pie stūra | The café on the corner | Iepirkšanās
 Pie mūsu mājas stūra ir maza kafejnīca. | At the corner of our building there's a small café.
 Tur strādā jauns pārdevējs, vārdā Mārtiņš. | A young assistant called Mārtiņš works there.
 Viņš jau zina, ko es dzeru. | He already knows what I drink.
 Katru rītu viņš saka: „Lielu kafiju ar pienu?” | Every morning he says: "A large coffee with milk?"
 Es smaidu un saku: „Jā, lūdzu!” | I smile and say: "Yes, please!"
 
-# A1 | Mana pilsēta | My town
+# A1.2 | Mana pilsēta | My town | Pilsēta
 Es dzīvoju Valmierā. | I live in Valmiera.
 Tā ir neliela, bet skaista pilsēta. | It's a small but beautiful town.
 Caur pilsētu tek Gauja. | The Gauja flows through the town.

@@ -7,7 +7,7 @@ A free, minimal web app for learning Latvian, made for expats, students and anyo
 - 187 modules, from the alphabet and greetings through *Settling in* (documents, registering your address, bank, healthcare) to a full grammar course
 - 2,728 words and 635 example sentences, every one with audio
 - **Course**: a structured course by CEFR level (A0 and A1.1 to C2.2; 154 lessons grouped in modules: explanation, grammar tables, words, dialogues with audio, practice, and a test per level). Content in `content/course*.txt` (a level can continue in another file with just `## A1.1`)
-- Tabs (same order as German Drill): **Shuffle** (random cards on a split-flap flip board: Words or Sentences, Latvian→English or English→Latvian, Flip or Type), **Grammar** (67 modules from A1 to C2, each with rules, tables and examples), **Topics** (vocabulary), **Reading** (152 texts in three levels, read aloud sentence by sentence, 🐢 slow, show English, tap a word for its meaning), **Dictation** (hear a sentence, write it, 🐢 slow replay), **Speaking** (156 topics: questions, useful words, sentence starters and a sample answer)
+- Tabs: **Course** (start page, with a Continue button), **Shuffle** (random cards from the levels you have reached, on a split-flap flip board), **Library** (Grammar reference: 67 modules A1–C2; Topic vocabulary incl. *Settling in*), **Reading** (152 texts in three levels, read aloud, tap a word for its meaning), **Speaking** (156 topics). Lessons have Learn, Cards, Quiz, Forms (type the right form from a grammar table), Build, Write and Listen (dictation)
 - Daily streak, voice mute toggle and flip sound toggle
 - **Modules**: Learn (list + audio), Cards, Quiz, Build (arrange words into a sentence), Write (with a Latvian letter keyboard)
 - Spaced repetition: correct answers come back after 1, 3, 7, 16 and 35 days. Progress is stored in the browser (localStorage).
@@ -17,33 +17,37 @@ No framework, no build step on Vercel: it's a static site.
 ## Project structure
 
 ```
-content/curriculum.txt      ← all vocabulary and sentences (edit this)
+content/course*.txt         ← the course: all lessons, grammar and vocabulary (edit this)
 content/reading.txt         ← Reading texts ("# Level | Title | English", then "Latvian | English" lines, "--" = new paragraph)
 content/reading_words.txt   ← tap-a-word glossary for Reading ("word=meaning")
 content/speaking.txt        ← Speaking topics (? question, + word, > starter, = sample answer)
 scripts/template.html       ← the app (HTML/CSS/JS)
 scripts/build.py            ← builds index.html from the two above
 scripts/generate_audio.py   ← creates missing MP3s in audio/
-index.html                  ← built app (committed, served by Vercel)
-audio/*.mp3                 ← one clip per word/sentence, named by a hash of the text
+index.html                  ← built app shell (committed, served by Vercel)
+data/<hash>.js              ← all content, built; cached forever (new name on every change)
+audio/*.mp3                 ← one clip per word/sentence, named md5(text)[:10]; the app computes the name itself
 vercel.json                 ← long-term caching for audio
 ```
 
 ## Editing content
 
-The format of `content/curriculum.txt`:
+The format of `content/course*.txt` (files are read in name order; a level can continue in a later file):
 
 ```
-## Group name          ← groups starting with "Grammar" go in the Grammar tab (e.g. "Grammar B1 · Intermediate")
-# Module name
-latvian word = English meaning
-> Latvian sentence. = English translation.
-! A grammar rule note (shown above the list in Learn)
+## A1.2 | Title | Can-do line     ← a level (later files may repeat just "## A1.2")
+### Module name
+# Latvian title | English title    ← a lesson
+? Explanation paragraph
 |# Table heading
 | | col | col |
-| row | cell | cell |
-Ā ā = long "aa" — māja (house) {say: ā. māja}   ← optional custom audio text
++ latvian word = English meaning
+> Latvian sentence. = English translation.
+* Question | right answer | wrong | wrong
+@ Lesson title                     ← add more lines to an existing lesson (any level)
 ```
+
+Reading and Speaking headers name the lesson they belong to: `# A1.2 | Latvian title | English title | Course lesson title`. Lessons with more than 30 words are split into parts automatically.
 
 After editing:
 

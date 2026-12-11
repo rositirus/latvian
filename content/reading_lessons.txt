@@ -1,0 +1,379 @@
+# Reading texts written for specific course lessons. Header: # LEVEL | Latvian title | English title | course lesson
+
+# A0 | Sveiki, Latvija! | Hello, Latvia! | Latvija un latviešu valoda
+Šī ir Latvija. | This is Latvia.
+Latvijas galvaspilsēta ir Rīga. | The capital of Latvia is Riga.
+Latvieši runā latviski. | Latvians speak Latvian.
+Es mācos latviešu valodu. | I am learning Latvian.
+Valoda ir skaista. | The language is beautiful.
+Paldies, Latvija! | Thank you, Latvia!
+
+# A0 | Mana māja pie jūras | My house by the sea | Alfabēts
+Šī ir mana māja. | This is my house.
+Māja ir pie jūras. | The house is by the sea.
+Jūra ir zila. | The sea is blue.
+Šodien ir ļoti laba diena. | Today is a very good day.
+Ģimene ir mājā. | The family is at home.
+
+# A0 | Es nesaprotu | I don't understand | Pirmie vārdi
+– Labdien! Kā jums iet? | – Good afternoon! How are you?
+– Atvainojiet, es nesaprotu. | – Sorry, I don't understand.
+– Lūdzu, runājiet lēnāk. | – Please speak more slowly.
+– Kā jums iet? | – How are you?
+– Ā! Labi, paldies! | – Ah! Fine, thank you!
+
+# A0 | Kazas un kāzas | Goats and a wedding | Garie un īsie patskaņi
+Kazas ir dzīvnieki. | Goats are animals.
+Kāzas ir svētki. | A wedding is a celebration.
+Garais "ā" ir svarīgs! | The long "ā" is important!
+Pīle ir putns, bet pile ir piliens. | A pīle is a duck, but a pile is a drop.
+Klausies un saki lēnām. | Listen and say it slowly.
+
+# A0 | Laipni lūdzam! | Welcome! | Pieklājības frāzes
+– Sveicināti! Laipni lūdzam! | – Hello! Welcome!
+– Liels paldies! | – Thank you very much!
+– Nav par ko. | – You're welcome.
+– Piedodiet, kur ir kafija? | – Excuse me, where is the coffee?
+– Tur. Ar prieku! | – Over there. With pleasure!
+– Paldies! Jauku dienu! | – Thanks! Have a nice day!
+
+# A0 | Balts un melns | White and black | Krāsas un pamatvārdi
+Mana māja ir balta. | My house is white.
+Mans kaķis ir melns. | My cat is black.
+Jūra ir zila, un mežs ir zaļš. | The sea is blue and the forest is green.
+Latvijas karogs ir sarkans un balts. | The Latvian flag is red and white.
+Mana diena ir gaiša un laba. | My day is bright and good.
+
+# A1.1 | Jauns kolēģis | A new colleague | Iepazīšanās
+– Labrīt! Es esmu Anna. | – Good morning! I'm Anna.
+– Labrīt, Anna! Mani sauc Marko. | – Good morning, Anna! My name is Marko.
+– Ļoti patīkami. Vai tu esi jauns šeit? | – Nice to meet you. Are you new here?
+– Jā, šodien ir mana pirmā diena. | – Yes, today is my first day.
+– Laipni lūdzam! Uz redzēšanos pusdienās! | – Welcome! See you at lunch!
+– Paldies! Uz redzēšanos! | – Thanks! See you!
+
+# A1.1 | Mēs esam studenti | We are students | Darbības vārds "būt"
+Es esmu Lī. Es esmu studente. | I am Li. I am a student.
+Mans draugs ir Tomass. Viņš arī ir students. | My friend is Tomass. He is a student too.
+Mēs esam Rīgā. | We are in Riga.
+Mūsu skolotāja ir latviete. | Our teacher is Latvian.
+Viņa ir ļoti laipna. | She is very kind.
+Vai tu arī esi students? | Are you a student too?
+
+# A1.1 | No kurienes tu esi? | Where are you from? | No kurienes tu esi?
+Klasē ir daudz cilvēku. | There are many people in the class.
+Ana ir no Spānijas. | Ana is from Spain.
+Rahuls ir no Indijas. | Rahul is from India.
+Es esmu no Indonēzijas. | I am from Indonesia.
+Mūsu skolotājs ir no Latvijas, no Cēsīm. | Our teacher is from Latvia, from Cēsis.
+Mēs visi runājam latviski. Mazliet! | We all speak Latvian. A little!
+
+# A1.1 | Galds un māja | A table and a house | Lietvārdi
+Galds ir vīriešu dzimtē. | "Galds" is masculine.
+Māja ir sieviešu dzimtē. | "Māja" is feminine.
+Istabā ir viens galds un divi krēsli. | In the room there is one table and two chairs.
+Uz galda ir grāmatas. | There are books on the table.
+Logi ir lieli, durvis ir mazas. | The windows are big, the door is small.
+Man patīk šī istaba. | I like this room.
+
+# A1.1 | Mana soma | My bag | Piederības vietniekvārdi
+Šī ir mana soma. | This is my bag.
+Manā somā ir mans telefons un manas atslēgas. | In my bag are my phone and my keys.
+Tā ir tava grāmata? | Is that your book?
+Nē, tā ir viņa grāmata. | No, it's his book.
+Mūsu klase ir maza, bet jauka. | Our class is small but nice.
+
+# A1.1 | Cik tas maksā? | How much is it? | Skaitļa vārds
+Kafija maksā divi eiro. | Coffee costs two euros.
+Maize maksā viens eiro. | Bread costs one euro.
+Es pērku trīs ābolus. | I'm buying three apples.
+Kopā tas ir pieci eiro. | Together that's five euros.
+Mans telefona numurs ir divi seši septiņi... | My phone number is two six seven...
+
+# A1.1 | Mana nedēļa | My week | Laiks
+Pirmdien es strādāju. | On Monday I work.
+Otrdien un ceturtdien es mācos latviešu valodu. | On Tuesday and Thursday I learn Latvian.
+Trešdien es eju uz sporta zāli. | On Wednesday I go to the gym.
+Piektdien vakarā es satieku draugus. | On Friday evening I meet friends.
+Sestdien un svētdien es atpūšos. | On Saturday and Sunday I rest.
+Tagad ir decembris, un ir auksts. | Now it is December and it is cold.
+
+# A1.1 | Vai tu dzer kafiju? | Do you drink coffee? | Jautājumi un noliegums
+– Vai tu dzer kafiju? | – Do you drink coffee?
+– Nē, es nedzeru kafiju. Es dzeru tēju. | – No, I don't drink coffee. I drink tea.
+– Kāpēc? | – Why?
+– Kafija man negaršo. | – I don't like the taste of coffee.
+– Kur tu strādā? | – Where do you work?
+– Es nestrādāju. Es mācos. | – I don't work. I study.
+
+# A1.1 | Kas tas ir? | What is that? | Tas, tā, tie, tās
+– Kas tas ir? | – What is that?
+– Tas ir Brīvības piemineklis. | – That is the Freedom Monument.
+– Un kas tā ir? | – And what is that (f)?
+– Tā ir Doma baznīca. | – That is the Dome Cathedral.
+– Tie ir skaisti! | – They are beautiful!
+
+# A1.2 | Es tevi gaidu | I'm waiting for you | Man, tevi, viņu
+– Sveika, Līga! Kur tu esi? | – Hi, Līga! Where are you?
+– Es esmu kafejnīcā. Es tevi gaidu. | – I'm at the café. I'm waiting for you.
+– Man vajag vēl desmit minūtes. | – I need ten more minutes.
+– Labi. Vai Jānis arī nāk? | – OK. Is Jānis coming too?
+– Jā, es viņu redzu! Viņš ir pie loga. | – Yes, I see him! He's by the window.
+– Super! Mēs jūs gaidām. | – Great! We're waiting for you.
+
+# A1.2 | Es pērku dāvanu | I'm buying a present | Akuzatīvs
+Rīt ir manas mammas dzimšanas diena. | Tomorrow is my mum's birthday.
+Es pērku dāvanu. | I am buying a present.
+Mamma mīl ziedus un šokolādi. | Mum loves flowers and chocolate.
+Es nopērku rozes un lielu torti. | I buy roses and a big cake.
+Tad es rakstu kartīti. | Then I write a card.
+Es zinu, mamma būs priecīga. | I know Mum will be happy.
+
+# A1.2 | Kur tu ej? | Where are you going? | Darbības vārds "iet"
+– Kur tu ej? | – Where are you going?
+– Es eju uz darbu. Un tu? | – I'm going to work. And you?
+– Es eju uz veikalu, pēc tam uz mājām. | – I'm going to the shop, then home.
+– Vai tu iesi uz koncertu sestdien? | – Will you go to the concert on Saturday?
+– Jā, mēs ejam kopā ar Kārli. | – Yes, we're going together with Kārlis.
+
+# A1.2 | Ar draugu par filmu | With a friend about a film | Ar un par
+Vakar es biju kino ar draugu. | Yesterday I was at the cinema with a friend.
+Mēs runājām par filmu visu vakaru. | We talked about the film all evening.
+Filma bija par kādu vecu vīru un viņa suni. | The film was about an old man and his dog.
+Mans draugs brauca mājās ar tramvaju. | My friend went home by tram.
+Es gāju ar kājām. | I walked.
+
+# A1.2 | No mājām uz darbu | From home to work | Prievārdi: pirmie soļi
+No rīta es eju no mājām uz pieturu. | In the morning I walk from home to the stop.
+Es braucu ar autobusu līdz centram. | I go by bus to the centre.
+Pie stacijas es nopērku kafiju bez cukura. | Near the station I buy a coffee without sugar.
+Mans birojs ir pie upes. | My office is by the river.
+Es strādāju līdz pieciem. | I work until five.
+
+# A1.2 | Ko tu dari? | What are you doing? | Neregulārie darbības vārdi
+– Ko tu dari? | – What are you doing?
+– Es ēdu. Gribi arī? | – I'm eating. Do you want some too?
+– Nē, paldies, es jau ēdu. Es dzeru tikai ūdeni. | – No thanks, I've already eaten. I'll just drink water.
+– Kad tu brauc uz Liepāju? | – When are you going to Liepāja?
+– Es braucu rīt. Es došu tev ziņu. | – I'm going tomorrow. I'll let you know.
+
+# A2.1 | Šajā ielā | On this street | Šis / tas
+Es dzīvoju šajā ielā jau trīs gadus. | I have lived on this street for three years.
+Šajā mājā dzīvo mana draudzene. | My friend lives in this house.
+Tajā veikalā ir vislabākā maize. | That shop has the best bread.
+Šie koki ir ļoti veci. | These trees are very old.
+Tās mājas otrā pusē ir jauns parks. | On the other side of those houses there is a new park.
+
+# A2.1 | Pa ceļam uz laukiem | On the way to the countryside | Prievārdi un locījumi
+Sestdien mēs braucām uz laukiem pie vecmāmiņas. | On Saturday we went to the countryside to Grandma's.
+Mēs braucām pa lielo ceļu līdz Jelgavai. | We drove along the main road as far as Jelgava.
+Pēc tam mēs braucām gar upi un caur mežu. | Then we drove along the river and through the forest.
+Pie vecmāmiņas mājas mūs gaidīja suns. | A dog was waiting for us at Grandma's house.
+Mēs ēdām pie lielā galda zem ābeles. | We ate at a big table under an apple tree.
+Uz mājām mēs braucām tikai vakarā. | We drove home only in the evening.
+
+# A2.1 | Dāvana viņai | A present for her | Personvietniekvārdi visos locījumos
+Manai māsai drīz ir dzimšanas diena. | My sister's birthday is soon.
+Es viņai gribu dāvināt grāmatu. | I want to give her a book.
+Mans brālis viņai dāvinās puķes. | My brother will give her flowers.
+Viņa mūs ielūdza uz vakariņām. | She invited us to dinner.
+Mēs viņu ļoti mīlam. | We love her very much.
+Bet viņiem, maniem vecākiem, vēl nav dāvanas! | But they, my parents, don't have a present yet!
+
+# A2.1 | Trīs biļetes | Three tickets | Skaitļa vārdi locījumos
+Es nopirku trīs biļetes uz koncertu. | I bought three tickets for the concert.
+Koncerts sākas divdesmitos. | The concert starts at eight.
+Mēs satiekamies pie divām ieejām. | We'll meet by the two entrances.
+Ar trim draugiem ir jautrāk. | With three friends it's more fun.
+No pieciem draugiem nāk tikai trīs. | Of five friends, only three are coming.
+
+# A2.1 | Mana jaunā darbavieta | My new workplace | Darbs
+Kopš oktobra es strādāju jaunā birojā. | Since October I have worked in a new office.
+Darbs sākas deviņos un beidzas sešos. | Work starts at nine and ends at six.
+Mans priekšnieks ir stingrs, bet godīgs. | My boss is strict but fair.
+Kolēģi palīdz man ar latviešu valodu. | My colleagues help me with Latvian.
+Pirmdienās mums ir sapulce. | On Mondays we have a meeting.
+Piektdienās es dažreiz strādāju no mājām. | On Fridays I sometimes work from home.
+
+# A2.1 | Lēnām, bet droši | Slowly but surely | Apstākļa vārdi
+Es mācos latviešu valodu lēnām, bet regulāri. | I learn Latvian slowly but regularly.
+Katru dienu es atkārtoju vārdus. | Every day I review words.
+Agrāk es runāju klusi un reti. | Before, I spoke quietly and rarely.
+Tagad es runāju biežāk un drošāk. | Now I speak more often and more confidently.
+Šeit, Latvijā, cilvēki runā ātri. | Here in Latvia people speak fast.
+Bet es saprotu arvien vairāk. | But I understand more and more.
+
+# A2.1 | Vai drīkst? | May I? | Modālie darbības vārdi
+– Vai drīkst apsēsties? | – May I sit down?
+– Protams, lūdzu! | – Of course, please!
+– Es gribu pasūtīt kafiju, bet nevaru atrast viesmīli. | – I want to order coffee but I can't find the waiter.
+– Jums vajag piezvanīt ar to zvaniņu. | – You need to ring that little bell.
+– Paldies! Es to nezināju. | – Thanks! I didn't know that.
+– Te var arī maksāt ar karti. | – You can also pay by card here.
+
+# A2.2 | Man jāmācās | I have to study | Vajadzības izteiksme
+Rīt man ir eksāmens. | Tomorrow I have an exam.
+Šovakar man jāmācās. | Tonight I have to study.
+Manam brālim jāiet uz darbu, tāpēc viņam jāceļas agri. | My brother has to go to work, so he has to get up early.
+Mums visiem jāpalīdz mammai virtuvē. | We all have to help Mum in the kitchen.
+Tev nav jāuztraucas – viss būs labi! | You don't have to worry – everything will be fine!
+
+# A2.2 | Brālis, sirds un upe | A brother, a heart and a river | Lietvārdu deklinācijas
+Mans brālis dzīvo pie upes. | My brother lives by the river.
+Katru rītu viņš iet uz tirgu. | Every morning he goes to the market.
+Upes krastā aug koki. | Trees grow on the riverbank.
+Brāļa sirds pieder jūrai. | My brother's heart belongs to the sea.
+Naktī viņš klausās, kā čalo upe. | At night he listens to the river murmuring.
+Šie vārdi ir no sešām dažādām deklinācijām. | These words are from six different declensions.
+
+# A2.2 | Ceļojums ar vilcienu | A trip by train | Visi locījumi
+Es braucu ar vilcienu no Rīgas uz Siguldu. | I'm going by train from Riga to Sigulda.
+Vilcienā es sēžu blakus vecai sievietei. | On the train I sit next to an old woman.
+Viņa man stāsta par savu dārzu. | She tells me about her garden.
+Es viņai dodu savu avīzi. | I give her my newspaper.
+Siguldā mūs gaida skaista daba. | In Sigulda beautiful nature awaits us.
+O, Sigulda, cik tu esi skaista! | Oh, Sigulda, how beautiful you are!
+
+# A1.2 | Pirmās nedēļas Latvijā | The first weeks in Latvia | Dzīve Latvijā
+Pirmajā nedēļā man bija jādeklarē dzīvesvieta. | In the first week I had to register my address.
+Es aizgāju uz pašvaldību ar pasi un īres līgumu. | I went to the municipality with my passport and rental contract.
+Pēc tam es atvēru kontu bankā. | After that I opened a bank account.
+Durvīs bija uzraksts "Stumt", bet es vilku. | The door said "Push", but I pulled.
+Kaimiņi bija laipni, bet sākumā klusi. | The neighbours were kind but quiet at first.
+Tagad es zinu: latvieši nav auksti, viņi ir kautrīgi. | Now I know: Latvians aren't cold, they are shy.
+
+# A2.2 | Ko viņa teica? | What did she say? | Netiešā runa
+Vakar man zvanīja mana draudzene Ilze. | Yesterday my friend Ilze called me.
+Viņa teica, ka viņai ir jauns darbs. | She said that she has a new job.
+Viņa jautāja, vai es varu viņai palīdzēt pārvākties. | She asked whether I can help her move.
+Es atbildēju, ka sestdien esmu brīva. | I answered that I'm free on Saturday.
+Viņa teica, ka pēc tam mēs ēdīsim picu. | She said that afterwards we will eat pizza.
+
+# A2.2 | Vēstule draugam | A letter to a friend | Eksāmena prakse
+Sveiks, Mārti! | Hi, Mārtiņš!
+Paldies par tavu vēstuli. | Thanks for your letter.
+Es jau pusgadu dzīvoju Rīgā, un man šeit ļoti patīk. | I've been living in Riga for half a year and I like it very much here.
+Darbā viss ir kārtībā, un latviešu valodu es saprotu arvien labāk. | At work everything is fine, and I understand Latvian better and better.
+Vasarā es gribu braukt uz Kurzemi. Vai brauksi man līdzi? | In summer I want to go to Kurzeme. Will you come with me?
+Raksti drīz! Tava Sāra | Write soon! Your Sāra
+
+# A2.2 | Visi locījumi vienā dienā | All the cases in one day | Visi locījumi
+Mana draudzene Inese ir ārste. | My friend Inese is a doctor.
+Inesei ir mazs dzīvoklis centrā. | Inese has a small flat in the centre.
+Ineses dzīvoklī vienmēr ir ziedi. | In Inese's flat there are always flowers.
+Es satiku Inesi tirgū. | I met Inese at the market.
+Mēs aizgājām uz kafejnīcu ar Inesi. | I went to a café with Inese.
+Inese, cik labi, ka tu esi! | Inese, how good that you exist!
+
+# B1.1 | Brālis un brāļi | One brother and many | Līdzskaņu mija
+Man ir viens brālis un divas māsas. | I have one brother and two sisters.
+Brāļa vārds ir Kārlis. | My brother's name is Kārlis.
+Kārļa sieva ir no Lietuvas. | Kārlis's wife is from Lithuania.
+Viņiem ir trīs dēli, tātad man ir trīs brāļadēli. | They have three sons, so I have three nephews.
+Mežā dzīvo lāči un zaķi, un ziemā tur ir daudz briežu. | Bears and hares live in the forest, and in winter there are many deer.
+Līdzskaņu mija sākumā šķiet grūta, bet ar laiku tā kļūst dabiska. | Consonant change seems hard at first, but over time it becomes natural.
+
+# B1.1 | Kāpēc es palieku | Why I'm staying | Saikļi un garāki teikumi
+Daudzi mani draugi aizbrauca, bet es paliku Latvijā. | Many of my friends left, but I stayed in Latvia.
+Es paliku, jo šeit ir mana ģimene. | I stayed because my family is here.
+Turklāt man ir labs darbs, kaut gan alga nav liela. | Moreover, I have a good job, although the salary isn't big.
+Ja es aizbrauktu, man pietrūktu jūras un meža. | If I left, I would miss the sea and the forest.
+Tāpēc es domāju, ka paliksu šeit vēl ilgi. | That's why I think I'll stay here for a long time.
+Tomēr nekad nevar zināt, ko nesīs nākotne. | However, you never know what the future will bring.
+
+# B1.1 | Lai būtu laiks | So there's time | Palīgteikumi ar "lai"
+Es ceļos agri, lai būtu laiks brokastīm. | I get up early so that there's time for breakfast.
+Mamma vienmēr saka, lai es ēdu putru. | Mum always says I should eat porridge.
+Es mācos latviski, lai varētu runāt ar kaimiņiem. | I'm learning Latvian so I can talk to the neighbours.
+Lai viņi brīnās! | Let them be surprised!
+Lai tev veicas eksāmenā! | Good luck in the exam!
+
+# B1.1 | Pārvākšanās | Moving house | Darbības vārdi ar priedēkļiem
+Pagājušajā mēnesī mēs pārvācāmies uz jaunu dzīvokli. | Last month we moved to a new flat.
+Vispirms mēs visu sapakojām kastēs. | First we packed everything into boxes.
+Draugi palīdzēja iznest mēbeles. | Friends helped carry out the furniture.
+Mēs aizbraucām uz jauno māju un visu ienesām iekšā. | We drove to the new house and carried everything in.
+Vakarā mēs atpūtāmies un izdzērām pudeli vīna. | In the evening we rested and drank a bottle of wine.
+Kastes mēs izpakojām vēl divas nedēļas. | We kept unpacking boxes for two more weeks.
+
+# B1.2 | Neviens nezināja | Nobody knew | Noliegums: neviens, nekas
+Tajā vakarā neviens nezināja, kur ir atslēgas. | That evening nobody knew where the keys were.
+Mēs meklējām visur, bet neko neatradām. | We looked everywhere but found nothing.
+Nekad agrāk tā nebija noticis. | It had never happened before.
+Beigās izrādījās, ka atslēgas bija manā kabatā. | In the end it turned out the keys were in my pocket.
+Neviens par to vairs nerunāja. | Nobody talked about it again.
+
+# B1.2 | Kāds zvanīja | Someone called | Nenoteiktie vietniekvārdi
+Kāds man vakar zvanīja no nezināma numura. | Someone called me yesterday from an unknown number.
+Viņš teica, ka kaut kas noticis ar manu kontu. | He said something had happened with my account.
+Es nekad nedodu paroli kaut kam pa telefonu. | I never give my password to anyone over the phone.
+Jebkurš var piezvanīt un izlikties par banku. | Anyone can call and pretend to be the bank.
+Ja kaut kas šķiet dīvaini, labāk nolikt klausuli. | If something seems strange, it's better to hang up.
+
+# B1.2 | Salauztais krēsls | The broken chair | Divdabji
+Virtuvē stāvēja salauzts krēsls. | A broken chair stood in the kitchen.
+Tas bija mana vectēva taisīts krēsls. | It was a chair made by my grandfather.
+Es to aiznesu pie meistara, kurš labo vecas mēbeles. | I took it to a craftsman who repairs old furniture.
+Pēc nedēļas es saņēmu atjaunotu krēslu. | After a week I got the restored chair back.
+Tagad tas ir mans mīļākais krēsls. | Now it's my favourite chair.
+
+# B1.2 | Pirmā prezentācija | My first presentation | Sapulces un prezentācijas
+Šodien man bija pirmā prezentācija latviešu valodā. | Today I had my first presentation in Latvian.
+Es sāku ar īsu ievadu un plānu. | I started with a short introduction and an outline.
+Tad es parādīju grafikus un skaidroju rezultātus. | Then I showed charts and explained the results.
+Kolēģi uzdeva daudz jautājumu. | Colleagues asked many questions.
+Uz vienu jautājumu es atbildēju, ka man vajag laiku padomāt. | To one question I answered that I needed time to think.
+Priekšniece teica, ka prezentācija bija skaidra un pārliecinoša. | My boss said the presentation was clear and convincing.
+
+# B2.1 | Rakstīt, runāt, dzīvot | To write, to speak, to live | Darbības vārdu konjugācijas
+Latviešu darbības vārdi dalās trīs konjugācijās. | Latvian verbs fall into three conjugations.
+Pirmajā ir īsi vārdi kā "iet", "nest" un "ēst". | The first has short words like "iet", "nest" and "ēst".
+Otrajā ir vārdi kā "runāt" un "dzīvot", kas ir regulāri. | The second has words like "runāt" and "dzīvot", which are regular.
+Trešajā ir "rakstīt", "gulēt" un "mācīt". | The third has "rakstīt", "gulēt" and "mācīt".
+Kad tu zini konjugāciju, tu zini arī visas formas. | When you know the conjugation, you know all the forms.
+
+# B2.1 | Ticēt sev | Believing in yourself | Darbības vārdu valdījums
+Daudzi cilvēki baidās no kļūdām. | Many people are afraid of mistakes.
+Bet bez kļūdām nevar iemācīties neko jaunu. | But without mistakes you can't learn anything new.
+Mans skolotājs vienmēr teica: "Tici sev un neatsakies no sapņiem!" | My teacher always said: "Believe in yourself and don't give up on your dreams!"
+Viņš lepojās ar katru skolēnu. | He was proud of every student.
+Es viņam joprojām esmu pateicīgs. | I'm still grateful to him.
+Tagad es pats palīdzu citiem un rūpējos par jauniem kolēģiem. | Now I myself help others and look after new colleagues.
+
+# B2.1 | Viens vārds, daudz nozīmju | One word, many meanings | Priedēkļi padziļināti
+Darbības vārds "iet" ar priedēkļiem maina nozīmi. | The verb "iet" changes meaning with prefixes.
+Es ieeju istabā, izeju no tās un aizeju uz darbu. | I go into the room, go out of it and go off to work.
+Pēc darba es pieeju pie veikala un apeju apkārt peļķei. | After work I go up to the shop and walk around a puddle.
+Vakarā es pāreju pāri ielai un atnāku mājās. | In the evening I cross the street and come home.
+Tā viens vārds kļūst par veselu stāstu. | That's how one word becomes a whole story.
+
+# B2.1 | Rīts ar priedēkļiem | A morning with prefixes | Atgriezeniskie darbības vārdi ar priedēkļiem
+Es pamostos septiņos, bet paceļos tikai pusastoņos. | I wake up at seven but only get up at half past seven.
+Es nomazgājos, saģērbjos un sapošos. | I wash, get dressed and get ready.
+Pa ceļam uz darbu es apstājos pie kafejnīcas. | On the way to work I stop at a café.
+Tur es satiekos ar kolēģi, un mēs aizrunājamies. | There I meet a colleague, and we get carried away talking.
+Darbā es iekārtojos pie galda un sakoncentrējos. | At work I settle at my desk and concentrate.
+
+# B2.1 | Kā runāt ar sienu | Like talking to a wall | Idiomas
+Latvieši bieži runā ar idiomām. | Latvians often speak in idioms.
+Ja kāds neklausās, tad runāt ar viņu ir kā runāt ar sienu. | If someone isn't listening, talking to them is like talking to a wall.
+Ja kāds ir ļoti noguris, viņš ir kā izspiests citrons. | If someone is very tired, they are like a squeezed lemon.
+Ja kaut kas ir ļoti viegli, tas ir kā pa sviestu. | If something is very easy, it goes like through butter.
+Bet kad kāds melo, viņš "pūš miglu acīs". | But when someone lies, they "blow fog into your eyes".
+Idiomas padara valodu dzīvu. | Idioms make a language alive.
+
+# B2.2 | Kā rodas jauni vārdi | How new words are born | Vārddarināšana
+Latviešu valodā jaunus vārdus bieži veido ar piedēkļiem. | In Latvian new words are often formed with suffixes.
+No "skolot" rodas "skolotājs" un "skolēns". | From "skolot" come "skolotājs" (teacher) and "skolēns" (pupil).
+No "brīvs" rodas "brīvība", no "draugs" – "draudzība". | From "brīvs" comes "brīvība" (freedom), from "draugs" – "draudzība" (friendship).
+Valodnieki cenšas atrast latviskus vārdus arī jaunām lietām. | Linguists try to find Latvian words for new things too.
+Tā datoru valodā radās "lejupielāde" un "saite". | That's how computing got "lejupielāde" (download) and "saite" (link).
+Ne visi jaunvārdi iedzīvojas, bet daudzi kļūst pavisam ierasti. | Not all new words catch on, but many become entirely ordinary.
+
+# A0 | Pirmā diena Rīgā | My first day in Riga | Zīmes un palīdzība
+Es esmu stacijā. | I am at the station.
+Uz durvīm ir rakstīts "Stumt". | The door says "Push".
+Tualete ir pa labi. | The toilet is on the right.
+Es esmu apmaldījusies. | I am lost.
+– Atvainojiet, vai jūs varat man palīdzēt? | – Excuse me, can you help me?
+– Protams! Izeja ir tur. | – Of course! The exit is over there.

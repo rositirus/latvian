@@ -951,6 +951,51 @@
 * "Tev nav jāmaksā" means… | You don't have to pay | You can't pay | You didn't pay
 
 ### All the cases
+# Lietvārdu deklinācijas | The six noun declensions
+? Every Latvian noun belongs to one of six declensions (groups). The nominative ending tells you the group: 1st -s / -š (galds, ceļš), 2nd -is (brālis), 3rd -us (tirgus) are masculine; 4th -a (māja), 5th -e (upe), 6th -s (sirds) are feminine.
+? Careful with -s: most nouns in -s are 1st declension and masculine (galds, vīrs), but a small group of feminine nouns ending in -s belong to the 6th declension (sirds, nakts, zivs, acs, govs). Learn them as a list.
+? A few masculine nouns end in -a or -e (puika = boy, bende = executioner). They take the 4th / 5th declension endings but masculine adjectives: liels puika.
+? Once you know the group, all seven cases follow one pattern. The locative ending always has the vowel of the group: galdā, brālī, tirgū, mājā, upē, sirdī. The instrumental after "ar" looks like the accusative in the singular (ar galdu) and like the dative in the plural (ar draugiem).
+|# Singular
+| Case | 1 galds | 2 brālis | 3 tirgus | 4 māja | 5 upe | 6 sirds |
+| Nom. (who?) | galds | brālis | tirgus | māja | upe | sirds |
+| Gen. (whose?) | galda | brāļa | tirgus | mājas | upes | sirds |
+| Dat. (to whom?) | galdam | brālim | tirgum | mājai | upei | sirdij |
+| Acc. (whom?) | galdu | brāli | tirgu | māju | upi | sirdi |
+| Loc. (where?) | galdā | brālī | tirgū | mājā | upē | sirdī |
+|# Plural
+| Case | 1 galdi | 2 brāļi | 3 tirgi | 4 mājas | 5 upes | 6 sirdis |
+| Nom. | galdi | brāļi | tirgi | mājas | upes | sirdis |
+| Gen. | galdu | brāļu | tirgu | māju | upju | siržu |
+| Dat. | galdiem | brāļiem | tirgiem | mājām | upēm | sirdīm |
+| Acc. | galdus | brāļus | tirgus | mājas | upes | sirdis |
+| Loc. | galdos | brāļos | tirgos | mājās | upēs | sirdīs |
++ deklinācija = declension (noun group)
++ pirmā deklinācija = 1st declension (-s, -š, masculine)
++ otrā deklinācija = 2nd declension (-is, masculine)
++ trešā deklinācija = 3rd declension (-us, masculine)
++ ceturtā deklinācija = 4th declension (-a, feminine)
++ piektā deklinācija = 5th declension (-e, feminine)
++ sestā deklinācija = 6th declension (-s, feminine)
++ vienskaitlis = singular
++ daudzskaitlis = plural
++ locījums = case
++ galotne = ending
++ tirgus = market
++ upe = river
++ sirds = heart
++ nakts = night
++ zivs = fish
+> Es dzīvoju mājā pie upes. = I live in a house by the river.
+> Tirgū ir daudz zivju. = There are a lot of fish at the market.
+> Viņš iedeva brālim grāmatu. = He gave his brother a book.
+> Mums ir sirsnīgi draugi ar lielām sirdīm. = We have warm friends with big hearts.
+* "upe" is in which declension? | 5th | 4th | 6th
+* Gender of "nakts"? | feminine (6th decl.) | masculine (1st decl.) | neuter
+* Locative of "tirgus"? | tirgū | tirgā | tirgī
+* Dative singular of "māja"? | mājai | mājam | mājei
+* Genitive plural of "brālis"? | brāļu | brālu | brālis
+
 # Visi locījumi | All cases together
 ? Latvian has seven cases. You have now met them all. Use this table as your map.
 |# Cases — galds (m) and māja (f)
@@ -976,23 +1021,83 @@
 * Es dzīvoju ___. (māja) | mājā | māju | mājas
 * Es redzu ___. (māja) | māju | mājā | mājai
 
-# Uzrunas locījums | Vocative: calling someone
-? When you address someone directly, many names and nouns drop their ending: Jānis → Jāni!, Pēteris → Pēter!, Anna → Anna! (feminine usually stays the same). Common: "Mīļā …" / "Mīļais …" (Dear …), "Kungs / Kundze" (Mr / Mrs).
-+ Jāni! = Jānis! (calling)
-+ Pēter! = Pēteris! (calling)
-+ mīļais / mīļā = dear (m / f)
-+ kungs = Mr / sir
-+ kundze = Mrs / madam
-+ Cienījamais … = Dear … (formal letter)
-+ draugi! = friends! (addressing)
-> Jāni, nāc šurp! = Jānis, come here!
-> Labdien, Bērziņa kungs! = Good day, Mr Bērziņš!
-> Mīļā mamma, paldies par visu! = Dear mum, thanks for everything!
-* Calling "Jānis", you say… | Jāni! | Jānis! | Jānim!
-* "kundze" means… | Mrs / madam | Mr | dear
-* "Mīļā" is used… | to open a friendly letter to a woman | to say goodbye | to order food
+# Kārtas skaitļa vārdi un datumi | Ordinal numbers and dates
+? Ordinals are definite adjectives: masculine -ais, feminine -ā. Pirmais (1st), otrais (2nd), trešais (3rd), ceturtais (4th). From 5 on, add -ais / -ā to the number stem: pieci → piektais, desmit → desmitais. In compounds only the last part changes: divdesmit pirmais (21st).
+? In writing, an ordinal is a number with a dot: 3. stāvs (3rd floor), 2026. gads. The dot is read aloud as the ordinal: "trešais stāvs".
+? Dates: months are masculine, so "Šodien ir 18. novembris" (astoņpadsmitais novembris). "On" a date uses the LOCATIVE: 18. novembrī (astoņpadsmitajā novembrī), 1991. gadā. In the locative the ordinal ends in -ajā for both genders: piektajā maijā, otrajā klasē.
+|# Ordinals
+| Number | Masculine | Feminine |
+| 1 | pirmais | pirmā |
+| 2 | otrais | otrā |
+| 3 | trešais | trešā |
+| 4 | ceturtais | ceturtā |
+| 5 | piektais | piektā |
+| 6 | sestais | sestā |
+| 7 | septītais | septītā |
+| 8 | astotais | astotā |
+| 9 | devītais | devītā |
+| 10 | desmitais | desmitā |
+| 20 | divdesmitais | divdesmitā |
+| 100 | simtais | simtā |
+|# Dates
+| Written | Said |
+| 4. maijs | ceturtais maijs |
+| 4. maijā | ceturtajā maijā (on 4 May) |
+| 1918. gadā | tūkstoš deviņsimt astoņpadsmitajā gadā |
+| 2. stāvā | otrajā stāvā (on the 2nd floor) |
++ pirmais = first
++ otrais = second
++ trešais = third
++ ceturtais = fourth
++ datums = date
++ stāvs = floor (storey)
++ dzimšanas diena = birthday
++ kurš datums? = what date?
++ piektais = fifth
++ desmitais = tenth
++ divdesmit pirmais = twenty-first
++ astoņpadsmitais novembris = the 18th of November
+> Kurš datums šodien ir? – Šodien ir piektais maijs. = What's the date today? – Today is the fifth of May.
+> Latvijas neatkarība tika proklamēta 1918. gada 18. novembrī. = Latvia's independence was proclaimed on 18 November 1918.
+> Mana dzimšanas diena ir divdesmit pirmajā jūnijā. = My birthday is on the twenty-first of June.
+> Mēs dzīvojam trešajā stāvā. = We live on the third floor.
+* "4th" (masculine)? | ceturtais | četrais | četrtais
+* "on 5 May" | piektajā maijā | piektais maijs | piektā maija
+* How is "2. stāvs" read? | otrais stāvs | divi stāvs | divais stāvs
 
-### Living in Latvia
+# Uzrunas locījums | Vocative: calling someone
+? When you call or address someone, Latvian uses the vocative. For masculine names the ending -s / -is drops its -s: Jānis → Jāni!, Pēteris → Pēteri!, Edgars → Edgar!, Jēkabs → Jēkab!.
+? Feminine names usually stay as they are (Anna!, Alise!), but in friendly speech the final vowel can drop: Ann!, Alis!, māmiņ! (mum!). In the plural the vocative is the same as the nominative: Draugi! Bērni! Dāmas un kungi!
+? Polite address uses "kungs" (Mr) and "kundze" (Mrs / Ms) with the surname in the GENITIVE: Bērziņa kungs, Ozolas kundze. In a letter: Godātais Bērziņa kungs! / Cienījamā Ozolas kundze!
+|# Vocative
+| Nominative | Vocative |
+| Jānis | Jāni! |
+| Edgars | Edgar! |
+| Kārlis | Kārli! |
+| Anna | Anna! / Ann! |
+| māmiņa | māmiņ! |
+| draugi | draugi! |
+|# Polite address
+| Surname | Mr / Mrs |
+| Bērziņš | Bērziņa kungs |
+| Bērziņa | Bērziņas kundze |
+| Ozols | Ozola kungs |
+| Kalniņa | Kalniņas kundze |
++ kungs = Mr / gentleman
++ kundze = Mrs / Ms / lady
++ godātais / godātā = dear (formal, m / f)
++ cienījamais / cienījamā = respected (formal)
++ dāmas un kungi = ladies and gentlemen
++ uzruna = address (form of address)
+> Jāni, nāc šurp! = Jānis, come here!
+> Labdien, Bērziņa kungs! = Good afternoon, Mr Bērziņš!
+> Dāmas un kungi, sāksim! = Ladies and gentlemen, let's begin!
+> Māmiņ, kur ir manas kurpes? = Mum, where are my shoes?
+* Vocative of "Pēteris"? | Pēteri! | Pēteris! | Pētera!
+* "Mr Ozols" in Latvian? | Ozola kungs | Ozols kungs | kungs Ozols
+* Vocative of "draugi" (plural)? | draugi! | draug! | draugu!
+
+### Travel and culture
 # Ceļošana | Travel and hotels
 ? At a hotel: "Man ir rezervācija" (I have a reservation), "Vienvietīgs / divvietīgs numurs" (single / double room). Travel words often combine with "uz" + accusative and the future tense.
 + ceļot = to travel
@@ -1012,43 +1117,6 @@
 * "viesnīca" means… | hotel | reservation | trip
 * "pase" means… | passport | map | luggage
 * "Man ir rezervācija" means… | I have a reservation | I need a room | I am travelling
-
-# Iestādes | Bank, post office and offices
-? Settling in means dealing with institutions: bank (banka), post office (pasts), local council (dome / pašvaldība). Useful phrases: "Es gribētu atvērt kontu" (I'd like to open an account), "Kur jāaizpilda?" (Where do I fill it in?).
-+ banka = bank
-+ konts = account
-+ pasts = post office
-+ paka = parcel
-+ veidlapa = form
-+ aizpildīt = to fill in
-+ paraksts = signature
-+ personas kods = personal ID code
-+ dokumenti = documents
-+ rinda = queue
-> Es gribētu atvērt bankas kontu. = I'd like to open a bank account.
-> Lūdzu, aizpildiet šo veidlapu un parakstieties šeit. = Please fill in this form and sign here.
-> Es gribētu nosūtīt paku uz Vāciju. = I'd like to send a parcel to Germany.
-> Kādi dokumenti man ir vajadzīgi? = What documents do I need?
-* "veidlapa" means… | form | queue | parcel
-* "aizpildīt" means… | to fill in | to sign | to send
-* "konts" means… | account | bank | document
-
-# Telefons un e-pasts | Phone calls and emails
-? On the phone Latvians answer "Hallo!" or "Klausos!" (I'm listening). To leave a message: "Lūdzu, pasakiet, ka zvanīja …". Emails start with "Labdien," and end with "Ar cieņu," (formal) or "Sveiki," … "Ar sveicieniem," (friendly).
-+ zvanīt = to call
-+ Klausos! = Hello? (answering the phone)
-+ atzvanīt = to call back
-+ ziņa = message
-+ Vai varu runāt ar …? = May I speak to …?
-+ Ar cieņu = Kind regards (formal)
-+ pielikums = attachment
-+ atbildēt = to answer / reply
-> Klausos! – Labdien, vai varu runāt ar Ilzi? = Hello? – Good day, may I speak to Ilze?
-> Viņas šobrīd nav. Vai jūs varētu atzvanīt vēlāk? = She's not here right now. Could you call back later?
-> Labdien! Pielikumā sūtu dokumentus. Ar cieņu, Rosi. = Good day! I'm sending the documents attached. Kind regards, Rosi.
-* "atzvanīt" means… | to call back | to answer | to send
-* How do you close a formal email? | Ar cieņu | Čau | Labu apetīti
-* "pielikums" means… | attachment | message | signature
 
 # Svētki | Holidays and traditions
 ? The biggest Latvian celebration is Jāņi (Midsummer, 23–24 June): bonfires, oak-leaf wreaths, songs, cheese with caraway (Jāņu siers) and beer. Independence Day is 18 November. Christmas is Ziemassvētki.

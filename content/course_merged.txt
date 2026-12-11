@@ -1,0 +1,2660 @@
+# Library material (grammar reference and topic vocabulary) merged into the course
+
+## A0
+@ Alfabēts
++ A a = like the "u" in cup (short) — ar (with), say: AR {say: a. ar}
++ Ā ā = like the "a" in father (long) — māja (house), say: MAH-ya {say: ā. māja}
++ B b = like the "b" in bed — bērns (child), say: BAIRNS {say: bē. bērns}
++ C c = like the "ts" in cats, never "k" or "s" — cepure (cap), say: TSEH-pu-reh {say: cē. cepure}
++ Č č = like the "ch" in church — četri (four), say: CHET-ree {say: čē. četri}
++ D d = like the "d" in dog — diena (day), say: DEE-uh-na {say: dē. diena}
++ E e = like the "e" in bed (short); at the start of a word often like the "a" in cat — es (I), say: ESS {say: e. es}
++ Ē ē = like the "ai" in air, held longer — nedēļa (week), say: NEH-dair-lya {say: ē. nedēļa}
++ F f = like the "f" in fun — futbols (football), say: FOOT-bols {say: ef. futbols}
++ G g = like the "g" in go, never like "j" — galva (head), say: GAL-va {say: gā. galva}
++ Ģ ģ = a soft g, like the "d-y" in "did you" said fast — ģitāra (guitar), say: DYEE-tah-ra {say: ģē. ģitāra}
++ H h = like the "h" in hat — hokejs (hockey), say: HO-keys {say: hā. hokejs}
++ I i = like the "i" in sit (short) — istaba (room), say: IS-ta-ba {say: i. istaba}
++ Ī ī = like the "ee" in see (long) — rīts (morning), say: REETS {say: ī. rīts}
++ J j = like the "y" in yes, never like English "j" — jā (yes), say: YAH {say: jē. jā}
++ K k = like the "k" in skin (no puff of air) — kafija (coffee), say: KA-fee-ya {say: kā. kafija}
++ Ķ ķ = a soft k, like the "t-y" in "got you" said fast — ķirši (cherries), say: TYIR-shee {say: ķē. ķirši}
++ L l = like the "l" in lamp — lūdzu (please), say: LOO-dzu {say: el. lūdzu}
++ Ļ ļ = a soft l, like the "lli" in million — ļoti (very), say: LYUO-tee {say: ļē. ļoti}
++ M m = like the "m" in mum — māte (mother), say: MAH-teh {say: em. māte}
++ N n = like the "n" in no — nē (no), say: NAIR {say: en. nē}
++ Ņ ņ = like the "ny" in canyon — kaimiņš (neighbour), say: KAI-mee-nysh {say: ņē. kaimiņš}
++ O o = in Latvian words usually "wo" as in "war" said quickly (uo); in foreign words like the "o" in hot — logs (window), say: LWOGS {say: o. logs}
++ P p = like the "p" in spin (no puff of air) — piens (milk), say: PYENS {say: pē. piens}
++ R r = a rolled or tapped r, like Spanish or Scottish r — rīt (tomorrow), say: REET (roll the r) {say: er. rīt}
++ S s = like the "s" in sun, never like "z" — saule (sun), say: SOW-leh {say: es. saule}
++ Š š = like the "sh" in shoe — šodien (today), say: SHWO-dyen {say: šē. šodien}
++ T t = like the "t" in stop (no puff of air) — tēja (tea), say: TAIR-ya {say: tē. tēja}
++ U u = like the "u" in put (short) — upe (river), say: OO-peh (short oo) {say: u. upe}
++ Ū ū = like the "oo" in moon (long) — ūdens (water), say: OO-dens {say: ū. ūdens}
++ V v = like the "v" in van — vīrs (husband), say: VEERS {say: vē. vīrs}
++ Z z = like the "z" in zoo — zivs (fish), say: ZIVS {say: zē. zivs}
++ Ž ž = like the "s" in measure or pleasure — žurka (rat), say: ZHUR-ka {say: žē. žurka}
++ ai = like the "i" in kite or "ai" in aisle — maize (bread), say: MY-zeh {say: maize}
++ au = like the "ow" in cow — auss (ear), say: OWSS {say: auss}
++ ei = like the "ay" in day — meitene (girl), say: MAY-teh-neh {say: meitene}
++ ie = like "ee-uh" glided together, as in "here" — piens (milk), say: PYENS {say: piens}
++ dz = like the "ds" in adds — dzert (to drink), say: DZERT {say: dzert}
++ dž = like the "j" in jam — džinsi (jeans), say: JIN-see {say: džinsi}
+
+## A1.1
+@ Iepazīšanās
++ Ar labu nakti = Good night
++ Atā = Bye
++ Līdz vēlākam = See you later
++ Sveiks = Hi (to a man)
++ Sveika = Hi (to a woman)
++ Kā iet? = How is it going?
++ Kā jums klājas? = How are you? (formal)
++ Labi, paldies = Fine, thanks
++ Ne visai labi = Not very well
++ Līdz pirmdienai = See you on Monday
++ Arī tev! = You too!
+> Sveiki, kā iet? = Hi, how is it going?
+> Labrīt, kā gulēji? = Good morning, how did you sleep?
+> Uz redzēšanos, līdz rītam! = Goodbye, see you tomorrow!
++ Es esmu … = I am …
++ Es dzīvoju … = I live in …
++ Prieks iepazīties = Nice to meet you
++ Man ir … gadu = I am … years old
++ Es strādāju par … = I work as a …
++ Es studēju … = I study …
++ Es esmu precējies = I am married (m)
++ Es esmu precējusies = I am married (f)
++ Mana dzimtene ir … = My home country is …
++ Es runāju angliski = I speak English
++ Amerika = America
+> Mani sauc Anna. = My name is Anna.
+> Es esmu no Anglijas. = I am from England.
+> Tagad es dzīvoju Rīgā. = Now I live in Riga.
+> Kā tevi sauc? = What is your name?
+
+## A0
+@ Pieklājības frāzes
++ Atvaino = Sorry (informal)
++ Labu apetīti = Enjoy your meal
++ Veselību! = Bless you! / Cheers!
++ Nekas, nekas = It's okay, no worries
++ Esiet tik laipni … = Would you be so kind …
++ Vai drīkst? = May I?
++ Protams, drīkst = Of course you may
++ Paldies, tāpat = Thanks, same to you
++ Sirsnīgs paldies = Heartfelt thanks
++ Lūdzu, apsēdieties = Please, sit down
+> Paldies par palīdzību. = Thank you for the help.
+> Atvainojiet, vai šī vieta ir brīva? = Excuse me, is this seat free?
+> Lūdzu, nāciet iekšā. = Please come in.
+
+## A0
+@ Pirmie vārdi
++ Diemžēl ne = Unfortunately not
++ Tā ir = That's right
++ Es domāju, ka jā = I think so
++ Varētu būt = Could be
+> Jā, protams! = Yes, of course!
+> Nē, paldies. = No, thank you.
+> Viss kārtībā, neuztraucies. = Everything is fine, don't worry.
++ Es saprotu = I understand
++ Es nesaprotu = I don't understand
++ Es runāju mazliet latviski = I speak a little Latvian
++ Lēnāk, lūdzu = Slower, please
++ Atkārtojiet, lūdzu = Please repeat
++ Es mācos latviešu valodu = I am learning Latvian
++ Es nezinu = I don't know
++ Vai jūs varētu uzrakstīt? = Could you write it down?
++ Lūdzu, runājiet skaļāk = Please speak louder
++ Kā to izrunā? = How do you pronounce it?
++ Kā to raksta? = How do you spell it?
++ Es neesmu drošs = I'm not sure (m)
++ Es neesmu droša = I'm not sure (f)
++ Vai jūs mani saprotat? = Do you understand me?
++ Es aizmirsu vārdu = I forgot the word
++ Ko jūs teicāt? = What did you say?
+> Es nesaprotu, lūdzu, runājiet lēnāk. = I don't understand, please speak slower.
+> Kā latviski saka "thank you"? = How do you say "thank you" in Latvian?
+> Es mācos latviešu valodu katru dienu. = I learn Latvian every day.
+
+## A1.1
+@ Jautājumi un noliegums
++ Kas? = What? / Who?
++ Kad? = When?
++ Kāpēc? = Why?
++ Kā? = How?
++ Kurš? = Which? (m)
++ Kura? = Which? (f)
++ Kāds? = What kind? (m)
++ No kurienes? = Where from?
++ Kam? = To whom?
++ Ko? = What? (object)
++ Cikos? = At what time?
++ Cik ilgi? = How long?
++ Cik bieži? = How often?
++ Kāda? = What kind? (f)
++ Kurp? = Where to?
++ Kāpēc ne? = Why not?
++ Vai? = (yes/no question word)
+> Kur ir tualete? = Where is the toilet?
+> Cik tas maksā? = How much does it cost?
+> Kāpēc tu smejies? = Why are you laughing?
+> No kurienes tu esi? = Where are you from?
++ ne = not
++ diemžēl = unfortunately
++ Nē, paldies = No, thanks
++ Diemžēl nevaru = Unfortunately I can't
++ Man nav laika = I don't have time
++ Varbūt citreiz = Maybe another time
++ Es negribu = I don't want to
++ Nekādā gadījumā = No way
++ Nav vajadzības = No need
++ Tas nav iespējams = That's not possible
++ Pietiek! = Enough!
+> Neviens nav mājās. = Nobody is home.
+> Es vēl nerunāju latviski. = I don't speak Latvian yet.
+> Diemžēl es nevaru atnākt. = Unfortunately I can't come.
+|# Question words
+| word | meaning |
+| kas | what / who |
+| kur | where |
+| kad | when |
+| kāpēc | why |
+| kā | how |
+| cik | how much / how many |
+| kurš / kura | which (m / f) |
++ es nestrādāju = I don't work
++ Vai …? = (starts a yes/no question)
+> Es nerunāju latviski. = I don't speak Latvian.
+> Vai tu dzīvo Rīgā? = Do you live in Riga?
+> Kur tu strādā? = Where do you work?
+> Kāpēc tu nenāc? = Why aren't you coming?
+
+## A1.1
+@ Darbības vārds "būt"
++ es = I
++ tu = you (informal)
++ viņš = he
++ mēs = we
++ jūs = you (plural / formal)
++ viņi = they (m / mixed)
++ jums = to you (pl)
++ viņus = them
+> Es un tu. = Me and you.
+> Viņa ir mana draudzene. = She is my friend.
+> Mēs esam mājās. = We are at home.
++ es neesmu = I am not
++ bija = was / were
++ tu biji = you were
++ viņš bija = he was
++ tu būsi = you will be
++ viņš būs = he will be
++ mēs bijām = we were
++ viņi bija = they were
++ mēs būsim = we will be
++ viņi būs = they will be
+> Es esmu laimīgs / laimīga. = I am happy. (m / f)
+> Viņš ir mājās. = He is at home.
+> Mēs neesam noguruši. = We are not tired.
+> Vakar bija auksti. = Yesterday it was cold.
+? būt (to be) is irregular — learn it first.
+? jūs = you (plural) AND the polite “you” for one person.
+? viņi = they (men or a mixed group) · viņas = they (only women).
+? Negative: ne + esmu → neesmu, but ir → nav (is not / there is no).
+|# būt — present, negative, past, future
+|  | present | negative | past | future |
+| es | esmu | neesmu | biju | būšu |
+| tu | esi | neesi | biji | būsi |
+| viņš / viņa | ir | nav | bija | būs |
+| mēs | esam | neesam | bijām | būsim |
+| jūs | esat | neesat | bijāt | būsiet |
+| viņi / viņas | ir | nav | bija | būs |
++ viņš nav = he is not
+> Viņa ir ārste. = She is a doctor.
+
+## A1.2
+@ Man ir / man patīk
++ tev ir = you have
++ viņam ir = he has
++ viņai ir = she has
++ mums ir = we have
++ jums ir = you have (pl.)
++ viņiem ir = they have
++ vai tev ir? = do you have?
++ laiks = time
++ tev nav = you don't have
++ man bija = I had
++ man būs = I will have
++ viņiem nav = they don't have
++ mums nav = we don't have
++ jums nav = you don't have (pl)
++ Man ir jautājums = I have a question
++ Man nav naudas = I have no money
+> Man ir viens brālis. = I have one brother.
+> Vai tev ir laiks? = Do you have time?
+> Man nav naudas. = I don't have money.
+> Mums ir kaķis. = We have a cat.
++ Man patīk … = I like …
++ Man nepatīk … = I don't like …
++ Man garšo … = I like (taste) …
++ Man negaršo … = I don't like (taste) …
++ mīļākais = favourite (m)
++ mīļākā = favourite (f)
++ Man ļoti patīk … = I really like …
++ Man vienalga = I don't mind
+> Man negaršo sēnes. = I don't like mushrooms.
+> Mana mīļākā sezona ir vasara. = My favourite season is summer.
+? Latvian says “to me is”: Man ir māja = I have a house. The owner is in the dative.
+? Don't have: Man nav … + genitive: Man nav laika (I have no time).
+? The same dative is used in: man patīk (I like), man vajag (I need), man ir auksti (I'm cold), man ir 30 gadu (I'm 30).
+|# Dative pronouns
+| person | dative | I have … |
+| es | man | man ir |
+| tu | tev | tev ir |
+| viņš | viņam | viņam ir |
+| viņa | viņai | viņai ir |
+| mēs | mums | mums ir |
+| jūs | jums | jums ir |
+| viņi | viņiem | viņiem ir |
+| viņas | viņām | viņām ir |
++ Man ir … = I have …
++ Tev ir … = You have …
++ Viņam ir … = He has …
++ Viņai ir … = She has …
++ Mums ir … = We have …
++ Man nav … = I don't have …
+> Man ir brālis un māsa. = I have a brother and a sister.
+> Mums nav mašīnas. = We don't have a car.
+> Vai tev ir bērni? = Do you have children?
+> Man ir trīsdesmit gadu. = I am thirty years old.
+
+## A2.2
+@ Iestādes
++ bankas konts = bank account
++ atvērt kontu = to open an account
++ komisija = fee
+> Es gribu atvērt bankas kontu. = I want to open a bank account.
+> Kādi dokumenti man vajadzīgi? = Which documents do I need?
+> Vai par karti ir jāmaksā? = Do I have to pay for the card?
++ izsekošanas numurs = tracking number
++ iepakot = to pack
+> Man jāsaņem paka. = I have to pick up a parcel.
+> Es sūtu vēstuli draugam. = I'm sending a letter to a friend.
+
+## A2.2
+@ Telefons un e-pasts
++ SIM karte = SIM card
++ priekšapmaksas = prepaid
++ mobilie dati = mobile data
++ tarifs = plan / rate
++ pārklājums = coverage
++ zvanīt uz ārzemēm = to call abroad
++ viesabonēšana = roaming
+> Es gribu nopirkt SIM karti. = I want to buy a SIM card.
+> Cik maksā mobilie dati mēnesī? = How much is mobile data per month?
+> Kā es varu papildināt kartīti? = How can I top up the card?
+
+## A2.1
+@ Pie ārsta
++ veselības aprūpe = healthcare
++ maksas pakalpojums = paid service
++ bez maksas = free of charge
++ pieraksts = appointment
++ pacients = patient
++ reģistratūra = reception desk
+> Man vajag pierakstīties pie ģimenes ārsta. = I need to register with a family doctor.
+> Vai man vajag nosūtījumu? = Do I need a referral?
+> Vai tas ir bez maksas? = Is it free of charge?
++ tabletes = pills
++ pretsāpju zāles = painkillers
++ pret saaukstēšanos = for a cold
++ bez receptes = without prescription
++ devas = doses
+> Vai jums ir kaut kas pret klepu? = Do you have something for a cough?
+> Vai šīm zālēm vajag recepti? = Do these medicines need a prescription?
++ ķermenis = body
++ celis = knee
+> Man sāp mugura. = My back hurts.
+> Viņš salauza roku. = He broke his arm.
++ lūpas = lips
++ vaigs = cheek
++ piere = forehead
++ mēle = tongue
++ zods = chin
++ uzacs = eyebrow
+> Man sāp zobs. = I have a toothache.
+> Bērnam ir zilas acis. = The child has blue eyes.
++ slima = sick (f)
++ sāp = it hurts
++ reibst galva = feel dizzy
++ Man sāp vēders = I have a stomach ache
+> Es jūtos slikti. = I feel bad.
+> Man ir drudzis un iesnas. = I have a fever and a runny nose.
+> Tev jāatpūšas. = You need to rest.
++ Kur jums sāp? = Where does it hurt?
++ Cik ilgi jums tas ir? = How long have you had it?
+> Es gribu pierakstīties pie ārsta. = I want to book a doctor's appointment.
+> Kur jums sāp? = Where does it hurt?
++ Palīgā! = Help!
++ ugunsdzēsēji = fire brigade
++ ugunsgrēks = fire
++ negadījums = accident
++ bīstami = dangerous
++ Zvaniet 112! = Call 112!
++ ievainots = injured
++ zaglis = thief
++ nozagts = stolen
+> Lūdzu, izsauciet ātro palīdzību! = Please call an ambulance!
+> Mani apzaga. = I was robbed.
+
+## A2.1
+@ Dzīvokļa īrēšana
++ atkritumu izvešana = rubbish collection
++ skaitītājs = meter
++ rādījums = meter reading
++ apmaksāt = to pay (a bill)
++ apsaimniekošana = building maintenance fee
++ parāds = debt
++ mēneša maksājums = monthly payment
++ nokavēts = overdue
+> Kad jāapmaksā rēķins? = When does the bill have to be paid?
+> Ziemā apkure ir dārga. = Heating is expensive in winter.
+> Man jānodod skaitītāja rādījumi. = I have to submit the meter readings.
++ depozīts = deposit
++ izvākties = to move out
++ ievākties = to move in
+> Mēs meklējam dzīvokli Rīgā. = We are looking for an apartment in Riga.
+> Cik maksā īre mēnesī? = How much is the rent per month?
+> Vai dzīvoklis ir mēbelēts? = Is the apartment furnished?
+
+## A1.1
+@ Skaitļa vārds
++ nulle komats pieci = zero point five
++ skaitlis = number
++ skaitīt = to count
++ cik daudz = how many
++ dubults = double
++ viens pats = alone
+> Man ir divi bērni. = I have two children.
+> Lūdzu, trīs kafijas. = Three coffees, please.
+> Autobuss atiet piecos. = The bus leaves at five.
++ divpadsmit = twelve
++ četrpadsmit = fourteen
++ sešpadsmit = sixteen
++ septiņpadsmit = seventeen
++ astoņpadsmit = eighteen
++ divdesmit viens = twenty-one
++ divdesmit divi = twenty-two
++ ducis = a dozen
++ pusotrs = one and a half
++ apmēram = about / approximately
++ vairāk nekā = more than
++ mazāk nekā = less than
++ pāra skaitlis = even number
++ nepāra skaitlis = odd number
++ plus = plus
++ mīnus = minus
+> Tas maksā piecpadsmit eiro. = It costs fifteen euros.
+> Mana māja ir numur divpadsmit. = My house is number twelve.
++ trīs simti = three hundred
++ pieci simti = five hundred
++ divi tūkstoši = two thousand
++ desmit tūkstoši = ten thousand
++ simt divdesmit = a hundred and twenty
++ pusmiljons = half a million
++ miljards = billion
+> Viņai ir trīsdesmit pieci gadi. = She is thirty-five years old.
+> Biļete maksā simts eiro. = The ticket costs one hundred euros.
+? 1–9 agree with the noun like adjectives: viens galds, viena māja · divi galdi, divas mājas.
+? trīs never changes for gender: trīs galdi, trīs mājas.
+? 10, 20, 100 … don't change: desmit galdi, simts mājas.
+? After 21, 31 … the noun is singular: divdesmit viens gads (21 years).
+? Age: Man ir trīsdesmit gadu / gadi (both are used).
+|# Number + noun
+| number | m (galds) | f (māja) |
+| 1 | viens galds | viena māja |
+| 2 | divi galdi | divas mājas |
+| 3 | trīs galdi | trīs mājas |
+| 4 | četri galdi | četras mājas |
+| 5 | pieci galdi | piecas mājas |
+| 10 | desmit galdi | desmit mājas |
+| 21 | divdesmit viens galds | divdesmit viena māja |
++ viens bērns = one child
++ divi bērni = two children
++ divas meitas = two daughters
++ trīs dienas = three days
++ četri gadi = four years
++ piecas minūtes = five minutes
++ desmit eiro = ten euros
++ simts cilvēku = a hundred people
+> Es gaidīju piecas minūtes. = I waited five minutes.
+> Biļete maksā desmit eiro. = The ticket costs ten euros.
+> Mēs dzīvojam šeit trīs gadus. = We have lived here for three years.
+
+## A2.2
+@ Kārtas skaitļa vārdi un datumi
++ pirmā = first (f)
++ otrā = second (f)
++ pirmo reizi = for the first time
++ otrajā stāvā = on the second floor
++ trešā = third (f)
+> Šī ir mana pirmā reize Rīgā. = This is my first time in Riga.
+|# Ordinals
+| number | m | f | locative (on …) |
+| 1. | pirmais | pirmā | pirmajā |
+| 2. | otrais | otrā | otrajā |
+| 3. | trešais | trešā | trešajā |
+| 4. | ceturtais | ceturtā | ceturtajā |
+| 5. | piektais | piektā | piektajā |
+| 10. | desmitais | desmitā | desmitajā |
+| 20. | divdesmitais | divdesmitā | divdesmitajā |
++ trešajā stāvā = on the third floor
++ Kāds šodien ir datums? = What's the date today?
++ četrpadsmitais decembris = 14 December
++ divdesmit ceturtajā jūnijā = on 24 June
+> Šodien ir četrpadsmitais decembris. = Today is the fourteenth of December.
+> Es esmu dzimis divdesmit trešajā maijā. = I was born on the twenty-third of May. (m)
+> Mēs dzīvojam piektajā stāvā. = We live on the fifth floor.
+> Es esmu Latvijā pirmo reizi. = I'm in Latvia for the first time.
+> Astoņpadsmitais novembris ir Latvijas dzimšanas diena. = The eighteenth of November is Latvia's birthday.
+
+## A1.1
+@ Laiks
++ pusstunda = half an hour
++ Cik ir pulkstens? = What time is it?
++ Pulkstens ir divi = It is two o'clock
++ bez piecām divi = five to two
++ desmit pāri trijiem = ten past three
++ ceturksnis pāri = quarter past
++ pēc pusstundas = in half an hour
+> Cik ir pulkstens? Pulkstens ir trīs. = What time is it? It is three o'clock.
+> Es nāku pēc pusstundas. = I'm coming in half an hour.
+> Ir jau vēlu. = It is already late.
++ pēcpusdiena = afternoon
++ priekšpusdiena = late morning
++ dienā = in the daytime
+> Šovakar mēs ejam uz kino. = Tonight we are going to the cinema.
+> Rīt no rīta es strādāju. = Tomorrow morning I work.
+> Vakar es biju mājās. = Yesterday I was at home.
++ darbdiena = workday
++ darba diena = working day
+> Nedēļas nogalē mēs braucam uz jūru. = On the weekend we are going to the sea.
+> Svētdienā veikals ir slēgts. = On Sunday the shop is closed.
++ mēneša sākumā = at the start of the month
++ mēneša beigās = at the end of the month
+> Mēs pārceļamies uz Latviju nākamgad. = We are moving to Latvia next year.
+? Days, parts of the day and seasons go in the locative: pirmdien (on Monday), vakarā, ziemā.
+? Every …: katru dienu, katru nedēļu (accusative). On Mondays: pirmdienās.
+? How long: accusative: divas stundas, visu dienu, trīs gadus.
+? ago = pirms + genitive · in (from now) = pēc + genitive: pirms gada, pēc stundas.
+? Clock: septiņos (at 7), pusastoņos (at 7:30), ap astoņiem (around 8).
+|# When?
+| expression | meaning | case |
+| pirmdien | on Monday | locative |
+| no rīta | in the morning | — |
+| vakarā | in the evening | locative |
+| ziemā | in winter | locative |
+| katru dienu | every day | accusative |
+| visu nakti | all night | accusative |
+| pirms gada | a year ago | genitive |
+| pēc stundas | in an hour | genitive |
+| septiņos | at seven | locative pl |
+| pusastoņos | at half past seven | locative pl |
++ pirmdien = on Monday
++ pirmdienās = on Mondays
++ pēc mēneša = in a month
++ astoņos = at eight
++ pusdeviņos = at half past eight
+> Es strādāju no pirmdienas līdz piektdienai. = I work from Monday to Friday.
+> Svētdienās mēs ejam uz tirgu. = On Sundays we go to the market.
+> Pirms gada es pārcēlos uz Rīgu. = A year ago I moved to Riga.
+> Vilciens atiet pēc desmit minūtēm. = The train leaves in ten minutes.
+> Tiekamies septiņos! = See you at seven!
+> Es gaidīju visu dienu. = I waited all day.
+
+## A1.2
+@ Laikapstākļi
++ lapas = leaves
++ ziemā = in winter
++ vasarā = in summer
++ pavasarī = in spring
++ rudenī = in autumn
++ silts = warm
++ auksts = cold
++ pavasara = spring (adj.)
++ ziemassvētku laiks = Christmas time
+> Ziemā Latvijā ir auksti. = In winter it is cold in Latvia.
+> Rudenī lapas ir dzeltenas. = In autumn the leaves are yellow.
++ salst = it's freezing
++ negaiss = thunderstorm
+> Kāds šodien ir laiks? = What's the weather like today?
+> Ārā līst, ņem lietussargu. = It's raining outside, take an umbrella.
+> Šodien ir mīnus desmit grādi. = Today it is minus ten degrees.
+
+## A1.1
+@ Ģimene
++ mamma = mum
++ tēvs = father
++ tētis = dad
++ bērni = children
+> Mana ģimene dzīvo laukos. = My family lives in the countryside.
+> Man ir viena māsa un divi brāļi. = I have one sister and two brothers.
+> Mani vecāki ir pensijā. = My parents are retired.
++ mazbērni = grandchildren
++ vectētiņš = grandpa
+> Mana vecmāmiņa dzīvo laukos. = My grandmother lives in the countryside.
+> Mans brāļadēls mācās skolā. = My nephew goes to school.
++ precējusies = married (f)
+> Mana sieva ir no Latvijas. = My wife is from Latvia.
+> Mēs esam precējušies jau piecus gadus. = We have been married for five years.
++ kaimiņiene = neighbour (f)
++ cilvēki = people
++ viesi = guests
++ labākais draugs = best friend
++ ciemos = on a visit
++ ciemiņš = guest
++ uzaicināt = to invite
+> Šī ir mana labākā draudzene. = This is my best friend.
+> Mūsu kaimiņi ir ļoti draudzīgi. = Our neighbours are very friendly.
+> Rīt pie mums nāk viesi. = Tomorrow guests are coming to us.
++ gadi = years
++ Cik tev gadu? = How old are you?
++ Daudz laimes dzimšanas dienā! = Happy birthday!
+> Man ir trīsdesmit seši gadi. = I am thirty-six years old.
+> Latvijā svin arī vārda dienu. = In Latvia people also celebrate name days.
+
+## A1.2
+@ Cilvēki
++ garš = tall
++ skaista = beautiful (f)
++ resns = fat
++ gaiši mati = fair hair
++ tumši mati = dark hair
+> Viņai ir gari, tumši mati. = She has long dark hair.
+> Viņš ir garš un gaišmatains. = He is tall and blond.
+> Tev ir skaistas acis. = You have beautiful eyes.
+> Mans draugs ir ļoti pacietīgs. = My friend is very patient.
+> Latvieši sākumā ir kautrīgi. = Latvians are shy at first.
+> Viņa ir gudra un jautra. = She is smart and cheerful.
+? The adjective takes the gender and number of its noun.
+? m: liels · f: liela · m plural: lieli · f plural: lielas
+? Definite form (“the …”, something known): m -ais (lielais), f -ā (lielā).
+|# liels (big)
+|  | m | f |
+| singular | liels galds | liela māja |
+| plural | lieli galdi | lielas mājas |
+| definite | lielais galds | lielā māja |
++ jauns dzīvoklis = a new flat
++ jauna mašīna = a new car
++ skaists parks = a beautiful park
++ skaista pilsēta = a beautiful city
++ mazi bērni = small children
++ mazas mājas = small houses
++ lielais veikals = the big shop
++ mazā istaba = the small room
+> Man ir jauns dzīvoklis. = I have a new flat.
+> Rīga ir skaista pilsēta. = Riga is a beautiful city.
+> Mazā istaba ir mana. = The small room is mine.
+
+## A2.1
+@ Sajūtas un emocijas
++ priecīgs = glad (m)
++ priecīga = glad (f)
++ bēdīgs = sad
++ dusmīgs = angry
++ nogurusi = tired (f)
++ nobijies = scared
++ garlaicīgi = bored
++ uztraucies = worried
+> Prieks tevi redzēt! = Good to see you!
+> Šodien es esmu noguris / nogurusi. = Today I am tired. (m / f)
+> Man ir ilgas pēc mājām. = I miss home.
+
+## A1.1
+@ Profesijas
++ skolotājs = teacher (m)
++ ārsts = doctor (m)
+> Ko tu dari darbā? = What do you do at work?
+> Es strādāju bankā. = I work in a bank.
+> Mans brālis ir programmētājs. = My brother is a programmer.
+
+## A1.2
+@ Mana māja
++ vannas istaba = bathroom
++ viesistaba = living room
++ darba istaba = study
+> Mūsu dzīvoklī ir trīs istabas. = Our apartment has three rooms.
+> Virtuve ir maza, bet gaiša. = The kitchen is small but bright.
+> Kur ir vannas istaba? = Where is the bathroom?
++ atzveltnes krēsls = armchair
++ kafijas galdiņš = coffee table
+> Mums vajag jaunu dīvānu. = We need a new sofa.
+> Grāmatas ir plauktā. = The books are on the shelf.
+> Lampa stāv blakus gultai. = The lamp stands next to the bed.
++ dēlītis = chopping board
++ pannas lāpstiņa = spatula
+> Piens ir ledusskapī. = The milk is in the fridge.
+> Lūdzu, iedod man karoti. = Please give me a spoon.
+> Zupa vārās katlā. = The soup is boiling in the pot.
++ matu birste = hairbrush
++ krēms = cream
++ vannas paklājiņš = bath mat
+> Es eju dušā. = I am taking a shower.
+> Mums beidzies tualetes papīrs. = We have run out of toilet paper.
+> Kur ir tīrs dvielis? = Where is a clean towel?
++ modinātājs = alarm clock
++ naktsgaldiņš = bedside table
++ divguļamā gulta = double bed
++ segas pārvalks = duvet cover
++ snaust = to doze
+> Es eju gulēt. = I'm going to sleep.
+> Ar labu nakti, saldus sapņus! = Good night, sweet dreams!
+> Lūdzu, aizver logu. = Please close the window.
++ gludināt = to iron
++ putekļu sūcējs = vacuum cleaner
++ veļa = laundry
++ trauku mašīna = dishwasher
++ iznest atkritumus = to take out the rubbish
++ noslaucīt putekļus = to dust
++ klāt gultu = to make the bed
++ izvēdināt = to air out
+> Šodien es mazgāju veļu. = Today I'm doing the laundry.
+> Kurš mazgās traukus? = Who will wash the dishes?
+> Lūdzu, iznes atkritumus. = Please take out the rubbish.
++ puķe = flower
++ sēta = fence / yard
++ zāliens = lawn
++ dārzeņu dobe = vegetable bed
+> Mēs gribam māju ar dārzu. = We want a house with a garden.
+> Vasarā mēs ejam pirtī. = In summer we go to the sauna.
+> Dārzā aug ābele. = An apple tree grows in the garden.
++ mājdzīvnieks = pet
++ zivtiņa = little fish
++ putniņš = little bird
++ pastaigāt suni = to walk the dog
++ ķepa = paw
++ kāmis = hamster
+> Mūsu kaķis guļ uz dīvāna. = Our cat sleeps on the sofa.
+> Vai tev ir mājdzīvnieki? = Do you have pets?
+> Es pabaroju suni. = I fed the dog.
+
+## A1.2
+@ Ēdienreizes
++ kivi = kiwi
+> Es ēdu ābolu katru dienu. = I eat an apple every day.
+> Latvijas āboli ir ļoti saldi. = Latvian apples are very sweet.
++ bekas = boletus mushrooms
+> Augustā mēs ejam sēņot. = In August we go mushroom picking.
+> Mežā ir daudz melleņu. = There are many blueberries in the forest.
++ kartupelis = potato
++ kāposti = cabbage
++ biete = beetroot
++ kabacis = courgette
++ pupiņas = beans
+> Kartupeļi ir latviešu virtuves pamats. = Potatoes are the basis of Latvian cuisine.
+> Es taisu salātus ar gurķi un tomātu. = I'm making a salad with cucumber and tomato.
++ baltmaize = white bread
++ maizīte = bread roll
++ pīrāgs = pie
++ pīrādziņi = bacon buns
++ cepums = biscuit / cookie
++ smalkmaizītes = pastries
++ maiznīca = bakery
++ smalkmaizīte = bun
++ pīrādziņš = bacon roll
++ kliņģeris = pretzel-shaped cake
++ bulciņa = small bun
++ cepumi = biscuits
+> Rupjmaize ir mana mīļākā maize. = Rye bread is my favourite bread.
+> Lūdzu, divus pīrādziņus. = Two bacon buns, please.
++ jogurts = yogurt
++ olas = eggs
++ putukrējums = whipped cream
++ kausētais siers = processed cheese
++ olas baltums = egg white
++ dzeltenums = yolk
++ paniņas = buttermilk
++ skābais krējums = sour cream
++ vārīta ola = boiled egg
+> Latvieši ēd daudz biezpiena. = Latvians eat a lot of cottage cheese.
+> Lūdzu, piecas olas. = Five eggs, please.
++ siļķe = herring
++ bez gaļas = without meat
++ malta gaļa = minced meat
++ cīsiņi = frankfurters
++ bekons = bacon
++ mencas = cod
+> Es neēdu gaļu. = I don't eat meat.
+> Šprotes ir slavenas Latvijā. = Sprats are famous in Latvia.
++ etiķis = vinegar
++ konservi = tinned food
++ cepamais pulveris = baking powder
++ kakao = cocoa
++ manna = semolina
+> Man vajag rīsus un cukuru. = I need rice and sugar.
+> Griķi ir veselīgi. = Buckwheat is healthy.
++ čili = chili
++ garšīgs = tasty
++ sinepes = mustard
+> Latvieši liek dilles visur. = Latvians put dill everywhere.
+> Es mīlu asu ēdienu. = I love spicy food.
++ gāzēts ūdens = sparkling water
++ negāzēts ūdens = still water
++ karsta šokolāde = hot chocolate
++ ar pienu = with milk
++ bez cukura = without sugar
++ limonāde = lemonade
++ smūtijs = smoothie
+> Kafiju ar pienu, lūdzu. = Coffee with milk, please.
+> Ūdeni bez gāzes, lūdzu. = Still water, please.
+> Vai tu gribi tēju? = Do you want tea?
++ griezt = to cut
++ maisīt = to stir
++ sagriezt = to cut up
++ pagatavot = to prepare
+> Šodien es gatavoju zupu. = Today I'm cooking soup.
+> Vai tu vari iedot recepti? = Can you give me the recipe?
+> Vāri kartupeļus divdesmit minūtes. = Boil the potatoes for twenty minutes.
++ salds = sweet
++ sāļš = salty
++ skābs = sour
++ ļoti garšīgi = very tasty
++ negaršīgs = not tasty
++ bezgaršīgs = bland
++ saldskābs = sweet and sour
++ trekns = fatty
+> Šī zupa ir ļoti garšīga. = This soup is very tasty.
+> Kafija ir pārāk rūgta. = The coffee is too bitter.
++ izsalkusi = hungry (f)
++ paēdis = full (m)
++ paēdusi = full (f)
++ launags = afternoon snack
++ mielasts = feast
+> Ko mēs ēdīsim vakariņās? = What will we eat for dinner?
+> Es esmu izsalcis / izsalkusi. = I'm hungry. (m / f)
+> Brokastīs es ēdu putru. = For breakfast I eat porridge.
+
+## A1.2
+@ Iepirkšanās
++ galdiņš = table (small)
++ Es vēlos … = I would like …
++ uz vietas = to have here
++ līdzņemšanai = to take away
++ Vēl kaut ko? = Anything else?
++ Tas ir viss = That's all
++ kapučīno = cappuccino
++ kruasāns = croissant
++ Vienu kafiju, lūdzu = One coffee, please
++ tējas tase = cup of tea
+> Es vēlos kafiju un kūku. = I would like a coffee and cake.
+> Uz vietas vai līdzņemšanai? = For here or to take away?
+> Tas ir viss, paldies. = That's all, thank you.
++ galds diviem = table for two
++ dienas piedāvājums = daily special
++ veģetārs = vegetarian
++ galdiņš diviem = table for two
++ uzkodas = starters
++ Rēķinu, lūdzu = The bill, please
++ viesmīle = waitress
+> Vai jums ir brīvs galds diviem? = Do you have a free table for two?
+> Ko jūs iesakāt? = What do you recommend?
+> Vai jums ir veģetāri ēdieni? = Do you have vegetarian dishes?
++ dārgs = expensive
++ lēts = cheap
++ ar karti = by card
++ Vai var maksāt ar karti? = Can I pay by card?
++ bezkontakta = contactless
+> Rēķinu, lūdzu. = The bill, please.
+> Vai varu maksāt ar karti? = Can I pay by card?
+> Tas ir pārāk dārgi. = That is too expensive.
++ glutēns = gluten
++ laktoze = lactose
++ bez glutēna = gluten-free
++ Es neēdu … = I don't eat …
++ Es nedrīkstu … = I'm not allowed …
++ sastāvdaļas = ingredients
++ halāls = halal
++ bez laktozes = lactose-free
++ Es neēdu gaļu = I don't eat meat
++ Vai tas satur …? = Does it contain …?
+> Vai tas ir bez glutēna? = Is this gluten-free?
+> Man ir alerģija pret riekstiem. = I'm allergic to nuts.
+> Kādas ir sastāvdaļas? = What are the ingredients?
++ apģērbu veikals = clothes shop
++ tirdzniecības centrs = shopping centre
++ kiosks = kiosk
++ saimniecības preces = household goods
++ elektronikas veikals = electronics shop
++ lietotu preču veikals = second-hand shop
+> Cikos veikals atveras? = What time does the shop open?
+> Aptieka ir slēgta. = The pharmacy is closed.
++ iepirkumu grozs = shopping basket
++ iepirkumu ratiņi = shopping trolley
++ atlaižu cena = sale price
+> Vai jums vajag maisiņu? = Do you need a bag?
+> Šodien banāni ir akcijā. = Bananas are on offer today.
+> Lūdzu, kilogramu kartupeļu. = A kilogram of potatoes, please.
++ pašu audzēts = home-grown
++ Cik maksā kilograms? = How much is a kilo?
++ pārdevēja = seller (f)
++ gramms = gram
++ puskilo = half a kilo
++ svaigi = fresh
++ paviljons = pavilion
++ Vai var nogaršot? = Can I taste?
++ Iedodiet, lūdzu = Give me, please
+> Vai drīkstu pagaršot? = May I taste?
+> Šīs zemenes ir pašu audzētas. = These strawberries are home-grown.
++ krāt = to save
+> Kur ir tuvākais bankomāts? = Where is the nearest ATM?
+> Es krāju naudu jaunai mājai. = I'm saving money for a new house.
+
+## A1.2
+@ Pilsēta
++ policijas iecirknis = police station
+> Rīgas vecpilsēta ir ļoti skaista. = Riga's old town is very beautiful.
+> Mēs satiekamies laukumā. = We are meeting in the square.
+
+## A1.2
+@ Apģērbs
++ drēbes = clothes
++ virsjaka = outer jacket
+> Man vajag siltu mēteli ziemai. = I need a warm coat for winter.
+> Šī kleita tev ļoti piestāv. = This dress really suits you.
+> Ziemā vajag cimdus un cepuri. = In winter you need gloves and a hat.
+> Vai drīkst uzlaikot šos zābakus? = May I try on these boots?
++ vidējs = medium
++ par mazu = too small
++ par lielu = too big
++ uzlaikot = to try on
++ der labi = fits well
++ Vai jums ir lielāks izmērs? = Do you have a bigger size?
++ plats = wide
++ atgriezt = to return
+> Tas man ir par mazu. = It's too small for me.
+> Kur ir pielaikošanas kabīne? = Where is the fitting room?
+
+## A0
+@ Krāsas un pamatvārdi
++ balts = white
++ melns = black
++ sarkans = red
++ zils = blue
++ zaļš = green
++ dzeltens = yellow
++ brūns = brown
+> Latvijas karogs ir sarkanbaltsarkans. = The Latvian flag is red-white-red.
+> Mana mīļākā krāsa ir zaļa. = My favourite colour is green.
+
+## A1.2
+@ Transports
++ transports = transport
++ skrejritenis = scooter
+> Es braucu ar tramvaju uz darbu. = I take the tram to work.
+> Līdz centram var aiziet kājām. = You can walk to the centre.
++ validēt = to validate
++ nākamā pietura = next stop
++ saraksts = timetable
++ kontrolieris = ticket inspector
++ mēnešbiļete = monthly ticket
+> Kur var nopirkt biļeti? = Where can I buy a ticket?
++ atiet = to depart
++ pienākt = to arrive
++ vienā virzienā = one way
++ turp un atpakaļ = return (ticket)
++ sēdvieta = seat
++ kavējas = is delayed
++ uz vienu pusi = one way
++ atiešana = departure
++ pienākšana = arrival
+> Vilciens uz Jūrmalu atiet pulksten desmitos. = The train to Jūrmala departs at ten.
+> Lūdzu, biļeti turp un atpakaļ. = A return ticket, please.
++ vadītāja apliecība = driving licence
++ riepa = tyre
++ novietot = to park
++ nomas auto = rental car
+> Kur var novietot mašīnu? = Where can I park the car?
+> Rīgā no rīta ir sastrēgumi. = In Riga there are traffic jams in the morning.
++ reģistrācija = check-in
++ reģistrēšanās = check-in
++ drošības kontrole = security check
+> Mans lidojums kavējas. = My flight is delayed.
+> Kur ir izeja numur pieci? = Where is gate number five?
+
+## A1.2
+@ Kur un uz kurieni?
++ atpakaļ = back
++ tuvu = near
++ tālu = far
++ otrā pusē = on the other side
++ līdz galam = to the end
+> Ejiet taisni un tad pa kreisi. = Go straight and then left.
+> Aptieka ir pretī bankai. = The pharmacy is opposite the bank.
+> Vai tas ir tālu? = Is it far?
++ Kā nokļūt līdz …? = How do I get to …?
++ tuvākais = nearest
++ minūtes kājām = minutes on foot
++ Vai tas ir tālu? = Is it far?
++ Cik ilgi jāiet? = How long is the walk?
++ Es meklēju … = I'm looking for …
++ iet garām = to go past
+> Atvainojiet, kā nokļūt līdz stacijai? = Excuse me, how do I get to the station?
+> Es esmu apmaldījies / apmaldījusies. = I'm lost. (m / f)
+> Tas ir piecas minūtes kājām. = It's five minutes on foot.
++ pie sienas = on the wall
++ apakšā = at the bottom
+> Kaķis ir zem galda. = The cat is under the table.
+> Atslēgas ir uz galda. = The keys are on the table.
+> Es gaidu pie durvīm. = I'm waiting by the door.
+? There is no word for “in / at” — the ending does the job: Rīga → Rīgā (in Riga).
+? -s, -š, -a → -ā · -e → -ē · -is → -ī · plural: -os (m), -ās / -ēs (f)
+? mājās (at home) is plural: Es esmu mājās.
+|# Examples
+| nominative | locative | meaning |
+| Rīga | Rīgā | in Riga |
+| Latvija | Latvijā | in Latvia |
+| darbs | darbā | at work |
+| skola | skolā | at school |
+| veikals | veikalā | in the shop |
+| upe | upē | in the river |
+| mājas | mājās | at home |
++ Rīgā = in Riga
++ Latvijā = in Latvia
++ veikalā = in the shop
++ birojā = in the office
++ slimnīcā = in the hospital
+> Es dzīvoju Latvijā. = I live in Latvia.
+> Viņa ir darbā. = She is at work.
+
+## A2.2
+@ Ceļošana
++ brokastis iekļautas = breakfast included
++ administrators = receptionist
++ bezvadu internets = wifi
++ istabene = housekeeper
+> Man ir rezervācija uz vārda Bērziņš. = I have a reservation under the name Bērziņš.
+> Kāda ir wifi parole? = What is the wifi password?
++ iesaiņot = to pack
+> Vasarā mēs ceļosim pa Latviju. = In summer we will travel around Latvia.
+> Man jāiesaiņo čemodāns. = I have to pack my suitcase.
+
+## A2.2
+@ Daba un Latvijas novadi
++ zieds = flower
+> Latvijā ir daudz mežu un ezeru. = Latvia has many forests and lakes.
+> Mēs staigājam pa purvu. = We are walking through the bog.
++ vilnis = wave
++ gliemežvāks = seashell
++ saulessargs = sunshade
+> Jūrā ūdens ir auksts pat vasarā. = The sea water is cold even in summer.
+> Es atradu dzintaru pludmalē. = I found amber on the beach.
++ ferma = farm
+> Laukos mums būs vistas. = In the countryside we will have chickens.
+> Govs dod pienu. = A cow gives milk.
+> Mežā mēs redzējām stirnu. = In the forest we saw a roe deer.
+> Vāvere ēd riekstus. = The squirrel eats nuts.
++ tauriņš = butterfly
++ balodis = pigeon
+> Pavasarī atlido stārķi. = In spring the storks fly back.
+> Vasarā ir daudz odu. = In summer there are many mosquitoes.
+
+## A2.1
+@ Darbs
++ attālināti = remotely
++ rakstāmgalds = desk
++ prezentācija = presentation
++ atskaite = report
+> Es strādāju attālināti no mājām. = I work remotely from home.
++ CV = CV
+> Es meklēju darbu Rīgā. = I'm looking for a job in Riga.
+> Man ir piecu gadu pieredze. = I have five years of experience.
+> Rīt man ir darba intervija. = Tomorrow I have a job interview.
+> Es tev nosūtīšu saiti. = I will send you the link.
+> Aizmirsu paroli. = I forgot the password.
++ Es tev piezvanīšu = I'll call you
++ Hallo? = Hello? (on the phone)
++ Vai varat atkārtot? = Can you repeat?
++ izslēgts = switched off
++ kontakti = contacts
+> Uzraksti man ziņu, kad esi mājās. = Write me a message when you are home.
+> Mans telefons ir izlādējies. = My phone is dead.
+
+## A2.1
+@ Stāstu par sevi
++ bakalaurs = bachelor's degree
++ maģistrs = master's degree
+> Es studēju universitātē. = I study at university.
+> Rīt man ir eksāmens. = Tomorrow I have an exam.
++ gramatika = grammar
++ vingrinājums = exercise
+> Latviešu valoda nav viegla, bet ir skaista. = Latvian is not easy, but it is beautiful.
+> Lūdzu, izlabo manas kļūdas. = Please correct my mistakes.
+> Es katru dienu atkārtoju vārdus. = I review words every day.
+
+## A2.1
+@ Brīvais laiks
+> Brīvajā laikā es gatavoju ēst. = In my free time I cook.
+> Man patīk lasīt grāmatas. = I like reading books.
+> Latvieši ļoti mīl hokeju. = Latvians love ice hockey.
+> No rīta es skrienu parkā. = In the morning I run in the park.
++ datorspēle = video game
++ galda spēle = board game
++ līmenis = level
++ spēlētājs = player
++ Tava kārta = Your turn
++ kārtis = cards
++ mest kauliņu = to roll the dice
++ kauliņš = die (dice)
+> Kurš uzvarēja? = Who won?
+> Šovakar spēlēsim galda spēli. = Tonight we'll play a board game.
++ biļetes = tickets
++ māksla = art
+> Latvieši ļoti mīl dziedāt korī. = Latvians love to sing in choirs.
+> Vai iesim uz koncertu? = Shall we go to a concert?
+
+## A2.2
+@ Svētki
++ Līgo = Midsummer Eve song / eve
++ neatkarības diena = Independence Day
++ dāvanas = presents
++ brīvdiena = day off
++ Mārtiņi = St Martin's Day
+> Jāņos latvieši pin vainagus. = At Midsummer Latvians weave wreaths.
+> Priecīgus Ziemassvētkus! = Merry Christmas!
+> Jāņu naktī mēs dedzinām ugunskuru. = On Midsummer night we light a bonfire.
+
+## A1.1
+@ Darbības vārdi
++ būt = to be
+> Ko tu dari? = What are you doing?
+> Es nezinu, ko darīt. = I don't know what to do.
+> Es braucu uz Rīgu. = I'm going to Riga.
+? Take the infinitive (strādāt), drop -t, then add the ending.
+? -āt / -ot verbs: es -ju, tu —, viņš —, mēs -jam, jūs -jat, viņi —
+? tu, viņš/viņa and viņi/viņas often share one form: tu strādā, viņš strādā, viņi strādā.
+? iet (to go) is irregular: eju, ej, iet, ejam, ejat, iet.
+|# -āt / -ot verbs
+|  | strādāt (work) | runāt (speak) | dzīvot (live) |
+| es | strādāju | runāju | dzīvoju |
+| tu | strādā | runā | dzīvo |
+| viņš / viņa | strādā | runā | dzīvo |
+| mēs | strādājam | runājam | dzīvojam |
+| jūs | strādājat | runājat | dzīvojat |
+| viņi / viņas | strādā | runā | dzīvo |
+|# -ēt verbs and iet
+|  | redzēt (see) | gribēt (want) | iet (go) |
+| es | redzu | gribu | eju |
+| tu | redzi | gribi | ej |
+| viņš / viņa | redz | grib | iet |
+| mēs | redzam | gribam | ejam |
+| jūs | redzat | gribat | ejat |
+| viņi / viņas | redz | grib | iet |
++ es strādāju = I work
++ tu strādā = you work
++ mēs strādājam = we work
++ jūs strādājat = you work (plural / polite)
++ es dzīvoju = I live
++ es runāju = I speak
++ es redzu = I see
++ es eju = I go (on foot)
+> Mēs dzīvojam Rīgā. = We live in Riga.
+> Vai tu runā angliski? = Do you speak English?
+> Viņi runā latviski. = They speak Latvian.
+? Short verbs (1st conjugation, one syllable before -t) have their own pattern: es -u, tu —, viņš —, mēs -am, jūs -at, viņi —.
+? The stem often changes: braukt → es braucu, pirkt → es pērku, ēst → es ēdu.
+? k → c in the tu-form and before -am: es braucu, tu brauc, mēs braucam.
+? Irregular: iet (eju), būt (esmu), dot (dodu), ēst (ēdu).
+|# Short verbs
+|  | nākt (come) | braukt (drive) | ēst (eat) | dzert (drink) |
+| es | nāku | braucu | ēdu | dzeru |
+| tu | nāc | brauc | ēd | dzer |
+| viņš / viņa | nāk | brauc | ēd | dzer |
+| mēs | nākam | braucam | ēdam | dzeram |
+| jūs | nākat | braucat | ēdat | dzerat |
+| viņi / viņas | nāk | brauc | ēd | dzer |
+|# More short verbs
+|  | pirkt (buy) | dot (give) | ņemt (take) | likt (put) |
+| es | pērku | dodu | ņemu | lieku |
+| tu | pērc | dod | ņem | liec |
+| viņš / viņa | pērk | dod | ņem | liek |
+| mēs | pērkam | dodam | ņemam | liekam |
+| jūs | pērkat | dodat | ņemat | liekat |
+| viņi / viņas | pērk | dod | ņem | liek |
++ es nāku = I come
++ tu nāc = you come
++ es braucu = I drive / travel
++ mēs braucam = we drive / travel
++ es ēdu = I eat
++ viņš ēd = he eats
++ es dzeru = I drink
++ es pērku = I buy
++ tu pērc = you buy
++ es dodu = I give
++ es ņemu = I take
++ es lieku = I put
+> Es katru dienu braucu ar autobusu. = I go by bus every day.
+> Ko tu ēd? = What are you eating?
+> Mēs dzeram kafiju. = We drink coffee.
+> Viņa pērk maizi. = She is buying bread.
+> Vai tu nāc? = Are you coming?
+
+## A1.1
+@ Mana diena
++ brokastot = to have breakfast
++ vakariņot = to have dinner
++ pusdienot = to have lunch
+> Es ceļos septiņos. = I get up at seven.
+> Pēc darba es atpūšos. = After work I relax.
++ reizi nedēļā = once a week
++ tūlīt = right away
++ divreiz = twice
++ nekad vairs = never again
++ katru rītu = every morning
+> Es katru dienu mācos latviski. = I study Latvian every day.
+> Es nekad nedzeru kafiju vakarā. = I never drink coffee in the evening.
+
+## A2.1
+### Daily life
+# Modālie darbības vārdi | Modal verbs: can, want, may, need
++ Es gribu … = I want …
++ Es negribu … = I don't want …
++ Man vajag … = I need …
++ Man nevajag … = I don't need …
++ Es varu … = I can …
++ Es nevaru … = I can't …
++ Man jā… = I have to …
++ Drīkst? = May I?
++ Nedrīkst = Not allowed
++ Es mīlu … = I love …
++ vajadzēt = to need
++ drīkstēt = to be allowed
++ mācēt = to know how
+> Es gribu dzīvot Latvijā. = I want to live in Latvia.
+> Man jāiet uz darbu. = I have to go to work.
+> Vai drīkst šeit smēķēt? Nē, nedrīkst. = May I smoke here? No, it's not allowed.
+? varēt = can (be able) · gribēt = want · drīkstēt = may (be allowed) · mācēt / prast = know how to
+? vajadzēt = need — the person is in the dative: man vajag, tev vajag.
+? man vajadzētu = I should (soft advice).
+? All are followed by an infinitive: Es varu palīdzēt.
+|# Present
+|  | varēt | gribēt | drīkstēt | mācēt |
+| es | varu | gribu | drīkstu | māku |
+| tu | vari | gribi | drīksti | māki |
+| viņš / viņa | var | grib | drīkst | māk |
+| mēs | varam | gribam | drīkstam | mākam |
+| jūs | varat | gribat | drīkstat | mākat |
+| viņi / viņas | var | grib | drīkst | māk |
++ es varu = I can
++ es nevaru = I can't
++ es gribu = I want
++ vai drīkstu? = may I?
++ es māku peldēt = I can swim (know how)
++ es protu = I know how to
++ man vajag = I need
++ man vajadzētu = I should
++ tev nevajag = you don't need to
+> Vai drīkstu ienākt? = May I come in?
+> Es māku braukt ar mašīnu. = I can drive a car.
+> Man vajag vairāk laika. = I need more time.
+> Tev vajadzētu atpūsties. = You should rest.
+> Šeit nedrīkst stāvēt. = You can't park here.
+
+## A2.1
+@ Salīdzināšana
++ labs = good
++ slikts = bad
++ grūts = difficult / heavy
++ liels – mazs = big – small
++ garš – īss = long – short
++ jauns – vecs = new/young – old
++ labs – slikts = good – bad
++ ātrs – lēns = fast – slow
++ karsts – auksts = hot – cold
++ dārgs – lēts = expensive – cheap
++ viegls – smags = light – heavy
++ pilns – tukšs = full – empty
++ tīrs – netīrs = clean – dirty
+> Šī māja ir veca, bet liela. = This house is old but big.
+> Latviešu valoda ir grūta, bet interesanta. = Latvian is difficult but interesting.
+|# Adjectives
+| base | more (m / f) | most (m / f) |
+| liels (big) | lielāks / lielāka | vislielākais / vislielākā |
+| mazs (small) | mazāks / mazāka | vismazākais / vismazākā |
+| labs (good) | labāks / labāka | vislabākais / vislabākā |
+| jauns (young) | jaunāks / jaunāka | visjaunākais / visjaunākā |
+| dārgs (expensive) | dārgāks / dārgāka | visdārgākais / visdārgākā |
+|# Adverbs
+| base | more | most |
+| ātri (fast) | ātrāk | visātrāk |
+| labi (well) | labāk | vislabāk |
+| daudz (much) | vairāk | visvairāk |
+| maz (little) | mazāk | vismazāk |
++ jaunākā = younger (f)
++ dārgāks = more expensive
+> Rīga ir lielāka nekā Jelgava. = Riga is bigger than Jelgava.
+> Mans brālis ir vecāks par mani. = My brother is older than me.
+> Šis ir vislabākais restorāns pilsētā. = This is the best restaurant in town.
+> Vai jums ir kaut kas lētāks? = Do you have anything cheaper?
+> Runā, lūdzu, lēnāk. = Speak more slowly, please.
+
+## B1.1
+@ Saikļi un garāki teikumi
++ un = and
++ bet = but
+> Es palieku mājās, jo līst. = I'm staying home because it's raining.
+> Ja būs saulains, iesim uz jūru. = If it's sunny, we'll go to the sea.
+|# Linking words
+| word | meaning | example |
+| ka | that | Es zinu, ka … |
+| jo | because | … jo esmu noguris. |
+| ja | if | Ja līs, … |
+| kad | when | Kad atnāksi, … |
+| lai | so that | … lai varētu … |
+| kamēr | while / until | Kamēr tu gatavo, … |
+| tāpēc | so / that's why | …, tāpēc es palieku. |
+| bet | but | …, bet … |
++ Es domāju, ka … = I think that …
++ Es zinu, ka … = I know that …
++ …, jo … = … because …
++ Ja …, tad … = If …, then …
++ Kad …, … = When …, …
++ …, lai … = … so that …
+> Es domāju, ka viņš ir mājās. = I think he's at home.
+> Es palieku mājās, jo esmu slims. = I'm staying home because I'm ill.
+> Ja rīt būs silts, mēs iesim peldēties. = If it's warm tomorrow, we'll go swimming.
+> Kad es biju bērns, es dzīvoju laukos. = When I was a child, I lived in the countryside.
+> Kamēr tu gatavo vakariņas, es uzklāšu galdu. = While you cook dinner, I'll set the table.
+
+## A1.1
+@ Piederības vietniekvārdi
++ mans = my (m)
++ mana = my (f)
++ tavs = your (m)
++ tava = your (f)
++ manējais = mine (m)
++ tavējais = yours (m)
++ mani vecāki = my parents
++ tava māja = your house
++ mūsu dzīvoklis = our flat
++ jūsu vārds = your name
++ viņa mašīna = his car
++ viņas soma = her bag
+> Šī ir mana māja. = This is my house.
+> Kur ir tava soma? = Where is your bag?
+> Mūsu kaķis ir resns. = Our cat is fat.
+? mans (my), tavs (your) and savs (one's own) agree with the noun like adjectives: mans brālis, mana māsa.
+? viņa (his), viņas (her), mūsu (our), jūsu (your pl.), viņu (their) never change.
+? savs = the subject's own: Es ņemu savu somu (I take my bag). Viņš mīl savu sievu = his own wife; viņš mīl viņa sievu = another man's wife!
+|# mans — like an adjective
+|  | m | f |
+| singular | mans draugs | mana draudzene |
+| plural | mani draugi | manas draudzenes |
+| accusative | manu draugu | manu draudzeni |
+| locative | manā mājā | manās mājās |
+|# Never change
+| word | meaning | example |
+| viņa | his | viņa māja |
+| viņas | her | viņas māja |
+| mūsu | our | mūsu māja |
+| jūsu | your (pl. / polite) | jūsu māja |
+| viņu | their | viņu māja |
++ mans dēls = my son
++ mana meita = my daughter
++ tavs tēvs = your father
++ tava māte = your mother
++ savu somu = one's own bag (acc)
++ viņas vīrs = her husband
+> Mans dēls dzīvo Rīgā. = My son lives in Riga.
+> Kāds ir jūsu vārds? = What is your name?
+> Es nevaru atrast savu telefonu. = I can't find my phone.
+> Viņš zvana savai mātei. = He calls his (own) mother.
+> Mūsu bērni iet skolā. = Our children go to school.
+
+## A1.1
+@ Tas, tā, tie, tās
++ šie = these (m)
++ šīs = these (f)
++ viss = everything
++ tāda = such (f)
++ cits = another (m)
+> Kas tas ir? = What is that?
+> Šis ir labs. = This one is good.
+> Viss ir labi. = Everything is fine.
+? šis / šī = this (near) · tas / tā = that, it (far or already mentioned).
+? They change like adjectives: šo māju (acc), šajā mājā (in this house), tajā dienā (on that day).
+? tas also means “it”: Tas ir labi (It's good). Kas tas ir? (What is it?)
+|# šis (this)
+| case | m | f | m pl | f pl |
+| nominative | šis | šī | šie | šīs |
+| accusative | šo | šo | šos | šīs |
+| dative | šim | šai | šiem | šīm |
+| locative | šajā | šajā | šajos | šajās |
+|# tas (that)
+| case | m | f | m pl | f pl |
+| nominative | tas | tā | tie | tās |
+| genitive | tā | tās | to | to |
+| accusative | to | to | tos | tās |
+| dative | tam | tai | tiem | tām |
+| locative | tajā | tajā | tajos | tajās |
++ šis galds = this table
++ šī māja = this house
++ šie cilvēki = these people
++ tas vīrietis = that man
++ tā sieviete = that woman
++ šo grāmatu = this book (acc)
++ šajā pilsētā = in this city
++ tajā dienā = on that day
++ tā pati = the same (f)
+> Šī māja ir ļoti veca. = This house is very old.
+> Es gribu šo kleitu. = I want this dress.
+> Šajā pilsētā ir daudz parku. = There are many parks in this city.
+> Tas ir tas pats cilvēks. = That's the same person.
+
+## A2.1
+@ Pagātne
++ redzēju = I saw
++ strādāju = I worked
+> Vakar es biju Rīgā. = Yesterday I was in Riga.
+> Pagājušajā nedēļā mēs redzējām lāci. = Last week we saw a bear.
+> Pirms gada es dzīvoju Tallinā. = A year ago I lived in Tallinn.
+|# Regular verbs
+|  | strādāt | dzīvot | redzēt |
+| es | strādāju | dzīvoju | redzēju |
+| tu | strādāji | dzīvoji | redzēji |
+| viņš / viņa | strādāja | dzīvoja | redzēja |
+| mēs | strādājām | dzīvojām | redzējām |
+| jūs | strādājāt | dzīvojāt | redzējāt |
+| viņi / viņas | strādāja | dzīvoja | redzēja |
+|# būt and iet
+|  | būt (be) | iet (go) |
+| es | biju | gāju |
+| tu | biji | gāji |
+| viņš / viņa | bija | gāja |
+| mēs | bijām | gājām |
+| jūs | bijāt | gājāt |
+| viņi / viņas | bija | gāja |
++ tu strādāji = you worked
++ viņa dzīvoja = she lived
+> Vakar es strādāju mājās. = Yesterday I worked from home.
+> Mēs bijām Siguldā. = We were in Sigulda.
+> Ko tu darīji nedēļas nogalē? = What did you do at the weekend?
+> Viņa gāja uz veikalu. = She went to the shop.
+|# Past: short verbs
+|  | nākt | braukt | dzert | dot |
+| es | nācu | braucu | dzēru | devu |
+| tu | nāci | brauci | dzēri | devi |
+| viņš / viņa | nāca | brauca | dzēra | deva |
+| mēs | nācām | braucām | dzērām | devām |
+| jūs | nācāt | braucāt | dzērāt | devāt |
+| viņi / viņas | nāca | brauca | dzēra | deva |
+|# Infinitive → I (past)
+| infinitive | es (past) | meaning |
+| ēst | ēdu | I ate |
+| pirkt | pirku | I bought |
+| ņemt | ņēmu | I took |
+| likt | liku | I put |
+| sākt | sāku | I started |
+| teikt | teicu | I said |
++ es nācu = I came
++ viņš brauca = he drove
++ mēs ēdām = we ate
++ tu dzēri = you drank
++ es pirku = I bought
++ viņa deva = she gave
++ es ņēmu = I took
++ viņš teica = he said
+> Vakar mēs braucām uz Jūrmalu. = Yesterday we went to Jūrmala.
+> Ko tu ēdi brokastīs? = What did you eat for breakfast?
+> Viņa nopirka jaunu mēteli. = She bought a new coat.
+> Viņš teica, ka nāks. = He said he would come.
+> Es devu viņam grāmatu. = I gave him a book.
+
+## A2.1
+@ Nākotne
++ braukšu = I will travel
++ mācīšos = I will learn
++ pēc stundas = in an hour
++ es darīšu = I will do
+> Rīt es būšu mājās. = Tomorrow I will be at home.
+> Nākamgad mēs dzīvosim Latvijā. = Next year we will live in Latvia.
+> Es drīz runāšu latviski! = Soon I will speak Latvian!
+? Drop -t from the infinitive and add: es -šu, tu -si, viņš -s, mēs -sim, jūs -siet, viņi -s
+? strādāt → strādāšu · būt → būšu · iet → iešu
+|# Future
+|  | strādāt | būt | iet |
+| es | strādāšu | būšu | iešu |
+| tu | strādāsi | būsi | iesi |
+| viņš / viņa | strādās | būs | ies |
+| mēs | strādāsim | būsim | iesim |
+| jūs | strādāsiet | būsiet | iesiet |
+| viņi / viņas | strādās | būs | ies |
++ es strādāšu = I will work
++ mēs iesim = we will go
++ es redzēšu = I will see
+> Rīt es strādāšu. = Tomorrow I will work.
+> Mēs iesim uz kino. = We will go to the cinema.
+> Kad tu būsi mājās? = When will you be home?
+
+## A1.1
+@ Lietvārdi
+|# Endings
+| ending | gender | example |
+| -s | m | galds (table) |
+| -š | m | kaimiņš (neighbour) |
+| -is | m | brālis (brother) |
+| -us | m | tirgus (market) |
+| -a | f | māja (house) |
+| -e | f | upe (river) |
+| -s (few) | f | nakts (night) |
+> Galds ir liels. = The table is big.
+> Māja ir liela. = The house is big.
+> Nakts ir gara. = The night is long.
+|# Singular → plural
+| singular | plural | ending |
+| galds (table) | galdi | -s → -i |
+| kaimiņš (neighbour) | kaimiņi | -š → -i |
+| brālis (brother) | brāļi | -is → -i |
+| tirgus (market) | tirgi | -us → -i |
+| māja (house) | mājas | -a → -as |
+| upe (river) | upes | -e → -es |
+| nakts (night) | naktis | -s (f) → -is |
++ galdi = tables (m pl)
++ brāļi = brothers (m pl)
++ mājas = houses (f pl)
++ upes = rivers (f pl)
++ naktis = nights (f pl)
++ grāmatas = books (f pl)
+> Man ir divi brāļi. = I have two brothers.
+> Grāmatas ir uz galda. = The books are on the table.
+> Bērni ir skolā. = The children are at school.
+> Durvis ir vaļā. = The door is open.
+> Naktis ir garas. = The nights are long.
+
+## A1.2
+@ Akuzatīvs
+? The thing you see, buy, eat or read is the object — it takes the accusative.
+? Singular: -s / -š / -us / -a → -u · -is / -e / -s (f) → -i
+? Plural: m -us · f -as / -es / -is
+? Question word: ko? (what? whom?) — Ko tu lasi? (What are you reading?)
+|# Nominative → accusative
+| nominative | accusative | example |
+| galds | galdu | Es redzu galdu. |
+| tirgus | tirgu | Es redzu tirgu. |
+| māja | māju | Es pērku māju. |
+| brālis | brāli | Es redzu brāli. |
+| upe | upi | Es redzu upi. |
+| nakts | nakti | Es atceros to nakti. |
+| draugi | draugus | Es gaidu draugus. |
+| grāmatas | grāmatas | Es lasu grāmatas. |
++ kafiju = coffee (acc · f)
++ tēju = tea (acc · f)
++ maizi = bread (acc · f)
++ pienu = milk (acc · m)
++ ūdeni = water (acc · m)
++ grāmatu = a book (acc · f)
++ filmu = a film (acc · f)
++ draugu = a friend (acc · m)
++ draugus = friends (acc · m pl)
+> Es dzeru kafiju. = I drink coffee.
+> Viņš lasa grāmatu. = He is reading a book.
+> Mēs skatāmies filmu. = We are watching a film.
+> Es gaidu draugu. = I'm waiting for a friend.
+> Ko tu pērc? = What are you buying?
+> Viņa ēd maizi ar sviestu. = She eats bread with butter.
+
+## A2.2
+@ Visi locījumi
+? Latvian nouns change their ending to show their role. These five cases cover most daily speech.
+? Nominative = subject (who? what?) · Genitive = of / whose · Dative = to whom · Accusative = object (whom? what?) · Locative = where (in / at)
+? Look at the ending of the dictionary form (-s, -is, -a, -e) and learn that pattern.
+|# galds (m, -s)
+| case | singular | plural |
+| nominative | galds | galdi |
+| genitive | galda | galdu |
+| dative | galdam | galdiem |
+| accusative | galdu | galdus |
+| locative | galdā | galdos |
+|# brālis (m, -is)
+| case | singular | plural |
+| nominative | brālis | brāļi |
+| genitive | brāļa | brāļu |
+| dative | brālim | brāļiem |
+| accusative | brāli | brāļus |
+| locative | brālī | brāļos |
+|# māja (f, -a)
+| case | singular | plural |
+| nominative | māja | mājas |
+| genitive | mājas | māju |
+| dative | mājai | mājām |
+| accusative | māju | mājas |
+| locative | mājā | mājās |
+|# upe (f, -e)
+| case | singular | plural |
+| nominative | upe | upes |
+| genitive | upes | upju |
+| dative | upei | upēm |
+| accusative | upi | upes |
+| locative | upē | upēs |
++ galda = of the table (genitive)
++ galdam = to the table (dative)
++ galdu = table (object, accusative)
++ galdā = in / on the table (locative)
++ mājai = to the house (dative)
++ māju = house (object, accusative)
++ mājā = in the house (locative)
+> Galds ir virtuvē. = The table is in the kitchen.
+> Es pērku galdu. = I'm buying a table.
+> Brāļa māja ir liela. = My brother's house is big.
+> Es dodu brālim grāmatu. = I give my brother a book.
+
+## A1.2
+@ Prievārdi: pirmie soļi
+|# Examples
+| place | to (uz) | from (no) |
+| Rīga | uz Rīgu | no Rīgas |
+| darbs | uz darbu | no darba |
+| skola | uz skolu | no skolas |
+| veikals | uz veikalu | no veikala |
+| mājas | uz mājām | no mājām |
++ uz Rīgu = to Riga
++ no Rīgas = from Riga
++ no darba = from work
+> Es eju uz darbu. = I'm going to work.
+> Es nāku no darba. = I'm coming from work.
+> Viņš ir no Indonēzijas. = He is from Indonesia.
+
+## A2.2
+@ Atgriezeniskie darbības vārdi
+? Verbs ending in -ties are done to or for yourself: mazgāties (to wash oneself), saukties (to be called).
+? Present endings: es -os, tu -ies, viņš -as, mēs -amies, jūs -aties, viņi -as
+|# Present tense
+|  | mazgāties (wash) | celties (get up) | saukties (be called) |
+| es | mazgājos | ceļos | saucos |
+| tu | mazgājies | celies | saucies |
+| viņš / viņa | mazgājas | ceļas | saucas |
+| mēs | mazgājamies | ceļamies | saucamies |
+| jūs | mazgājaties | ceļaties | saucaties |
+| viņi / viņas | mazgājas | ceļas | saucas |
++ es mazgājos = I wash (myself)
++ es ceļos = I get up
++ es saucos = I am called
++ tu celies = you get up
++ mēs ceļamies = we get up
++ viņi satiekas = they meet
+> Es saucos Rosi. = My name is Rosi.
+> Es mazgājos no rīta. = I wash in the morning.
+> Viņi satiekas kafejnīcā. = They meet in a café.
+? Past: es -os, tu -ies, viņš -ās, mēs -āmies, jūs -āties, viņi -ās → es mācījos (I studied).
+? Future: es -šos, tu -sies, viņš -sies, mēs -simies, jūs -sieties, viņi -sies → es mācīšos.
+? Negative: ne- in front: es nemācos, es nemācījos.
+|# mācīties (learn)
+|  | present | past | future |
+| es | mācos | mācījos | mācīšos |
+| tu | mācies | mācījies | mācīsies |
+| viņš / viņa | mācās | mācījās | mācīsies |
+| mēs | mācāmies | mācījāmies | mācīsimies |
+| jūs | mācāties | mācījāties | mācīsieties |
+| viņi / viņas | mācās | mācījās | mācīsies |
+|# celties (get up)
+|  | present | past | future |
+| es | ceļos | cēlos | celšos |
+| tu | celies | cēlies | celsies |
+| viņš / viņa | ceļas | cēlās | celsies |
++ es mācījos = I studied
++ es mācīšos = I will study
++ viņa cēlās = she got up
++ mēs satikāmies = we met
++ es priecājos = I am glad
++ es apprecējos = I got married
++ viņi atpūtīsies = they will rest
++ es neuztraucos = I'm not worried
+> Es mācījos latviešu valodu divus gadus. = I studied Latvian for two years.
+> Mēs satikāmies kafejnīcā. = We met in a café.
+> Rīt es celšos agri. = Tomorrow I will get up early.
+
+## A2.2
+@ Vajadzības izteiksme
+? To say “have to”: person in the dative + jā + the viņš-form of the verb: man jāstrādā.
+? The thing you must do stays in the nominative: Man jāpērk maize (I have to buy bread).
+? Don't have to: man nav jā…: Tev nav jāmaksā.
+|# man jāstrādā (I have to work)
+| person | have to | don't have to |
+| es | man jāstrādā | man nav jāstrādā |
+| tu | tev jāstrādā | tev nav jāstrādā |
+| viņš / viņa | viņam / viņai jāstrādā | viņam / viņai nav jāstrādā |
+| mēs | mums jāstrādā | mums nav jāstrādā |
+| jūs | jums jāstrādā | jums nav jāstrādā |
+| viņi | viņiem jāstrādā | viņiem nav jāstrādā |
++ man jāmācās = I have to study
++ mums jāceļas = we have to get up
++ man nav jāstrādā = I don't have to work
+> Tev nav jāmaksā. = You don't have to pay.
+> Man jāmācās latviešu valoda. = I have to learn Latvian.
+> Man jāpērk maize. = I have to buy bread.
+
+## A2.1
+@ Datīvs
+? Dative = the receiver: dot draugam (give to a friend), zvanīt mammai (call mum).
+? Singular: -s → -am · -is → -im · -us → -um · -a → -ai · -e → -ei · -s (f) → -ij
+? Plural: m -iem · f -ām / -ēm / -īm
+? Many feelings use the dative: man patīk, man garšo, man sāp galva, man ir auksti.
+|# Dative endings
+| nominative | dative sg | dative pl |
+| draugs | draugam | draugiem |
+| brālis | brālim | brāļiem |
+| tirgus | tirgum | tirgiem |
+| māsa | māsai | māsām |
+| upe | upei | upēm |
+| nakts | naktij | naktīm |
+|# Verbs + dative
+| verb | example | meaning |
+| dot | dot draugam | give to a friend |
+| zvanīt | zvanīt mammai | call mum |
+| palīdzēt | palīdzēt kaimiņam | help a neighbour |
+| rakstīt | rakstīt skolotājai | write to the teacher |
+| ticēt | ticēt brālim | believe your brother |
+| pateikt | pateikt bērniem | tell the children |
++ draugam = to a friend (dat · m)
++ mammai = to mum (dat · f)
++ bērniem = to the children (dat pl)
++ kaimiņam = (to) the neighbour (dat · m)
++ man sāp galva = I have a headache
++ man ir auksti = I'm cold
++ man ir karsti = I'm hot
++ man ir žēl = I'm sorry
+> Es zvanu mammai katru dienu. = I call mum every day.
+> Viņš palīdz kaimiņam. = He helps the neighbour.
+> Es uzdāvināju māsai ziedus. = I gave my sister flowers.
+> Kam tu raksti? = Who are you writing to?
+> Bērniem patīk saldējums. = Children like ice cream.
+
+## A2.1
+@ Ģenitīvs
+? Genitive = “of”. It comes BEFORE the noun: brāļa mašīna (brother's car), Latvijas karogs (the flag of Latvia).
+? Singular: -s → -a · -is → -a (with softening) · -us → -us · -a → -as · -e → -es · -s (f) → -s
+? Plural: -u for all (galdu, māju, upju).
+? Use it after amounts: glāze ūdens, kilograms ābolu, daudz cilvēku.
+? Use it after nav (there is no): Man nav laika. Nav maizes.
+|# Genitive endings
+| nominative | genitive sg | genitive pl |
+| draugs | drauga | draugu |
+| brālis | brāļa | brāļu |
+| tirgus | tirgus | tirgu |
+| māsa | māsas | māsu |
+| upe | upes | upju |
+| nakts | nakts | nakšu |
++ brāļa mašīna = my brother's car
++ Annas māja = Anna's house
++ Latvijas karogs = the flag of Latvia
++ Rīgas centrs = the centre of Riga
++ tase kafijas = a cup of coffee
++ nav naudas = there is no money
+> Mana drauga sieva ir latviete. = My friend's wife is Latvian.
+> Lūdzu, glāzi ūdens. = A glass of water, please.
+> Man šodien nav laika. = I have no time today.
+
+## A2.1
+@ Personvietniekvārdi visos locījumos
+|# Personal pronouns
+|  | nom | gen | dat | acc | loc |
+| I | es | manis | man | mani | manī |
+| you | tu | tevis | tev | tevi | tevī |
+| he | viņš | viņa | viņam | viņu | viņā |
+| she | viņa | viņas | viņai | viņu | viņā |
+| we | mēs | mūsu | mums | mūs | mūsos |
+| you pl. | jūs | jūsu | jums | jūs | jūsos |
+| they (m) | viņi | viņu | viņiem | viņus | viņos |
+| they (f) | viņas | viņu | viņām | viņas | viņās |
+| oneself | — | sevis | sev | sevi | sevī |
++ ar mani = with me
++ bez tevis = without you
++ par sevi = about oneself
+> Vai tu mani dzirdi? = Can you hear me?
+> Nāc ar mani! = Come with me!
+> Es nevaru dzīvot bez tevis. = I can't live without you.
+> Pastāsti par sevi. = Tell me about yourself.
+> Ko tu gaidi? = Who are you waiting for?
+
+## A2.1
+@ Prievārdi un locījumi
+|# Which case?
+| preposition | singular | plural |
+| ar (with) | ar draugu | ar draugiem |
+| par (about) | par filmu | par filmām |
+| no (from) | no Rīgas | no mājām |
+| pie (at) | pie ārsta | pie ārstiem |
+| bez (without) | bez cukura | bez bērniem |
+| pēc (after) | pēc darba | pēc lekcijām |
+| līdz (until) | līdz rītam | līdz brīvdienām |
+| uz (on) | uz galda | uz galdiem |
+| uz (to) | uz veikalu | uz veikaliem |
++ par mani = about me
++ pa ielu = along the street
++ pēc darba = after work
++ pirms brokastīm = before breakfast
++ zem gultas = under the bed
++ slimības dēļ = because of illness
+> Es braucu uz darbu ar velosipēdu. = I go to work by bike.
+> Pēc darba es eju pie drauga. = After work I go to a friend's.
+> Mēs runājām par filmu. = We talked about the film.
+> Kaķis guļ zem gultas. = The cat is sleeping under the bed.
+> Es strādāju līdz pieciem. = I work until five.
+> Viņš nenāca slimības dēļ. = He didn't come because of illness.
+
+## A2.2
+@ Pavēles izteiksme
+? tu-command = the tu-form of the present: Nāc! Ej! Strādā! Lasi!
+? jūs-command (plural / polite) = -iet: Nāciet! Ejiet! Strādājiet! Lasiet!
+? Let's … = mēs-form, often future: Ejam! Iesim! Brauksim!
+? Let him / let them = lai + present: Lai viņš nāk!
+? Don't: ne- in front: Nenāc! Nerunājiet!
+? Reflexive: -ies / -ieties: Mācies! Apsēdieties!
+|# Commands
+| infinitive | tu | jūs | let's |
+| nākt | nāc! | nāciet! | nāksim! |
+| iet | ej! | ejiet! | iesim! |
+| runāt | runā! | runājiet! | runāsim! |
+| lasīt | lasi! | lasiet! | lasīsim! |
+| dot | dod! | dodiet! | dosim! |
+| apsēsties | apsēdies! | apsēdieties! | apsēdīsimies! |
++ Ejiet iekšā! = Go in! (pl.)
++ Neuztraucies! = Don't worry!
++ Iesim! = Let's go!
++ Lai viņš zvana! = Let him call!
+> Runājiet lēnāk, lūdzu. = Speak more slowly, please.
+> Neaizmirsti atslēgas! = Don't forget the keys!
+> Iesim uz kino! = Let's go to the cinema!
+> Pagaidi mani! = Wait for me!
+
+## B2.1
+@ Īpašības vārdu noteiktā galotne
+? Short form (liels) = “a big …” · long form (lielais) = “THE big …”, something known.
+? Use the long form after šis / tas, after possessives and after a genitive: mans jaunais dzīvoklis, šī mazā istaba, Rīgas vecākā iela.
+? Superlatives are always long: vislabākais.
+? Addressing people: Mīļā Anna! Dārgie draugi!
+|# Long form — m
+| case | singular | plural |
+| nominative | lielais | lielie |
+| genitive | lielā | lielo |
+| dative | lielajam | lielajiem |
+| accusative | lielo | lielos |
+| locative | lielajā | lielajos |
+|# Long form — f
+| case | singular | plural |
+| nominative | lielā | lielās |
+| genitive | lielās | lielo |
+| dative | lielajai | lielajām |
+| accusative | lielo | lielās |
+| locative | lielajā | lielajās |
++ jaunais dzīvoklis = the new flat
++ mans jaunais dzīvoklis = my new flat
++ lielajā pilsētā = in the big city
++ vecais tirgus = the old market
++ baltā māja = the white house
++ Dārgie draugi! = Dear friends!
++ Mīļā mamma! = Dear mum!
+> Mans jaunais dzīvoklis ir centrā. = My new flat is in the centre.
+> Es dzīvoju lielajā zilajā mājā. = I live in the big blue house.
+> Vai tu redzēji to jauno filmu? = Did you see that new film?
+> Ņem sarkano kleitu, nevis zilo! = Take the red dress, not the blue one!
+
+## A2.1
+@ Apstākļa vārdi
+|# Adjective → adverb
+| adjective | adverb | meaning |
+| ātrs | ātri | fast |
+| lēns | lēni | slowly |
+| labs | labi | well |
+| slikts | slikti | badly |
+| skaļš | skaļi | loudly |
+| kluss | klusi | quietly |
+| latviešu | latviski | in Latvian |
++ viegli = easily
++ grūti = with difficulty
+> Viņš runā ļoti ātri. = He speaks very fast.
+> Vai jūs runājat latviski? = Do you speak Latvian?
+> Šodien ir auksti. = It's cold today.
+> Lūdzu, runājiet klusāk. = Please speak more quietly.
+> Man ir grūti saprast. = It's hard for me to understand.
+
+## A2.2
+@ Lietvārdu deklinācijas
+|# Masculine — singular
+| case | 1st galds | 2nd brālis | 3rd tirgus |
+| nominative | galds | brālis | tirgus |
+| genitive | galda | brāļa | tirgus |
+| dative | galdam | brālim | tirgum |
+| accusative | galdu | brāli | tirgu |
+| locative | galdā | brālī | tirgū |
+|# Masculine — plural
+| case | 1st | 2nd | 3rd |
+| nominative | galdi | brāļi | tirgi |
+| genitive | galdu | brāļu | tirgu |
+| dative | galdiem | brāļiem | tirgiem |
+| accusative | galdus | brāļus | tirgus |
+| locative | galdos | brāļos | tirgos |
+|# Feminine — singular
+| case | 4th māja | 5th upe | 6th nakts |
+| nominative | māja | upe | nakts |
+| genitive | mājas | upes | nakts |
+| dative | mājai | upei | naktij |
+| accusative | māju | upi | nakti |
+| locative | mājā | upē | naktī |
+|# Feminine — plural
+| case | 4th | 5th | 6th |
+| nominative | mājas | upes | naktis |
+| genitive | māju | upju | nakšu |
+| dative | mājām | upēm | naktīm |
+| accusative | mājas | upes | naktis |
+| locative | mājās | upēs | naktīs |
+> Es dzīvoju vecā mājā pie upes. = I live in an old house by the river.
+> Mežā mēs redzējām lāci. = We saw a bear in the forest.
+> Siguldā ir skaista pils. = There is a beautiful castle in Sigulda.
+> Vai tev garšo medus? = Do you like honey?
+> Visu nakti lija lietus. = It rained all night.
+
+## B1.1
+@ Līdzskaņu mija
+|# Nouns
+| nominative | changes to | where |
+| brālis | brāļa, brāļi | 2nd decl. gen sg / plural |
+| lācis | lāča, lāči | 2nd decl. |
+| latvietis | latvieša, latvieši | 2nd decl. |
+| zirgs → zirdziņš | g → dz | diminutive |
+| upe | upju | 5th decl. gen pl |
+| zeme | zemju | 5th decl. gen pl |
+| meitene | meiteņu | 5th decl. gen pl |
+| māte | māšu | 5th decl. gen pl |
+| nakts | nakšu | 6th decl. gen pl |
+| sirds | siržu | 6th decl. gen pl |
+|# Verbs
+| infinitive | change | present |
+| celt (lift) | l → ļ | es ceļu |
+| sēdēt (sit) | d → ž | es sēžu |
+| braukt (drive) | k → c | tu brauc |
+| gulēt (lie, sleep) | l → ļ | es guļu |
+| kāpt (climb) | p → pj | es kāpju |
+| lūgt (ask) | g → dz | tu lūdz |
++ brāļa = of the brother
++ latvieši = Latvians
++ lāči = bears
++ zemju = of lands (gen pl)
++ meiteņu = of girls (gen pl)
++ māšu = of mothers (gen pl)
++ siržu = of hearts (gen pl)
++ tu lūdz = you ask
++ viesa = of the guest (no change)
++ tēta = of dad (no change)
+> Mana brāļa dzīvoklis ir Āgenskalnā. = My brother's flat is in Āgenskalns.
+> Latvieši mīl dziedāt. = Latvians love singing.
+> Klasē ir desmit meiteņu. = There are ten girls in the class.
+> Tu vienmēr lūdz palīdzību. = You always ask for help.
+
+## B1.1
+@ Darbības vārdi ar priedēkļiem
+? Prefixes change the meaning and usually show the action is COMPLETE: rakstīt (write) → uzrakstīt (write, finished).
+? ne- comes in front of the prefix: atnāca → neatnāca. Debitive: jāatnāk.
+? iet / nākt / braukt + prefix give direction: ienākt (come in), iziet (go out), aizbraukt (drive away).
+|# The 10 prefixes
+| prefix | idea | example |
+| aiz- | away, behind, closed | aiziet (leave), aizvērt (close) |
+| at- | here, back, open | atnākt (arrive), atdot (give back), atvērt (open) |
+| ie- | in, start | ienākt (come in), iemīlēties (fall in love) |
+| iz- | out, fully | iziet (go out), izlasīt (read through) |
+| no- | down, off, done | nokāpt (climb down), nopirkt (buy) |
+| pa- | a little, under | paēst (have a bite), palikt (stay) |
+| pār- | across, over, home | pāriet (cross), pārnākt (come home) |
+| pie- | to, up to, add | pienākt (come up), pierakstīt (write down) |
+| sa- | together, complete | sanākt (gather), saprast (understand) |
+| uz- | up, on, done | uzkāpt (climb up), uzrakstīt (write) |
++ ienākt = to come in
++ pārnākt = to come home
+> Ienāciet, lūdzu! = Come in, please!
+> Viņš aizgāja bez atvadām. = He left without saying goodbye.
+> Es izlasīju visu grāmatu. = I read the whole book.
+> Aizver logu, lūdzu! = Close the window, please!
+> Kad tu pārnāksi mājās? = When will you come home?
+> Viņa vēl nav atnākusi. = She hasn't arrived yet.
+
+## B1.1
+@ Saliktie laiki
+? Perfect = būt + past active participle: es esmu strādājis (I have worked).
+? The participle agrees with the subject: -is (m), -usi (f), -uši (m pl), -ušas (f pl).
+? Make it from the past: strādāju → strādājis · gāju → gājis · nācu → nācis · biju → bijis
+? Past perfect: biju strādājis (I had worked) · Future perfect: būšu strādājis (I will have worked).
+? Use it for experience and results: Vai tu esi bijis Liepājā? (Have you ever been …?)
+|# Participle forms
+| verb | m | f | m pl | f pl |
+| būt | bijis | bijusi | bijuši | bijušas |
+| iet | gājis | gājusi | gājuši | gājušas |
+| nākt | nācis | nākusi | nākuši | nākušas |
+| strādāt | strādājis | strādājusi | strādājuši | strādājušas |
+| lasīt | lasījis | lasījusi | lasījuši | lasījušas |
+| redzēt | redzējis | redzējusi | redzējuši | redzējušas |
+| ēst | ēdis | ēdusi | ēduši | ēdušas |
+| dzert | dzēris | dzērusi | dzēruši | dzērušas |
+|# Perfect of būt
+|  | m | f |
+| es | esmu bijis | esmu bijusi |
+| tu | esi bijis | esi bijusi |
+| viņš / viņa | ir bijis | ir bijusi |
+| mēs | esam bijuši | esam bijušas |
+| jūs | esat bijuši | esat bijušas |
+| viņi / viņas | ir bijuši | ir bijušas |
++ esmu bijis = I have been (m)
++ esmu bijusi = I have been (f)
++ esi redzējis? = have you seen? (m)
++ ir atnākusi = has arrived (f)
++ esam ēduši = we have eaten
++ biju aizmirsis = I had forgotten (m)
++ būšu pabeigusi = I will have finished (f)
++ nekad neesmu = I have never
+> Vai tu esi bijis Liepājā? = Have you been to Liepāja? (m)
+> Es nekad neesmu ēdusi pelēkos zirņus. = I have never eaten grey peas. (f)
+> Viņš jau ir aizgājis. = He has already left.
+> Kad mēs atnācām, viņi jau bija paēduši. = When we arrived, they had already eaten.
+> Līdz piektdienai es būšu pabeigusi darbu. = By Friday I will have finished the work. (f)
+
+## B1.1
+@ Vēlējuma izteiksme
+|# Conditional
+| infinitive | conditional | meaning |
+| būt | būtu | would be |
+| iet | ietu | would go |
+| braukt | brauktu | would drive |
+| gribēt | gribētu | would like |
+| varēt | varētu | could |
+| vajadzēt | vajadzētu | should |
+| dzīvot | dzīvotu | would live |
+| mācīties | mācītos | would study |
++ tev vajadzētu = you should
++ es nezinātu = I wouldn't know
+> Es gribētu kafiju ar pienu. = I'd like a coffee with milk.
+> Ja man būtu vairāk naudas, es ceļotu. = If I had more money, I would travel.
+> Ja es būtu tu, es piezvanītu. = If I were you, I would call.
+> Būtu jauki satikties. = It would be nice to meet.
+
+## B2.2
+@ Vajadzības izteiksmes formas
+? Must = dative + (būt) + jā + verb. Change būt to change the tense.
+? present: man jāstrādā · past: man bija jāstrādā · future: man būs jāstrādā · would have to: man būtu jāstrādā
+? Make jā- from the viņš-form of the present: viņš lasa → jālasa, viņš brauc → jābrauc, viņš pērk → jāpērk. Exception: būt → jābūt.
+? The thing to be done is in the nominative: Man jāpērk biļete.
+|# man jā…
+| tense | form | meaning |
+| present | man jāstrādā | I have to work |
+| past | man bija jāstrādā | I had to work |
+| future | man būs jāstrādā | I will have to work |
+| conditional | man būtu jāstrādā | I would have to / should work |
+| negative | man nav jāstrādā | I don't have to work |
+|# viņš-form → jā-
+| infinitive | viņš … | debitive |
+| lasīt | lasa | jālasa |
+| braukt | brauc | jābrauc |
+| pirkt | pērk | jāpērk |
+| iet | iet | jāiet |
+| mācīties | mācās | jāmācās |
+| būt | ir | jābūt |
++ man bija jāgaida = I had to wait
++ mums būs jābrauc = we will have to go
++ tev būtu jāatpūšas = you should rest
++ jums nav jāmaksā = you don't have to pay
++ viņam jāpērk biļete = he has to buy a ticket
++ man jābūt mājās = I have to be at home
+> Rīt mums būs agri jāceļas. = Tomorrow we will have to get up early.
+> Tev būtu jāaiziet pie ārsta. = You should go to the doctor.
+> Šodien man nav jāiet uz darbu. = Today I don't have to go to work.
+> Man jāpērk jauns telefons. = I have to buy a new phone.
+
+## B1.2
+@ Attieksmes palīgteikumi
+|# kurš / kura
+| case | m | f | m pl | f pl |
+| nominative | kurš | kura | kuri | kuras |
+| genitive | kura | kuras | kuru | kuru |
+| dative | kuram | kurai | kuriem | kurām |
+| accusative | kuru | kuru | kurus | kuras |
+| locative | kurā | kurā | kuros | kurās |
++ cilvēks, kas … = the person who …
++ grāmata, kuru es lasu = the book I'm reading
++ māja, kurā es dzīvoju = the house I live in
++ draugs, kuram es zvanīju = the friend I called
++ sieviete, kuras vīrs … = the woman whose husband …
++ pilsēta, no kuras es esmu = the city I'm from
++ viss, ko … = everything that …
++ tas, kas … = what … / the thing that …
+> Grāmata, kuru es lasu, ir ļoti interesanta. = The book I'm reading is very interesting.
+> Māja, kurā es dzīvoju, ir veca. = The house I live in is old.
+> Sieviete, kuras dēls ir ārsts, dzīvo blakus. = The woman whose son is a doctor lives next door.
+
+## B1.2
+@ Noliegums: neviens, nekas
+|# Ne-words
+| word | meaning | example |
+| neviens | nobody | Neviens nenāca. |
+| nekas | nothing | Nekas nenotika. |
+| neko | nothing (acc) | Es neko nezinu. |
+| nekur | nowhere | Es nekur neeju. |
+| nekad | never | Es nekad nesmēķēju. |
+| nekāds | no (kind of) | Nav nekādu problēmu. |
+| ne … ne | neither … nor | Ne es, ne tu. |
++ nevienu = nobody (acc)
++ neko = nothing (acc)
++ vairs ne… = not anymore
++ vēl ne… = not yet
+> Es neko nesaprotu. = I don't understand anything.
+> Neviens man nezvanīja. = Nobody called me.
+> Šodien es nekur neiešu. = I'm not going anywhere today.
+> Es nekad neesmu bijis Ventspilī. = I have never been to Ventspils.
+> Es vairs nestrādāju tur. = I don't work there anymore.
+
+## B1.2
+@ Nenoteiktie vietniekvārdi
+|# some- and any-
+| question | some- | any- |
+| kas (what) | kaut kas | jebkas |
+| kur (where) | kaut kur | jebkur |
+| kad (when) | kaut kad | jebkad |
+| kā (how) | kaut kā | jebkā |
+| kurš (which) | kāds | jebkurš |
++ kaut ko = something (acc)
++ dažas = some, a few (f)
++ visi = everyone (m)
+> Kāds klauvē pie durvīm. = Someone is knocking at the door.
+> Vai tev kaut ko vajag? = Do you need anything?
+> Es kaut kur esmu redzējis šo cilvēku. = I've seen this person somewhere.
+> Jūs varat sēdēt jebkur. = You can sit anywhere.
+> Daži cilvēki runā tikai krieviski. = Some people speak only Russian.
+
+## A2.2
+@ Uzrunas locījums
+|# Addressing
+| situation | form | meaning |
+| a friend | Jāni! / Anna! | Jānis / Anna |
+| family | Mamm! Tēt! | Mum! Dad! |
+| endearment | Mīļā! Mīļais! | Darling! (f / m) |
+| a stranger | Atvainojiet, kungs! | Excuse me, sir! |
+| a letter | Cienījamā kundze! | Dear Madam |
+| a group | Dārgie draugi! | Dear friends |
++ Jāni! = Jānis! (calling)
++ Pēteri! = Pēteris! (calling)
++ Mamm! = Mum!
++ Tēt! = Dad!
++ jaunkundze = miss
++ Cienījamā kundze! = Dear Madam! (formal)
++ Cienījamais kungs! = Dear Sir! (formal)
++ Godātie kolēģi! = Dear colleagues!
+> Jāni, nāc ēst! = Jānis, come and eat!
+> Mamm, kur ir mana jaka? = Mum, where's my jacket?
+> Cienījamā Bērziņa kundze! = Dear Mrs Bērziņa,
+> Dārgie draugi, paldies, ka atnācāt! = Dear friends, thank you for coming!
+
+## B1.2
+@ Oficiāla vēstule
+? Formal opening: Labdien! or Cienījamā … kundze! / Cienījamais … kungs! — use jūs.
+? Informal: Sveiki! / Čau, Anna! — use tu.
+? Formal ending: Ar cieņu, (With respect) + your name · Informal: Ar sveicieniem, / Uz tikšanos! / Čau!
+? Useful: Paldies par Jūsu vēstuli. Pielikumā sūtu … Gaidīšu atbildi.
+? In formal letters Jūs, Jums, Jūsu are often capitalised.
+|# Building blocks
+| part | formal | informal |
+| greeting | Labdien! | Sveiki! / Čau! |
+| thanks | Paldies par Jūsu vēstuli. | Paldies par ziņu! |
+| request | Lūdzu, atsūtiet … | Atsūti, lūdzu, … |
+| ending | Ar cieņu, | Ar sveicieniem, / Uz tikšanos! |
++ Labdien! = Good day! (e-mail opening)
++ Paldies par Jūsu vēstuli = Thank you for your letter
++ Pielikumā sūtu … = Attached I'm sending …
++ Gaidīšu atbildi = I look forward to your reply
++ Lūdzu, apstipriniet = Please confirm
++ Uz tikšanos! = See you!
+> Labdien! Es vēlos pieteikties latviešu valodas kursiem. = Hello! I would like to sign up for a Latvian language course.
+> Pielikumā sūtu savu CV. = Please find my CV attached.
+> Lūdzu, apstipriniet, ka saņēmāt manu vēstuli. = Please confirm that you received my letter.
+> Diemžēl rīt es nevarēšu atnākt. = Unfortunately I won't be able to come tomorrow.
+> Paldies par ātro atbildi! = Thank you for the quick reply!
+
+## B1.2
+@ Ciešamā kārta
+? Passive = tikt + past passive participle (-ts / -ta): Māja tiek celta (The house is being built).
+? tikt: tiek (is being) · tika (was) · tiks (will be).
+? Result / state: būt + participle: Māja ir uzcelta (The house is built).
+? By whom: in Latvian usually left out, or use a genitive: Grāmata, ko uzrakstījis …
+? Participle from the infinitive: -t → -ts / -ta: celt → celts, rakstīt → rakstīts, pārdot → pārdots.
+|# Process vs. state
+| tense | process (tikt) | state (būt) |
+| present | tiek celta | ir uzcelta |
+| past | tika celta | bija uzcelta |
+| future | tiks celta | būs uzcelta |
+|# -ts participle
+| verb | m | f | m pl | f pl |
+| celt (build) | celts | celta | celti | celtas |
+| rakstīt (write) | rakstīts | rakstīta | rakstīti | rakstītas |
+| atvērt (open) | atvērts | atvērta | atvērti | atvērtas |
+| slēgt (close) | slēgts | slēgta | slēgti | slēgtas |
+| pārdot (sell) | pārdots | pārdota | pārdoti | pārdotas |
++ tika uzcelta = was built (f)
++ tiks atvērts = will be opened (m)
++ ir slēgts = is closed (m)
++ ir pārdots = is sold (m)
++ bija aizliegts = was forbidden
++ tiek runāts = it is said / spoken
++ Aizliegts! = Forbidden!
+> Brīvības piemineklis tika uzcelts 1935. gadā. = The Freedom Monument was built in 1935.
+> Jaunā skola tiks atvērta septembrī. = The new school will be opened in September.
+> Dzīvoklis jau ir pārdots. = The flat is already sold.
+> Šeit tiek runāts latviski. = Latvian is spoken here.
+
+## B1.2
+@ Divdabji
+? Past participles work as adjectives: pazudis (lost), salauzts (broken), pagājušais (last, past).
+? Active -is / -usi = the one who did: aizmigušais bērns (the child who fell asleep).
+? Passive -ts / -ta = the thing that was done to: salauzta roka (a broken arm), cepts kartupelis (a fried potato).
+? They take long forms too: pagājušajā nedēļā (last week), iepriekšminētais (the above-mentioned).
+|# Common participle adjectives
+| participle | from | meaning |
+| pagājušais | paiet | last (week / year) |
+| nākamais | nākt | next |
+| salauzts | salauzt | broken |
+| pazudis | pazust | lost, missing |
+| noguris | nogurt | tired |
+| precējies | precēties | married (m) |
+| aizņemts | aizņemt | busy, taken |
+| ceptas | cept | fried (f pl) |
++ nākamajā nedēļā = next week
++ pazudis suns = a lost dog
++ salauzta roka = a broken arm
++ vārītas olas = boiled eggs
++ ceptas zivis = fried fish
+> Es esmu ļoti nogurusi. = I'm very tired. (f)
+> Vai jūs esat precējies? = Are you married? (m)
+> Pagājušajā gadā mēs bijām Itālijā. = Last year we were in Italy.
+> Šī vieta ir aizņemta. = This seat is taken.
+> Pazudis kaķis! Lūdzu, zvaniet! = Lost cat! Please call!
+
+## B2.2
+@ Divdabju sistēma
+? -ošs / -oša = doing (active): strādājošs cilvēks (a working person), braucošs vilciens (a moving train).
+? -ams / -ama = can be done / is to be done: dzerams ūdens (drinkable water), lasāma grāmata (a readable book).
+? Make -ams from the mēs-form: mēs lasām → lasāms, mēs redzam → redzams, mēs dzeram → dzerams.
+? nav … -ams = can't be …: Tas nav saprotams (That can't be understood).
+|# Forms
+| verb | -ošs (doing) | -ams (can be done) |
+| strādāt | strādājošs | strādājams |
+| lasīt | lasošs | lasāms |
+| redzēt | redzošs | redzams |
+| dzert | dzerošs | dzerams |
+| saprast | saprotošs | saprotams |
+| darīt | darošs | darāms |
++ nākošs = coming
++ lasāma grāmata = a readable book
++ nav darāms = can't be done
++ mīlošs = loving
++ vadošs = leading
+> Krāna ūdens ir dzerams. = Tap water is drinkable.
+> No šejienes ir redzama jūra. = The sea can be seen from here.
+> Tas ir pilnīgi saprotams. = That's completely understandable.
+> Viņa ir mīloša māte. = She is a loving mother.
+> Tas vienkārši nav darāms. = That simply can't be done.
+
+## B2.1
+@ Divdabji -ot un -dams
+|# Forms
+| verb | -ot | -dams (m) | -dama (f) |
+| iet | ejot | iedams | iedama |
+| braukt | braucot | braukdams | braukdama |
+| lasīt | lasot | lasīdams | lasīdama |
+| strādāt | strādājot | strādādams | strādādama |
+| runāt | runājot | runādams | runādama |
+| smieties | smejoties | smiedamies | smiedamās |
++ mācoties = while studying
++ smejoties = while laughing / laughingly
++ iedams = walking (m)
++ dziedādama = singing (f)
++ domājot par … = thinking of …
+> Braucot nerunā pa telefonu! = Don't talk on the phone while driving!
+> Ejot uz darbu, es klausos podkāstus. = On the way to work I listen to podcasts.
+> Mācoties valodu, ir svarīgi runāt. = When learning a language, it's important to speak.
+> Viņa ienāca smaidīdama. = She came in smiling.
+> Atgriežoties mājās, es piezvanīšu. = When I get back home, I'll call.
+
+## B1.2
+@ Atstāstījuma izteiksme
+? Latvian has a special mood for things you only heard: viņš esot slims (he is said to be ill / apparently he's ill).
+? Make it from the present: -ot for everyone: es esot, tu esot, viņi strādājot.
+? būt → esot · iet → ejot · nākt → nākot · strādāt → strādājot
+? Future: -šot: būšot, nākšot, strādāšot.
+? Used in news, gossip and retelling: Viņa teica, ka viņai neesot laika.
+|# Reported forms
+| verb | normal | reported | future reported |
+| būt | ir | esot | būšot |
+| iet | iet | ejot | iešot |
+| nākt | nāk | nākot | nākšot |
+| strādāt | strādā | strādājot | strādāšot |
+| zināt | zina | zinot | zināšot |
+| varēt | var | varot | varēšot |
++ viņš esot slims = he is said to be ill
++ viņa esot Rīgā = she is supposedly in Riga
++ viņi nenākot = apparently they're not coming
++ rīt līšot = it's supposed to rain tomorrow
++ cenas celšoties = prices will reportedly rise
++ viņam neesot laika = he says he has no time
++ esot jādara = apparently it has to be done
+> Viņš teica, ka esot slims. = He said he was ill.
+> Rīt esot jābūt saulainam. = Apparently it's going to be sunny tomorrow.
+> Kaimiņi stāsta, ka mājā dzīvojot spoks. = The neighbours say a ghost lives in the house.
+> Ziņās teica, ka cenas celšoties. = The news said prices would rise.
+> Viņa saka, ka viņai neesot laika. = She says she has no time.
+
+## B2.2
+@ Nerealizētā pagātne
+|# būtu + participle
+| verb | m | f | meaning |
+| nākt | būtu atnācis | būtu atnākusi | would have come |
+| zināt | būtu zinājis | būtu zinājusi | would have known |
+| darīt | būtu darījis | būtu darījusi | would have done |
+| palikt | būtu palicis | būtu palikusi | would have stayed |
+| teikt | būtu teicis | būtu teikusi | would have said |
++ es būtu atnācis = I would have come (m)
++ es būtu palikusi = I would have stayed (f)
++ ja es būtu zinājis = if I had known (m)
++ tu būtu varējis = you could have (m)
++ mums būtu vajadzējis = we should have
++ kaut es būtu … = if only I had …
+> Ja tu būtu piezvanījusi, es tevi būtu sagaidījis. = If you had called, I would have met you. (to f, by m)
+> Mums būtu vajadzējis izbraukt agrāk. = We should have left earlier.
+> Kaut es būtu sācis mācīties agrāk! = If only I had started learning earlier!
+> Ja viņš būtu palicis Rīgā, viņš tagad būtu bagāts. = If he had stayed in Riga, he would be rich now.
+
+## B2.1
+@ Pamazināmie vārdi
+|# Diminutives
+| word | diminutive | meaning |
+| galds | galdiņš | little table |
+| suns | sunītis | doggy |
+| kaķis | kaķītis | kitty |
+| māja | mājiņa | little house |
+| saule | saulīte | dear sun |
+| meita | meitiņa | little daughter |
+| sirds | sirsniņa | little heart |
+| zirgs | zirdziņš | little horse |
++ kaķītis = kitty
++ meitiņa = little girl, daughter
++ dēliņš = little son
++ vārdiņš = little word
++ brītiņš = a little moment
+> Pagaidi brītiņu! = Wait a moment!
+> Mums ir maza mājiņa laukos. = We have a small house in the countryside.
+> Vai gribi kafijiņu? = Would you like a little coffee?
+> Meitiņ, nāc šurp! = Sweetie, come here!
+> Saulīte spīd! = The sun is shining!
+
+## B2.2
+@ Vārddarināšana
+? -šana = the action (-ing): lasīt → lasīšana (reading), braukt → braukšana (driving). Reflexive: -šanās: mācīšanās.
+? -tājs / -tāja and -ējs / -ēja = the person who does it: skolotājs (teacher), braucējs (driver).
+? -ība = abstract quality: brīvs → brīvība (freedom), drošs → drošība (safety).
+? -ums = result or quality: skaists → skaistums (beauty), garš → garums (length).
+? -nieks / -niece = a person from or of: Rīga → rīdzinieks, dārzs → dārznieks.
+? -ietis / -iete = nationality: latvietis / latviete.
+|# Suffixes
+| suffix | from | new word |
+| -šana | lasīt (read) | lasīšana (reading) |
+| -šanās | mācīties | mācīšanās (learning) |
+| -tājs | lasīt (read) | lasītājs (reader) |
+| -ējs | braukt | braucējs (driver) |
+| -ība | brīvs (free) | brīvība (freedom) |
+| -ums | skaists | skaistums (beauty) |
+| -nieks | Rīga | rīdzinieks (Riga person) |
+| -iete | Latvija | latviete (Latvian woman) |
++ mācīšanās = learning
++ veselība = health
++ latviete = Latvian woman
+> Smēķēšana aizliegta! = No smoking!
+> Veselība ir svarīgāka par naudu. = Health is more important than money.
+> Mana sieva ir latviete. = My wife is Latvian.
+> Viņš ir īsts rīdzinieks. = He's a real Riga person.
+
+## C1.1
+@ Laika un nosacījuma palīgteikumi
+? lai gan / kaut gan = although · kamēr = while · tiklīdz = as soon as · kopš = since · līdz = until · it kā = as if
+? nevis …, bet … = not … but … · ne tikai …, bet arī … = not only … but also …
+? Comma before every subordinate clause and before bet.
+|# Connectors
+| connector | meaning | example |
+| lai gan | although | Lai gan līst, mēs ejam. |
+| tiklīdz | as soon as | Tiklīdz atbraukšu, piezvanīšu. |
+| kopš | since | Kopš pārcēlos, … |
+| līdz | until | Gaidi, līdz es atnākšu. |
+| it kā | as if | Viņš runā, it kā zinātu. |
+| nevis …, bet … | not … but … | nevis rīt, bet šodien |
+| ne tikai …, bet arī … | not only … but also … | ne tikai …, bet arī … |
++ nevis …, bet … = not … but …
++ ne tikai …, bet arī … = not only …, but also …
+> Lai gan bija auksti, mēs gājām peldēties. = Although it was cold, we went swimming.
+> Tiklīdz es atbraukšu, es tev piezvanīšu. = As soon as I arrive, I'll call you.
+> Kopš es dzīvoju Latvijā, es daudz staigāju pa mežu. = Since I've lived in Latvia, I walk in the forest a lot.
+> Viņš runā, it kā viss būtu viņa vaina. = He talks as if it were all his fault.
+> Es runāju ne tikai angliski, bet arī latviski. = I speak not only English but also Latvian.
+
+## B1.2
+@ Diskusija un argumentēšana
+? Giving an opinion: Manuprāt … (In my opinion) · Es domāju, ka … · Man šķiet, ka … (It seems to me)
+? Agreeing: Piekrītu. Tieši tā! Jums taisnība. · Disagreeing: Nepiekrītu. Es tā nedomāju. Diezin vai.
+? Softening: Varbūt … · Iespējams … · Es neesmu pārliecināts, ka …
+? Structuring: Pirmkārt … otrkārt … · No vienas puses … no otras puses … · Kopumā …
+|# Phrases
+| function | phrase | meaning |
+| opinion | Manuprāt, … | In my opinion, … |
+| opinion | Man šķiet, ka … | It seems to me that … |
+| agree | Pilnīgi piekrītu. | I completely agree. |
+| disagree | Es tā nedomāju. | I don't think so. |
+| doubt | Diezin vai. | I doubt it. |
+| balance | No vienas puses …, no otras puses … | On the one hand …, on the other … |
+| sum up | Kopumā … | All in all … |
++ Man šķiet, ka … = it seems to me that …
++ Jums taisnība = you're right
++ Diezin vai = I doubt it
+> Man šķiet, ka tā nav laba ideja. = It seems to me that's not a good idea.
+> Es jums pilnīgi piekrītu. = I completely agree with you.
+> No vienas puses tas ir dārgi, no otras puses tas ir ērti. = On the one hand it's expensive, on the other it's convenient.
+> Kopumā es esmu apmierināts. = All in all I'm satisfied.
+
+## C1.1
+### Precise grammar
+# Īpatnējie lietvārdi | Irregular and special nouns
+? A small group ends in -s but declines like 2nd declension: akmens (stone), ūdens (water), mēness (moon), rudens (autumn), zibens (lightning), asmens (blade), sāls (salt, f).
+? Their genitive = nominative: ūdens → glāze ūdens. Plural softens: akmeņi.
+? Some -a / -e nouns are masculine and take masculine adjectives: puika (boy) → labs puika, bende (executioner).
+? Plural-only nouns: durvis, bikses, brilles, vārti, ļaudis (people), kāzas (wedding), bēres (funeral), Cēsis, Ziemassvētki.
+? Foreign words in -o, -i, -u don't decline: kino, radio, metro, taksi, kakao.
+|# ūdens (water)
+| case | singular | plural |
+| nominative | ūdens | ūdeņi |
+| genitive | ūdens | ūdeņu |
+| dative | ūdenim | ūdeņiem |
+| accusative | ūdeni | ūdeņus |
+| locative | ūdenī | ūdeņos |
+|# Special nouns
+| noun | note | example |
+| akmens | -s, 2nd decl. | uz akmens |
+| rudens | -s, 2nd decl. | rudenī (in autumn) |
+| mēness | -s, 2nd decl. | pilns mēness |
+| puika | masc. in -a | mazs puika |
+| durvis | plural only | Aizver durvis! |
+| kāzas | plural only | kāzās (at a wedding) |
+| kino | never changes | uz kino, kino zālē |
++ puika = boy (m)
++ ļaudis = people (pl.)
+> Glāzi ūdens, lūdzu. = A glass of water, please.
+> Rudenī mežā ir daudz sēņu. = In autumn there are lots of mushrooms in the forest.
+> Viņš ir ļoti gudrs puika. = He's a very clever boy.
+> Mēs bijām brāļa kāzās. = We were at my brother's wedding.
+> Šovakar ejam uz kino. = Tonight we're going to the cinema.
+
+## C1.1
+@ Divdabis -am
+|# -am form
+| verb | mēs-form | after redzēt / dzirdēt |
+| nākt | nākam | Es redzu viņu nākam. |
+| dziedāt | dziedam | Es dzirdu viņu dziedam. |
+| raudāt | raudam | Es dzirdēju bērnu raudam. |
+| smieties | smejamies | Es dzirdu viņus smejamies. |
+| lasīt | lasām | Es redzēju viņu lasām. |
++ redzēt viņu nākam = to see him coming
++ dzirdēt viņu dziedam = to hear her singing
++ dzirdēju raudam = I heard (someone) crying
++ redzēju aizejam = I saw (someone) leaving
+> Es redzēju viņu nākam pa ielu. = I saw him coming down the street.
+> Vai tu dzirdi putnus dziedam? = Can you hear the birds singing?
+> Naktī es dzirdēju bērnu raudam. = At night I heard a child crying.
+> Mēs redzējām kaimiņu aizejam agri no rīta. = We saw the neighbour leaving early in the morning.
+
+## C1.1
+@ Atstāstījums pagātnē un nākotnē
+|# All reported forms
+| meaning | form | example |
+| present | -ot | viņš strādājot |
+| future | -šot | viņš strādāšot |
+| past | esot + -is / -usi | viņš esot strādājis |
+| must | esot jā… | viņam esot jāstrādā |
+| passive | tiekot + -ts | tiekot celta |
++ esot aizgājis = apparently left (m)
++ esot bijusi = apparently was (f)
++ esot redzējuši = apparently saw (pl)
++ tiekot būvēts = is reportedly being built
++ nebūšot = apparently won't be
+> Kaimiņš stāsta, ka viņš esot redzējis lāci. = The neighbour says he saw a bear.
+> Viņa esot pārcēlusies uz Londonu. = She apparently moved to London.
+> Par stāvvietu esot jāmaksā. = Apparently you have to pay for parking.
+> Pie upes tiekot būvēts jauns tilts. = A new bridge is reportedly being built by the river.
+> Viņš jautāja, vai es esot bijis Latgalē. = He asked if I had been to Latgale.
+
+## C1.1
+@ Lietišķā sarakste
+? Formal Latvian links ideas with connectors at the start of a sentence, followed by a comma or not.
+? contrast: tomēr, taču, turpretī, savukārt · result: tāpēc, līdz ar to, tādējādi · adding: turklāt, kā arī · explaining: proti, respektīvi, tas ir · concluding: tātad, kopumā, noslēgumā
+|# Connectors
+| connector | meaning | use |
+| tomēr | however | contrast |
+| turpretī | whereas | contrast |
+| savukārt | in turn, on the other hand | contrast |
+| turklāt | moreover | adding |
+| līdz ar to | consequently | result |
+| tādējādi | thus | result |
+| proti | namely | explaining |
+| tātad | so, therefore | concluding |
+| neskatoties uz to, ka | despite the fact that | concession |
+| attiecībā uz | regarding | topic |
++ neskatoties uz to, ka … = despite the fact that …
++ attiecībā uz … = regarding …
+> Cenas aug, tomēr cilvēki pērk vairāk. = Prices are rising; however, people are buying more.
+> Rīgā līst, turpretī Liepājā spīd saule. = It's raining in Riga, whereas in Liepāja the sun is shining.
+> Dzīvoklis ir liels, turklāt tas ir centrā. = The flat is big; moreover, it's in the centre.
+> Vilciens kavējās, līdz ar to es nokavēju sapulci. = The train was late; consequently I missed the meeting.
+> Neskatoties uz to, ka bija vēls, mēs turpinājām strādāt. = Despite the fact that it was late, we kept working.
+
+## C1.1
+@ Pāru saikļi
+|# Pairs
+| pair | meaning | example |
+| gan …, gan … | both … and … | gan vasarā, gan ziemā |
+| ne …, ne … | neither … nor … | ne es, ne tu |
+| vai nu …, vai … | either … or … | vai nu šodien, vai rīt |
+| jo …, jo … | the more … the more … | jo ātrāk, jo labāk |
+| ne tikai …, bet arī … | not only … but also … | ne tikai lēti, bet arī garšīgi |
+| nevis …, bet … | not … but … | nevis es, bet viņš |
++ ne …, ne … = neither … nor …
++ jo …, jo … = the more …, the more …
++ jo ātrāk, jo labāk = the sooner, the better
+> Jūrmalā ir skaisti gan vasarā, gan ziemā. = Jūrmala is beautiful both in summer and in winter.
+> Es nedzeru ne kafiju, ne tēju. = I drink neither coffee nor tea.
+> Vai nu tu nāc, vai es eju viena. = Either you come, or I go alone.
+> Jo vairāk tu runā, jo vieglāk kļūst. = The more you speak, the easier it gets.
+> Tas nav mans, bet gan tavs. = It's not mine but yours.
+
+## C1.1
+@ Vārdu kārta un uzsvars
+? Basic order is like English: subject – verb – object. But endings show the role, so the order is free.
+? The NEW or important information goes to the END: Grāmatu nopirka Anna (It was Anna who bought the book).
+? Adjectives and genitives come before the noun: Rīgas vecā pilsēta.
+? Short pronouns often go before the verb: Es tevi mīlu. Es viņu redzēju.
+? Questions without vai: rising intonation in speech: Tu nāksi?
+|# Same words, different focus
+| sentence | focus |
+| Anna nopirka grāmatu. | Anna bought a book (neutral). |
+| Grāmatu nopirka Anna. | It was Anna who bought the book. |
+| Anna grāmatu nopirka. | Anna did buy the book. |
+| Nopirka Anna grāmatu. | (story-telling style) |
++ Es tevi mīlu = I love you (pronoun before the verb)
++ Es viņu redzēju = I saw him / her
++ Rīgas vecā pilsēta = Riga's old town (genitive first)
++ mana drauga māja = my friend's house
++ Tu nāksi? = Are you coming? (rising tone)
++ Vai tu nāksi? = Are you coming? (with vai)
++ Arī es = Me too
++ Tieši tu = You exactly / It's you
+> Anna nopirka grāmatu. = Anna bought a book.
+> Grāmatu nopirka Anna. = It was Anna who bought the book.
+> Es tevi ļoti mīlu. = I love you very much.
+> Rīgā es dzīvoju jau piecus gadus. = In Riga I've been living for five years already.
+> Šo filmu es esmu redzējis trīs reizes. = This film I've seen three times.
+
+## C1.2
+@ Nominālais stils
+|# Verb → noun phrase
+| verb | noun phrase | meaning |
+| iesniegt dokumentus | dokumentu iesniegšana | submitting documents |
+| pieņemt lēmumu | lēmuma pieņemšana | decision-making |
+| maksāt nodokļus | nodokļu maksāšana | paying taxes |
+| mācīties valodu | valodas apguve | language learning |
+| uzlabot kvalitāti | kvalitātes uzlabošana | improving quality |
++ pieņemšana = acceptance / adoption
++ apguve = acquisition, learning
+> Dokumentu iesniegšana notiek līdz piektdienai. = Documents can be submitted until Friday.
+> Saskaņā ar likumu jums jāreģistrējas. = In accordance with the law, you must register.
+> Pašvaldība nodrošina bezmaksas valodas kursus. = The municipality provides free language courses.
+> Iesniegumu var iesniegt elektroniski. = The application can be submitted electronically.
+
+## C1.1
+@ Bezpersonas teikumi
+|# Impersonal patterns
+| pattern | example | meaning |
+| weather verb | Līst. Snieg. | It's raining. It's snowing. |
+| 3rd person | Saka, ka … | They say that … |
+| dative + -as | Man gribas gulēt. | I feel like sleeping. |
+| dative + -as (neg.) | Man nestrādājas. | I can't get into working. |
+| jā- alone | Jāatzīst, ka … | One has to admit that … |
+| var | Te var smēķēt. | One can smoke here. |
++ krēslo = dusk is falling
++ saka, ka … = they say that …
++ man gribas … = I feel like …
++ man neguļas = I can't sleep
++ man neiet = it's not going well for me
++ jāsaka = it must be said
+> Visu dienu lija. = It rained all day.
+> Saka, ka šī ziema būšot barga. = They say this winter will be harsh.
+> Man ļoti gribas kaut ko saldu. = I really feel like something sweet.
+> Šonakt man nekādi negulējās. = I just couldn't sleep last night.
+> Jāatzīst, ka latviešu valoda nav viegla. = One has to admit that Latvian isn't easy.
+
+## C2.1
+@ Partikulas
+|# Tone words
+| particle | example | feeling |
+| gan | Tas gan ir labi! | really, indeed |
+| jau | Es jau teicu. | I already said / you know |
+| taču | Tu taču zini. | surely, after all |
+| vien | Nāc vien! | just come, don't worry |
+| nu | Nu, ko darīsim? | well … |
+| tad | Nu tad ejam! | then, come on |
+| lai | Lai veicas! | may it go well |
++ Es gan nezinu = well, I'm not sure
++ Tas gan ir dārgi! = Now that's expensive!
++ Es jau teicu! = I told you so!
++ Tu taču zini! = But you know that!
++ Nāc vien! = Do come! / Just come!
++ Nu, labi = Well, OK
++ Nu tad ejam! = Well, let's go then!
++ Lai veicas! = Good luck!
++ Lai garšo! = Enjoy your meal!
++ Kas tad nu? = What's the matter now?
+> Es gan to nedarītu. = I really wouldn't do that.
+> Es jau teicu, ka līs! = I told you it would rain!
+> Tu taču runā latviski! = But you do speak Latvian!
+> Ņem vien, man nevajag. = Go ahead and take it, I don't need it.
+> Nu, kā tev iet? = Well, how are you doing?
+
+## C2.1
+@ Grūtie darbības vārdu pāri
+|# Pairs
+| verb | meaning | example |
+| zināt | know (a fact) | Es zinu, kur viņš dzīvo. |
+| pazīt | know (a person) | Es viņu pazīstu. |
+| mācīt | teach | Viņa māca bērnus. |
+| mācīties | learn | Es mācos latviski. |
+| jautāt | ask (a question) | Es jautāju ceļu. |
+| lūgt | ask for | Es lūdzu palīdzību. |
+| nest | carry (on foot) | Es nesu somu. |
+| vest | carry (by vehicle) | Viņš ved bērnus uz skolu. |
++ likties = to seem
+> Es nezinu, kur viņš strādā. = I don't know where he works.
+> Viņa māca latviešu valodu ārzemniekiem. = She teaches Latvian to foreigners.
+> Es jautāju, cik ir pulkstenis. = I asked what time it was.
+> Es lūdzu viņu palīdzēt. = I asked him to help.
+> Tētis katru rītu ved bērnus uz skolu. = Dad drives the kids to school every morning.
+> Man liekas, ka viņš melo. = It seems to me he's lying.
+
+## C1.2
+@ Frazeoloģismi
+? Idioms are fixed — learn them as one word.
+? Many come from rural life, nature and folk songs.
+|# Idioms
+| idiom | word for word | meaning |
+| Kā pa sviestu | like on butter | smoothly, easily |
+| Iet kā pa diedziņu | goes like on a thread | goes perfectly |
+| Sēsties uz galvas | sit on someone's head | to boss someone around |
+| Mest mieru | throw peace | to give up |
+| Pa kluso | on the quiet | secretly |
+| Ne zivs, ne gaļa | neither fish nor meat | neither one thing nor the other |
+| Pūst pīlītes | blow ducklings | to talk nonsense, to fib |
++ Viss iet kā pa sviestu = everything goes smoothly
++ Iet kā pa diedziņu = it goes like clockwork
++ Pūst pīlītes = to tell tall tales
++ Uz velna paraušanu = for the heck of it
++ Kā suns ar kaķi = like cat and dog
++ Kas ir, tas ir = it is what it is
+> Projekts iet kā pa diedziņu. = The project is going like clockwork.
+> Es nemetīšu mieru, kamēr neiemācīšos latviski! = I won't give up until I've learned Latvian!
+> Viņi visu nokārtoja pa kluso. = They arranged everything on the quiet.
+> Brālis un māsa dzīvo kā suns ar kaķi. = Brother and sister fight like cat and dog.
+> Kas ir, tas ir. = It is what it is.
+
+## C1.2
+@ Valodas stili
+? Official Latvian (in offices, documents, news) is formal: jūs, full forms, nominal style.
+? Everyday speech is short, uses tu, diminutives and loanwords: čau, okei, foršs, nu.
+? The same meaning, two registers: Lūdzu, uzgaidiet! vs. Pagaidi!
+? In writing to offices, avoid slang and use: Lūdzu, … · Informēju, ka … · Ar cieņu.
+|# Two ways to say it
+| official | everyday | meaning |
+| Lūdzu, uzgaidiet. | Pagaidi! | Please wait. |
+| Vai drīkstu jautāt …? | Klau, … | May I ask …? / Hey, … |
+| Informēju, ka … | Zini, … | I inform you that … / You know … |
+| iesniegt iesniegumu | aiznest papīrus | submit an application |
+| dzīvesvieta | mājas | place of residence / home |
+| darba devējs | priekšnieks | employer / boss |
+| Paldies par sapratni. | Paldies, ka saproti! | Thank you for your understanding. |
++ uzgaidiet = please wait (formal)
++ informēju, ka … = I inform you that …
++ foršs = cool (slang)
++ Paldies par sapratni = Thank you for your understanding
+> Informēju, ka esmu mainījis dzīvesvietu. = I hereby inform you that I have changed my place of residence.
+> Lūdzu, uzgaidiet, jūs tiksiet savienots. = Please hold, you will be connected.
+> Klau, tas bija ļoti foršs koncerts! = Hey, that was a really cool concert!
+> Paldies par sapratni! = Thank you for your understanding!
+
+## C2.1
+@ Folklora un mitoloģija
+? Latvian folk songs (dainas) have four short lines and lots of diminutives: saulīte, māmiņa, bāliņš (brother).
+? Poetry and old texts use the vocative, -dams forms and free word order: Saule brauca debesīs.
+? Literary narration often uses the past + -dams: Viņš gāja, dziesmu dziedādams.
+? Krišjānis Barons collected over 200,000 dainas — they are on UNESCO's Memory of the World list.
+|# Folk & literary words
+| word | everyday | meaning |
+| saulīte | saule | the sun (dear) |
+| māmuļa | māte | mother (folk) |
+| bāliņš | brālis | brother (folk) |
+| māsiņa | māsa | sister (dear) |
+| tautas dziesma | dziesma | folk song |
+| Jāņi | — | Midsummer festival |
+| līgo | — | Midsummer song refrain |
++ bāliņš = brother (folk)
++ māmuļa = mother (folk)
++ Dievs, svētī Latviju! = God bless Latvia! (anthem)
+> Latvieši dzied tautasdziesmas jau simtiem gadu. = Latvians have been singing folk songs for hundreds of years.
+> Jāņos visi līgo līdz rītam. = At Midsummer everyone sings until morning.
+> Saulīte vakarā aizgāja jūrā. = The sun went into the sea in the evening.
+> Viņš gāja pa ceļu, dziesmu dziedādams. = He walked along the road, singing a song.

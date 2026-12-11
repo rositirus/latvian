@@ -308,7 +308,8 @@
 + bezdarbnieks = unemployed person
 + uzņēmējs = entrepreneur
 + darbs = job / work
-@ Kārtas skaitļi un datumi
+## A2.2
+@ Kārtas skaitļa vārdi un datumi
 + ceturtais = fourth
 + piektais = fifth
 + sestais = sixth
@@ -321,6 +322,7 @@
 + nākamais = next
 + iepriekšējais = previous
 + kalendārs = calendar
+## A1.1
 @ Mana diena
 + mosties = to wake up
 + celties = to get up

@@ -2,51 +2,6 @@
 
 ## B1.1 | Conversational Latvian | Express opinions, feelings and plans in longer conversations
 ### Grammar core
-# Lietvārdu deklinācijas | The six noun declensions
-? Every Latvian noun belongs to one of six declensions (groups). The nominative ending tells you the group: 1st -s / -š (galds, ceļš), 2nd -is (brālis), 3rd -us (tirgus) are masculine; 4th -a (māja), 5th -e (upe), 6th -s (sirds) are feminine.
-? Careful with -s: most nouns in -s are 1st declension and masculine (galds, vīrs), but a small group of feminine nouns ending in -s belong to the 6th declension (sirds, nakts, zivs, acs, govs). Learn them as a list.
-? A few masculine nouns end in -a or -e (puika = boy, bende = executioner). They take the 4th / 5th declension endings but masculine adjectives: liels puika.
-? Once you know the group, all seven cases follow one pattern. The locative ending always has the vowel of the group: galdā, brālī, tirgū, mājā, upē, sirdī. The instrumental after "ar" looks like the accusative in the singular (ar galdu) and like the dative in the plural (ar draugiem).
-|# Singular
-| Case | 1 galds | 2 brālis | 3 tirgus | 4 māja | 5 upe | 6 sirds |
-| Nom. (who?) | galds | brālis | tirgus | māja | upe | sirds |
-| Gen. (whose?) | galda | brāļa | tirgus | mājas | upes | sirds |
-| Dat. (to whom?) | galdam | brālim | tirgum | mājai | upei | sirdij |
-| Acc. (whom?) | galdu | brāli | tirgu | māju | upi | sirdi |
-| Loc. (where?) | galdā | brālī | tirgū | mājā | upē | sirdī |
-|# Plural
-| Case | 1 galdi | 2 brāļi | 3 tirgi | 4 mājas | 5 upes | 6 sirdis |
-| Nom. | galdi | brāļi | tirgi | mājas | upes | sirdis |
-| Gen. | galdu | brāļu | tirgu | māju | upju | siržu |
-| Dat. | galdiem | brāļiem | tirgiem | mājām | upēm | sirdīm |
-| Acc. | galdus | brāļus | tirgus | mājas | upes | sirdis |
-| Loc. | galdos | brāļos | tirgos | mājās | upēs | sirdīs |
-+ deklinācija = declension (noun group)
-+ pirmā deklinācija = 1st declension (-s, -š, masculine)
-+ otrā deklinācija = 2nd declension (-is, masculine)
-+ trešā deklinācija = 3rd declension (-us, masculine)
-+ ceturtā deklinācija = 4th declension (-a, feminine)
-+ piektā deklinācija = 5th declension (-e, feminine)
-+ sestā deklinācija = 6th declension (-s, feminine)
-+ vienskaitlis = singular
-+ daudzskaitlis = plural
-+ locījums = case
-+ galotne = ending
-+ tirgus = market
-+ upe = river
-+ sirds = heart
-+ nakts = night
-+ zivs = fish
-> Es dzīvoju mājā pie upes. = I live in a house by the river.
-> Tirgū ir daudz zivju. = There are a lot of fish at the market.
-> Viņš iedeva brālim grāmatu. = He gave his brother a book.
-> Mums ir sirsnīgi draugi ar lielām sirdīm. = We have warm friends with big hearts.
-* "upe" is in which declension? | 5th | 4th | 6th
-* Gender of "nakts"? | feminine (6th decl.) | masculine (1st decl.) | neuter
-* Locative of "tirgus"? | tirgū | tirgā | tirgī
-* Dative singular of "māja"? | mājai | mājam | mājei
-* Genitive plural of "brālis"? | brāļu | brālu | brālis
-
 # Līdzskaņu mija | Consonant changes (mija)
 ? In some forms the last consonant of the stem changes: brālis → brāļa (l → ļ). This is called "mija". It happens in the 2nd declension in the genitive singular and in the whole plural, in the 5th and 6th declension in the genitive plural, and in the "I" form of some verbs.
 ? The changes are regular. Soft "j" is added after b, p, m, v (gulbis → gulbja). Other consonants are replaced: t → š, d → ž, s → š, z → ž, c → č, dz → dž, l → ļ, n → ņ, k → c, g → dz, sn → šņ, zn → žņ, ln → ļņ.
@@ -86,82 +41,6 @@
 * Genitive plural of "egle"? | egļu | eglu | eglju
 * "Es ___ uz krēsla." (sēdēt) | sēžu | sēdu | sēdžu
 * Which noun has NO mija? | tētis → tēta | brālis → brāļa | ezis → eža
-
-# Uzrunas forma | Calling people (vocative)
-? When you call or address someone, Latvian uses the vocative. For masculine names the ending -s / -is drops its -s: Jānis → Jāni!, Pēteris → Pēteri!, Edgars → Edgar!, Jēkabs → Jēkab!.
-? Feminine names usually stay as they are (Anna!, Alise!), but in friendly speech the final vowel can drop: Ann!, Alis!, māmiņ! (mum!). In the plural the vocative is the same as the nominative: Draugi! Bērni! Dāmas un kungi!
-? Polite address uses "kungs" (Mr) and "kundze" (Mrs / Ms) with the surname in the GENITIVE: Bērziņa kungs, Ozolas kundze. In a letter: Godātais Bērziņa kungs! / Cienījamā Ozolas kundze!
-|# Vocative
-| Nominative | Vocative |
-| Jānis | Jāni! |
-| Edgars | Edgar! |
-| Kārlis | Kārli! |
-| Anna | Anna! / Ann! |
-| māmiņa | māmiņ! |
-| draugi | draugi! |
-|# Polite address
-| Surname | Mr / Mrs |
-| Bērziņš | Bērziņa kungs |
-| Bērziņa | Bērziņas kundze |
-| Ozols | Ozola kungs |
-| Kalniņa | Kalniņas kundze |
-+ kungs = Mr / gentleman
-+ kundze = Mrs / Ms / lady
-+ godātais / godātā = dear (formal, m / f)
-+ cienījamais / cienījamā = respected (formal)
-+ dāmas un kungi = ladies and gentlemen
-+ uzruna = address (form of address)
-> Jāni, nāc šurp! = Jānis, come here!
-> Labdien, Bērziņa kungs! = Good afternoon, Mr Bērziņš!
-> Dāmas un kungi, sāksim! = Ladies and gentlemen, let's begin!
-> Māmiņ, kur ir manas kurpes? = Mum, where are my shoes?
-* Vocative of "Pēteris"? | Pēteri! | Pēteris! | Pētera!
-* "Mr Ozols" in Latvian? | Ozola kungs | Ozols kungs | kungs Ozols
-* Vocative of "draugi" (plural)? | draugi! | draug! | draugu!
-
-# Kārtas skaitļa vārdi un datumi | Ordinal numbers and dates
-? Ordinals are definite adjectives: masculine -ais, feminine -ā. Pirmais (1st), otrais (2nd), trešais (3rd), ceturtais (4th). From 5 on, add -ais / -ā to the number stem: pieci → piektais, desmit → desmitais. In compounds only the last part changes: divdesmit pirmais (21st).
-? In writing, an ordinal is a number with a dot: 3. stāvs (3rd floor), 2026. gads. The dot is read aloud as the ordinal: "trešais stāvs".
-? Dates: months are masculine, so "Šodien ir 18. novembris" (astoņpadsmitais novembris). "On" a date uses the LOCATIVE: 18. novembrī (astoņpadsmitajā novembrī), 1991. gadā. In the locative the ordinal ends in -ajā for both genders: piektajā maijā, otrajā klasē.
-|# Ordinals
-| Number | Masculine | Feminine |
-| 1 | pirmais | pirmā |
-| 2 | otrais | otrā |
-| 3 | trešais | trešā |
-| 4 | ceturtais | ceturtā |
-| 5 | piektais | piektā |
-| 6 | sestais | sestā |
-| 7 | septītais | septītā |
-| 8 | astotais | astotā |
-| 9 | devītais | devītā |
-| 10 | desmitais | desmitā |
-| 20 | divdesmitais | divdesmitā |
-| 100 | simtais | simtā |
-|# Dates
-| Written | Said |
-| 4. maijs | ceturtais maijs |
-| 4. maijā | ceturtajā maijā (on 4 May) |
-| 1918. gadā | tūkstoš deviņsimt astoņpadsmitajā gadā |
-| 2. stāvā | otrajā stāvā (on the 2nd floor) |
-+ pirmais = first
-+ otrais = second
-+ trešais = third
-+ ceturtais = fourth
-+ datums = date
-+ stāvs = floor (storey)
-+ dzimšanas diena = birthday
-+ kurš datums? = what date?
-+ piektais = fifth
-+ desmitais = tenth
-+ divdesmit pirmais = twenty-first
-+ astoņpadsmitais novembris = the 18th of November
-> Kurš datums šodien ir? – Šodien ir piektais maijs. = What's the date today? – Today is the fifth of May.
-> Latvijas neatkarība tika proklamēta 1918. gada 18. novembrī. = Latvia's independence was proclaimed on 18 November 1918.
-> Mana dzimšanas diena ir divdesmit pirmajā jūnijā. = My birthday is on the twenty-first of June.
-> Mēs dzīvojam trešajā stāvā. = We live on the third floor.
-* "4th" (masculine)? | ceturtais | četrais | četrtais
-* "on 5 May" | piektajā maijā | piektais maijs | piektā maija
-* How is "2. stāvs" read? | otrais stāvs | divi stāvs | divais stāvs
 
 ### Expressing opinions
 # Viedokļa izteikšana | Giving your opinion

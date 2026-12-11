@@ -28,7 +28,7 @@ async def one(sem, text, spoken, rate, failed):
 
 async def main():
     OUT.mkdir(parents=True, exist_ok=True)
-    clips = {t: (s, r) for t, s, r in items(parse())}
+    clips = {t: (s, r) for t, s, r in items([])}
     sem, failed = asyncio.Semaphore(8), []
     await asyncio.gather(*(one(sem, t, s, r, failed) for t, (s, r) in clips.items()))
     used = {f"{audio_id(t)}.mp3" for t in clips}

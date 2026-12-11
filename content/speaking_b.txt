@@ -1,6 +1,6 @@
 # More B1–B2 speaking topics. Same format as speaking.txt.
 
-# B1 | Pirmie iespaidi par Latviju | First impressions of Latvia
+# B1.2 | Pirmie iespaidi par Latviju | First impressions of Latvia | Atstāstījuma izteiksme
 ? Kas tevi pārsteidza, kad tu ieradies Latvijā? | What surprised you when you arrived in Latvia?
 ? Vai tavi iespaidi ir mainījušies? | Have your impressions changed?
 + iespaids | impression
@@ -12,7 +12,7 @@
 = Mani pārsteidza, cik daudz mežu ir Latvijā. | I was surprised how many forests there are in Latvia.
 = Sākumā cilvēki man likās vēsi, bet tagad es zinu, ka viņi ir sirsnīgi. | At first people seemed cold to me, but now I know they're warm-hearted.
 
-# B1 | Ideāls darbs | The ideal job
+# B1.1 | Ideāls darbs | The ideal job | Vēlējuma izteiksme
 ? Kāds būtu tavs ideālais darbs? | What would your ideal job be?
 ? Kas darbā ir svarīgāks – alga vai interese? | What's more important in a job – pay or interest?
 + alga | salary
@@ -24,7 +24,7 @@
 = Mans ideālais darbs būtu saistīts ar ceļošanu. | My ideal job would involve travelling.
 = Man svarīgāk ir, lai darbs būtu interesants, nevis tikai labi apmaksāts. | For me it's more important that the work is interesting, not just well paid.
 
-# B1 | Ceļojums, ko atceros | A trip I remember
+# B1.1 | Ceļojums, ko atceros | A trip I remember | Atmiņas un bērnība
 ? Pastāsti par ceļojumu, kuru tu nekad neaizmirsīsi! | Tell me about a trip you'll never forget!
 ? Kas notika? | What happened?
 + piedzīvojums | adventure
@@ -37,7 +37,7 @@
 = Mēs nokavējām prāmi un nakti pavadījām mašīnā. | We missed the ferry and spent the night in the car.
 = Bet no rīta mēs redzējām neticamus fjordus. | But in the morning we saw incredible fjords.
 
-# B1 | Veselīgs uzturs | Healthy eating
+# B1.2 | Veselīgs uzturs | Healthy eating | Veselīgs dzīvesveids
 ? Vai tu ēd veselīgi? | Do you eat healthily?
 ? Ko tu gribētu mainīt savā uzturā? | What would you like to change in your diet?
 + dārzeņi | vegetables
@@ -49,7 +49,7 @@
 = Es cenšos ēst daudz dārzeņu un maz cukura. | I try to eat lots of vegetables and little sugar.
 = Man vajadzētu mazāk ēst saldumus vakarā. | I should eat fewer sweets in the evening.
 
-# B1 | Valodas mācīšanās | Learning languages
+# B1.1 | Valodas mācīšanās | Learning languages | Izglītība
 ? Kā tu mācies valodas? | How do you learn languages?
 ? Kas tev ir visgrūtākais latviešu valodā? | What's hardest for you in Latvian?
 + gramatika | grammar
@@ -61,7 +61,7 @@
 = Man visgrūtāk ir locījumi. | The cases are hardest for me.
 = Man palīdz klausīties podkāstus un runāt ar kaimiņiem. | Listening to podcasts and talking to neighbours helps me.
 
-# B1 | Mājdzīvnieki pilsētā | Pets in the city
+# B1.2 | Mājdzīvnieki pilsētā | Pets in the city | Diskusija un argumentēšana
 ? Vai pilsētas dzīvoklī var turēt suni? | Can you keep a dog in a city flat?
 ? Kādi ir plusi un mīnusi? | What are the pros and cons?
 + atbildība | responsibility
@@ -73,7 +73,7 @@
 = Manuprāt, lielam sunim pilsētas dzīvoklī ir par šauru. | In my opinion, a city flat is too cramped for a big dog.
 = No otras puses, mājdzīvnieki palīdz justies mazāk vientuļi. | On the other hand, pets help you feel less lonely.
 
-# B1 | Svētki Latvijā | Holidays in Latvia
+# B1.2 | Svētki Latvijā | Holidays in Latvia | Kultūra un Dziesmu svētki
 ? Kurus latviešu svētkus tu esi svinējis? | Which Latvian holidays have you celebrated?
 ? Kas tev tajos patika? | What did you like about them?
 + Jāņi | Midsummer
@@ -85,7 +85,7 @@
 = Es esmu svinējis Jāņus pie draugiem laukos. | I've celebrated Midsummer at friends' in the countryside.
 = Man īpaši patika lēkt pāri ugunskuram. | I especially liked jumping over the bonfire.
 
-# B1 | Sabiedriskais transports | Public transport
+# B1.1 | Sabiedriskais transports | Public transport | Saikļi un garāki teikumi
 ? Kā tu vērtē sabiedrisko transportu savā pilsētā? | How do you rate public transport in your town?
 ? Ko vajadzētu uzlabot? | What should be improved?
 + kavēties | to be late
@@ -97,7 +97,7 @@
 = Mani apmierina tramvaji, tie ir ātri un tīri. | I'm happy with the trams, they're fast and clean.
 = Vajadzētu biežāk kursēt naktī. | They should run more often at night.
 
-# B1 | Iepirkšanās internetā | Online shopping
+# B1.2 | Iepirkšanās internetā | Online shopping | Nenoteiktie vietniekvārdi
 ? Vai tu bieži iepērcies internetā? | Do you often shop online?
 ? Kādas ir priekšrocības un trūkumi? | What are the advantages and disadvantages?
 + piegāde | delivery
@@ -109,7 +109,7 @@
 = Es bieži pasūtu grāmatas un drēbes internetā. | I often order books and clothes online.
 = Trūkums ir tas, ka drēbes ne vienmēr der. | The downside is that clothes don't always fit.
 
-# B1 | Bērnības atmiņa | A childhood memory
+# B1.1 | Bērnības atmiņa | A childhood memory | Atmiņas un bērnība
 ? Kāda ir tava jaukākā bērnības atmiņa? | What's your nicest childhood memory?
 ? Kāpēc tā tev ir svarīga? | Why is it important to you?
 + atcerēties | to remember
@@ -121,7 +121,7 @@
 = Es atceros, kā tētis mani mācīja braukt ar velosipēdu. | I remember dad teaching me to ride a bike.
 = Tas man ir svarīgi, jo viņš bija ļoti pacietīgs. | That's important to me because he was very patient.
 
-# B1 | Dzīve laukos | Life in the countryside
+# B1.1 | Dzīve laukos | Life in the countryside | Vide
 ? Vai tu varētu dzīvot laukos? | Could you live in the countryside?
 ? Kas tev pietrūktu? | What would you miss?
 + daba | nature
@@ -133,7 +133,7 @@
 = Es varētu dzīvot laukos, ja būtu labs internets. | I could live in the countryside if there were good internet.
 = Man pietrūktu kafejnīcu un teātru. | I would miss cafés and theatres.
 
-# B1 | Laika plānošana | Time management
+# B1.2 | Laika plānošana | Time management | Sapulces un prezentācijas
 ? Kā tu plāno savu dienu? | How do you plan your day?
 ? Vai tev pietiek laika visam? | Do you have enough time for everything?
 + saraksts | list
@@ -145,7 +145,7 @@
 = Es katru rītu uzrakstu sarakstu ar darāmajiem darbiem. | Every morning I write a to-do list.
 = Diemžēl es bieži atlieku grūtākos darbus uz vakaru. | Unfortunately I often put off the harder tasks until the evening.
 
-# B1 | Kino vai teātris | Cinema or theatre
+# B1.1 | Kino vai teātris | Cinema or theatre | Mediji un ziņas
 ? Kam tu dod priekšroku – kino vai teātrim? | Which do you prefer – cinema or theatre?
 ? Kādu izrādi vai filmu tu pēdējo reizi redzēji? | What play or film did you last see?
 + izrāde | performance
@@ -157,7 +157,7 @@
 = Es dodu priekšroku teātrim, jo tas ir dzīvs. | I prefer theatre because it's live.
 = Pēdējo reizi es redzēju komēdiju Dailes teātrī. | Last time I saw a comedy at the Dailes Theatre.
 
-# B1 | Mūzika manā dzīvē | Music in my life
+# B1.1 | Mūzika manā dzīvē | Music in my life | Palīgteikumi ar "lai"
 ? Kādu lomu tavā dzīvē spēlē mūzika? | What role does music play in your life?
 ? Vai tu zini kādu latviešu dziesmu? | Do you know any Latvian songs?
 + klausīties | to listen
@@ -169,7 +169,7 @@
 = Mūzika man palīdz atslābināties pēc darba. | Music helps me relax after work.
 = Es dzirdēju, ka gandrīz katrs latvietis kādreiz ir dziedājis korī. | I heard that almost every Latvian has sung in a choir at some point.
 
-# B1 | Laika apstākļi un garastāvoklis | Weather and mood
+# B1.1 | Laika apstākļi un garastāvoklis | Weather and mood | Līdzskaņu mija
 ? Vai laiks ietekmē tavu garastāvokli? | Does the weather affect your mood?
 ? Kā tu pārdzīvo tumšo ziemu? | How do you get through the dark winter?
 + tumsa | darkness
@@ -181,7 +181,7 @@
 = Ziemā es jūtos nogurusi un man trūkst enerģijas. | In winter I feel tired and lack energy.
 = Man palīdz sveces, karsta tēja un pastaigas dienas gaismā. | Candles, hot tea and walks in daylight help me.
 
-# B1 | Atpūta | Relaxation
+# B1.2 | Atpūta | Relaxation | Noliegums: neviens, nekas
 ? Kā tu vislabāk atpūties? | How do you relax best?
 ? Vai tu proti nedarīt neko? | Can you do nothing at all?
 + atpūsties | to rest
@@ -193,7 +193,7 @@
 = Vislabāk es atpūšos pirtī vai mežā. | I relax best in the sauna or in the forest.
 = Man ir grūti neko nedarīt, es vienmēr kaut ko plānoju. | It's hard for me to do nothing, I'm always planning something.
 
-# B1 | Dzīvokļa īre | Renting a flat
+# B1.2 | Dzīvokļa īre | Renting a flat | Oficiāla vēstule
 ? Kas ir svarīgi, īrējot dzīvokli? | What's important when renting a flat?
 ? Vai tev ir bijusi slikta pieredze? | Have you had a bad experience?
 + īres līgums | lease
@@ -205,7 +205,7 @@
 = Īrējot dzīvokli, ir svarīgi rūpīgi izlasīt līgumu. | When renting a flat, it's important to read the contract carefully.
 = Reiz saimnieks neatdeva man drošības naudu. | Once the landlord didn't give me back my deposit.
 
-# B1 | Draudzība | Friendship
+# B1.1 | Draudzība | Friendship | Attiecības
 ? Kas ir īsts draugs? | What is a true friend?
 ? Vai ir viegli atrast draugus pieaugušā vecumā? | Is it easy to find friends as an adult?
 + uzticēties | to trust
@@ -217,7 +217,7 @@
 = Manuprāt, īsts draugs ir tas, kurš palīdz grūtā brīdī. | I think a true friend is someone who helps at a hard moment.
 = Pieaugušā vecumā ir grūtāk, jo visiem ir maz laika. | As an adult it's harder because everyone has little time.
 
-# B1 | Kafija un kafejnīcas | Coffee and cafés
+# B1.2 | Kafija un kafejnīcas | Coffee and cafés | Attieksmes palīgteikumi
 ? Vai tev patīk strādāt kafejnīcā? | Do you like working in a café?
 ? Kāda ir tava mīļākā kafejnīca? | What's your favourite café?
 + atmosfēra | atmosphere
@@ -229,7 +229,7 @@
 = Mana mīļākā kafejnīca ir maza vieta Miera ielā. | My favourite café is a small place on Miera Street.
 = Man patīk, ka tur cep svaigas maizītes. | I like that they bake fresh buns there.
 
-# B1 | Iemīļots priekšmets | A cherished object
+# B1.2 | Iemīļots priekšmets | A cherished object | Divdabji
 ? Kura lieta tev ir visdārgākā? | Which object is the most precious to you?
 ? Kāpēc? | Why?
 + dāvana | gift
@@ -241,7 +241,7 @@
 = Man visdārgākā lieta ir vecmāmiņas gredzens. | My most precious thing is my grandmother's ring.
 = Tas man atgādina par viņu katru dienu. | It reminds me of her every day.
 
-# B1 | Kā es mainījos | How I've changed
+# B1.1 | Kā es mainījos | How I've changed | Darbības vārdi ar priedēkļiem
 ? Kā tu esi mainījies pēdējo piecu gadu laikā? | How have you changed in the last five years?
 ? Kas tevi mainīja? | What changed you?
 + pārmaiņas | changes
@@ -253,7 +253,7 @@
 = Pēdējos gados es esmu kļuvusi pārliecinātāka. | In recent years I've become more confident.
 = Mani visvairāk mainīja pārcelšanās uz citu valsti. | Moving to another country changed me the most.
 
-# B1 | Sezonas darbi | Seasonal tasks
+# B1.2 | Sezonas darbi | Seasonal tasks | Ciešamā kārta
 ? Ko tu dari pavasarī un rudenī? | What do you do in spring and autumn?
 ? Vai tev ir dārzs? | Do you have a garden?
 + stādīt | to plant
@@ -265,7 +265,7 @@
 = Pavasarī es stādu puķes uz balkona. | In spring I plant flowers on the balcony.
 = Rudenī mēs ar mammu vārām ievārījumu. | In autumn mum and I make jam.
 
-# B1 | Kļūdas un mācības | Mistakes and lessons
+# B1.1 | Kļūdas un mācības | Mistakes and lessons | Nākotnes plāni un sapņi
 ? Pastāsti par kļūdu, no kuras tu kaut ko iemācījies! | Tell me about a mistake you learned from!
 ? Ko tu tagad darītu citādi? | What would you do differently now?
 + kļūda | mistake
@@ -277,7 +277,7 @@
 = Reiz es parakstīju līgumu, to neizlasot. | Once I signed a contract without reading it.
 = Tagad es vienmēr visu izlasu divreiz. | Now I always read everything twice.
 
-# B2 | Darbs no mājām | Working from home
+# B2.1 | Darbs no mājām | Working from home | Darbības vārdu valdījums
 ? Vai tu dod priekšroku darbam no mājām vai birojā? | Do you prefer working from home or in the office?
 ? Kā attālinātais darbs ietekmē attiecības ar kolēģiem? | How does remote work affect relationships with colleagues?
 + produktivitāte | productivity
@@ -290,7 +290,7 @@
 = Galvenais trūkums ir tas, ka pietrūkst spontānu sarunu. | The main drawback is the lack of spontaneous conversations.
 = Tāpēc man vislabāk der hibrīdmodelis. | That's why a hybrid model suits me best.
 
-# B2 | Tūrisms un vietējie | Tourism and locals
+# B2.1 | Tūrisms un vietējie | Tourism and locals | Sarunvaloda un slengs
 ? Vai tūrisms vairāk palīdz vai traucē pilsētai? | Does tourism help a city more or bother it more?
 ? Kā vajadzētu regulēt īstermiņa īri? | How should short-term rentals be regulated?
 + ienākumi | income
@@ -302,7 +302,7 @@
 = No ekonomikas viedokļa tūrisms rada daudz darbavietu. | From an economic point of view, tourism creates many jobs.
 = Tomēr nevar ignorēt to, ka īres cenas centrā strauji aug. | However, you can't ignore that rents in the centre are rising fast.
 
-# B2 | Izglītība un karjera | Education and career
+# B2.2 | Izglītība un karjera | Education and career | Vajadzības izteiksmes formas
 ? Vai augstākā izglītība ir nepieciešama veiksmīgai karjerai? | Is higher education necessary for a successful career?
 ? Kādas prasmes nākotnē būs vissvarīgākās? | Which skills will be most important in the future?
 + diploms | diploma
@@ -314,7 +314,7 @@
 = Es nedomāju, ka diploms garantē panākumus. | I don't think a diploma guarantees success.
 = Svarīgāk ir spēt mācīties visu dzīvi. | More important is being able to learn all your life.
 
-# B2 | Patērniecība | Consumerism
+# B2.1 | Patērniecība | Consumerism | Ekonomika un finanses
 ? Vai mēs pērkam pārāk daudz? | Do we buy too much?
 ? Kā tu cīnies ar impulsīviem pirkumiem? | How do you fight impulse buying?
 + patērēt | to consume
@@ -326,7 +326,7 @@
 = Esmu ievērojusi, ka laimīgāku mani padara pieredze, nevis lietas. | I've noticed that experiences make me happier than things.
 = Pirms kaut ko nopirkt, es pagaidu vienu nedēļu. | Before buying something, I wait a week.
 
-# B2 | Sociālie mediji un pašvērtējums | Social media and self-esteem
+# B2.1 | Sociālie mediji un pašvērtējums | Social media and self-esteem | Zinātne un pētījumi
 ? Vai sociālie mediji ietekmē jauniešu pašvērtējumu? | Do social media affect young people's self-esteem?
 ? Kā no tā pasargāt bērnus? | How can children be protected from it?
 + salīdzināt | to compare
@@ -338,7 +338,7 @@
 = Pētījumi rāda, ka pastāvīga salīdzināšana rada trauksmi. | Research shows that constant comparison causes anxiety.
 = Vecākiem vajadzētu runāt ar bērniem, nevis tikai aizliegt. | Parents should talk to their children, not just forbid.
 
-# B2 | Vegānisms | Veganism
+# B2.1 | Vegānisms | Veganism | Sarunu stratēģijas
 ? Ko tu domā par veģetāro un vegānisko uzturu? | What do you think about vegetarian and vegan diets?
 ? Vai gaļas ēšana ir ētiska? | Is eating meat ethical?
 + dzīvnieku labturība | animal welfare
@@ -350,7 +350,7 @@
 = Es cienu vegānus, tomēr pati gaļu ēdu. | I respect vegans, though I eat meat myself.
 = Ja visi ēstu mazāk gaļas, tas palīdzētu videi. | If everyone ate less meat, it would help the environment.
 
-# B2 | Pilsētas nākotne | The future of the city
+# B2.1 | Pilsētas nākotne | The future of the city | Politika un sabiedrība
 ? Kāda būs Rīga pēc divdesmit gadiem? | What will Riga be like in twenty years?
 ? Kas pilsētā jāmaina vispirms? | What should be changed in the city first?
 + infrastruktūra | infrastructure
@@ -362,7 +362,7 @@
 = Es ceru, ka centrā būs mazāk mašīnu. | I hope there will be fewer cars in the centre.
 = Vispirms būtu jāatrisina sastrēgumi pie tiltiem. | First the traffic jams at the bridges should be solved.
 
-# B2 | Mediji un ziņas | Media and news
+# B2.2 | Mediji un ziņas | Media and news | Kopsavilkums un pārstāsts
 ? No kurienes tu uzzini jaunumus? | Where do you get your news?
 ? Kā atpazīt viltus ziņas? | How do you recognise fake news?
 + avots | source
@@ -374,7 +374,7 @@
 = Es parasti lasu ziņas sabiedriskā medija vietnē. | I usually read the news on the public broadcaster's site.
 = Lai pārbaudītu informāciju, es meklēju vismaz divus avotus. | To check information, I look for at least two sources.
 
-# B2 | Vecums un pieredze | Age and experience
+# B2.2 | Vecums un pieredze | Age and experience | Nerealizētā pagātne
 ? Vai vecākiem cilvēkiem ir grūtāk atrast darbu? | Is it harder for older people to find work?
 ? Ko jaunieši var mācīties no senioriem? | What can young people learn from seniors?
 + diskriminācija | discrimination
@@ -386,7 +386,7 @@
 = Diemžēl bieži gadās, ka darba devēji izvēlas jaunākus kandidātus. | Unfortunately employers often choose younger candidates.
 = Jaunieši varētu mācīties pacietību un dzīves gudrību. | Young people could learn patience and life wisdom.
 
-# B2 | Vīrieši un sievietes darbā | Men and women at work
+# B2.2 | Vīrieši un sievietes darbā | Men and women at work | Tiesības un likumi
 ? Vai sievietēm un vīriešiem ir vienādas iespējas darbā? | Do women and men have equal opportunities at work?
 ? Kā panākt līdztiesību? | How can equality be achieved?
 + algu atšķirība | pay gap
@@ -398,7 +398,7 @@
 = Statistika liecina, ka sievietes joprojām pelna mazāk. | Statistics show that women still earn less.
 = Viens risinājums varētu būt garāks atvaļinājums tēviem. | One solution could be longer leave for fathers.
 
-# B2 | Mana pilsēta tūristiem | My town for tourists
+# B2.1 | Mana pilsēta tūristiem | My town for tourists | Īpašības vārdu noteiktā galotne
 ? Kā tu prezentētu savu dzimto pilsētu tūristam? | How would you present your home town to a tourist?
 ? Ko tūristi parasti palaiž garām? | What do tourists usually miss?
 + apskates objekts | sight
@@ -410,7 +410,7 @@
 = Ja tu brauksi uz Bandungu, noteikti pamēģini ielu ēdienu. | If you go to Bandung, be sure to try the street food.
 = Tūristi bieži nezina, ka tuvumā ir vulkāns. | Tourists often don't know there's a volcano nearby.
 
-# B2 | Sports un nauda | Sport and money
+# B2.2 | Sports un nauda | Sport and money | Divdabju sistēma
 ? Vai profesionāli sportisti pelna pārāk daudz? | Do professional athletes earn too much?
 ? Vai valstij vajadzētu finansēt sportu? | Should the state fund sport?
 + alga | salary
@@ -422,7 +422,7 @@
 = Var saprast, kāpēc zvaigznes pelna miljonus, tomēr tas šķiet negodīgi. | You can see why stars earn millions, but it seems unfair.
 = Valstij vajadzētu vairāk atbalstīt bērnu sportu. | The state should support children's sport more.
 
-# B2 | Laime un nauda | Happiness and money
+# B2.2 | Laime un nauda | Happiness and money | Eseja
 ? Vai nauda padara laimīgu? | Does money make you happy?
 ? Kas tevi patiesi iepriecina? | What truly makes you happy?
 + drošība | security
@@ -434,7 +434,7 @@
 = Līdz zināmai robežai nauda dod drošības sajūtu. | Up to a certain point money gives a sense of security.
 = Patiesībā mani visvairāk iepriecina laiks ar tuviniekiem. | What actually makes me happiest is time with loved ones.
 
-# B2 | Dzīvnieku tiesības | Animal rights
+# B2.2 | Dzīvnieku tiesības | Animal rights | Tiesības un likumi
 ? Vai zoodārziem vajadzētu pastāvēt? | Should zoos exist?
 ? Kā cilvēki var aizsargāt dzīvniekus? | How can people protect animals?
 + nebrīve | captivity
@@ -446,7 +446,7 @@
 = Daži apgalvo, ka zoodārzi glābj sugas, taču dzīvnieki cieš nebrīvē. | Some claim zoos save species, but the animals suffer in captivity.
 = Es atbalstu dzīvnieku patversmes un pats paņēmu suni no patversmes. | I support animal shelters and adopted a dog from one myself.
 
-# B2 | Tehnoloģijas skolā | Technology at school
+# B2.1 | Tehnoloģijas skolā | Technology at school | Darbības vārdu konjugācijas
 ? Vai telefoni skolā jāaizliedz? | Should phones be banned at school?
 ? Kā tehnoloģijas maina mācīšanos? | How does technology change learning?
 + uzmanība | attention
@@ -458,7 +458,7 @@
 = Esmu par aizliegumu stundu laikā, jo telefoni novērš uzmanību. | I'm for a ban during lessons because phones are distracting.
 = Būtu saprātīgi skolā mācīt arī atbildīgu interneta lietošanu. | It would be sensible to teach responsible internet use at school too.
 
-# B2 | Sapņu ceļojums | Dream trip
+# B2.1 | Sapņu ceļojums | Dream trip | Priedēkļi padziļināti
 ? Ja tev būtu neierobežots budžets, kur tu brauktu? | If you had an unlimited budget, where would you go?
 ? Kāpēc tieši tur? | Why there exactly?
 + budžets | budget
@@ -470,7 +470,7 @@
 = Ja man būtu neierobežots budžets, es apceļotu Dienvidameriku. | If I had an unlimited budget, I'd travel around South America.
 = Es vienmēr esmu sapņojusi redzēt Patagonijas ledājus. | I've always dreamed of seeing Patagonia's glaciers.
 
-# B2 | Brīvprātīgais darbs | Volunteering
+# B2.1 | Brīvprātīgais darbs | Volunteering | Divdabji -ot un -dams
 ? Vai tu kādreiz esi strādājis brīvprātīgi? | Have you ever volunteered?
 ? Vai brīvprātīgajam darbam vajadzētu būt obligātam skolēniem? | Should volunteering be compulsory for pupils?
 + brīvprātīgais | volunteer
@@ -482,7 +482,7 @@
 = Reiz es piedalījos Lielajā talkā un vācu atkritumus mežā. | Once I took part in the Big Clean-up and collected rubbish in the forest.
 = Es neesmu pārliecināta, ka brīvprātīgais darbs var būt obligāts. | I'm not sure volunteering can be compulsory.
 
-# B2 | Pārcelšanās uz citu valsti | Moving to another country
+# B2.2 | Pārcelšanās uz citu valsti | Moving to another country | Imigrācija un integrācija
 ? Kādi ir lielākie izaicinājumi, pārceļoties uz citu valsti? | What are the biggest challenges of moving to another country?
 ? Ko tu ieteiktu kādam, kurš tikko pārcēlies uz Latviju? | What would you advise someone who has just moved to Latvia?
 + birokrātija | bureaucracy
@@ -494,7 +494,7 @@
 = Lielākais izaicinājums bija birokrātija un dokumenti. | The biggest challenge was bureaucracy and documents.
 = Es ieteiktu uzreiz sākt mācīties valodu un iesaistīties kādā hobijā. | I'd advise starting to learn the language straight away and joining some hobby.
 
-# B2 | Sabiedrības novecošana | An ageing society
+# B2.2 | Sabiedrības novecošana | An ageing society | Vārddarināšana
 ? Kā sabiedrībai rūpēties par senioriem? | How should society care for the elderly?
 ? Vai pensijas vecums jāceļ? | Should the retirement age be raised?
 + pensija | pension
@@ -506,7 +506,7 @@
 = Ņemot vērā, ka cilvēki dzīvo ilgāk, šķiet loģiski strādāt ilgāk. | Considering people live longer, it seems logical to work longer.
 = Tomēr jāatceras, ka ne visi var strādāt fiziski smagu darbu līdz septiņdesmit. | However, we must remember that not everyone can do hard physical work until seventy.
 
-# B2 | Lasīšanas paradumi | Reading habits
+# B2.2 | Lasīšanas paradumi | Reading habits | Māksla un literatūra
 ? Vai tu vairāk lasi grāmatas papīrā vai ekrānā? | Do you read more on paper or on screen?
 ? Kāpēc jaunieši lasa mazāk? | Why do young people read less?
 + e-grāmata | e-book
@@ -518,7 +518,7 @@
 = Es dodu priekšroku papīra grāmatām, jo tās var sajust. | I prefer paper books because you can feel them.
 = Viens iemesls varētu būt tas, ka video ir vieglāk patērējams. | One reason could be that video is easier to consume.
 
-# B2 | Laika izmantošana | Using time
+# B2.1 | Laika izmantošana | Using time | Atgriezeniskie darbības vārdi ar priedēkļiem
 ? Ja diennaktī būtu vēl viena stunda, ko tu darītu? | If there were one more hour in a day, what would you do?
 ? Kur tu „pazaudē” visvairāk laika? | Where do you "lose" the most time?
 + lieki | pointlessly

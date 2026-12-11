@@ -1,7 +1,7 @@
 # Speaking topics (Speaking tab). "# Level (A1 … C2) | Latvian topic | English", then:
 # "? question | English", "+ word | English", "> sentence starter | English", "= sample answer sentence | English"
 
-# A1 | Iepazīstini ar sevi | Introduce yourself
+# A1.1 | Iepazīstini ar sevi | Introduce yourself | Iepazīšanās
 ? Kā tevi sauc? | What's your name?
 ? No kurienes tu esi, un kur tu dzīvo? | Where are you from and where do you live?
 ? Ko tu dari? Kur tu strādā? | What do you do? Where do you work?
@@ -19,7 +19,7 @@
 = Man ir trīsdesmit gadu, un Rīgā es dzīvoju vienu gadu. | I'm thirty and I've lived in Riga for a year.
 = Es strādāju par dizaineri, un mans hobijs ir joga. | I work as a designer and my hobby is yoga.
 
-# A1 | Mana ģimene | My family
+# A1.1 | Mana ģimene | My family | Ģimene
 ? Cik liela ir tava ģimene? | How big is your family?
 ? Vai tev ir brāļi vai māsas? | Do you have brothers or sisters?
 ? Kur dzīvo tavi vecāki? | Where do your parents live?
@@ -36,7 +36,7 @@
 = Man ir viens brālis, viņš ir jaunāks par mani. | I have one brother, he's younger than me.
 = Mani vecāki dzīvo Indonēzijā, bet mēs bieži runājam pa telefonu. | My parents live in Indonesia, but we often talk on the phone.
 
-# A1 | Mana diena | My day
+# A1.1 | Mana diena | My day | Mana diena
 ? Cikos tu ceļies? | What time do you get up?
 ? Ko tu dari no rīta un vakarā? | What do you do in the morning and the evening?
 ? Kā tu brauc uz darbu? | How do you get to work?
@@ -53,7 +53,7 @@
 = Uz darbu es braucu ar tramvaju. | I go to work by tram.
 = Vakarā es gatavoju vakariņas un mazliet lasu. | In the evening I cook dinner and read a little.
 
-# A2 | Ēdiens | Food
+# A2.1 | Ēdiens | Food | Ģenitīvs
 ? Kas tev garšo? | What do you like to eat?
 ? Vai tu labprāt gatavo? | Do you like cooking?
 ? Kāds ir tavs mīļākais latviešu ēdiens? | What's your favourite Latvian dish?
@@ -69,7 +69,7 @@
 = Es gatavoju gandrīz katru dienu. | I cook almost every day.
 = Mans mīļākais latviešu ēdiens ir aukstā zupa vasarā. | My favourite Latvian dish is cold soup in summer.
 
-# A2 | Brīvais laiks | Free time
+# A2.1 | Brīvais laiks | Free time | Brīvais laiks
 ? Ko tu dari brīvajā laikā? | What do you do in your free time?
 ? Vai tu sporto? | Do you do sport?
 ? Ko tu darīji pagājušajā nedēļas nogalē? | What did you do last weekend?
@@ -85,7 +85,7 @@
 = Divas reizes nedēļā es eju peldēt. | I go swimming twice a week.
 = Pagājušajā nedēļas nogalē es biju Jūrmalā ar draugiem. | Last weekend I was in Jūrmala with friends.
 
-# A2 | Mana pilsēta | My town
+# A2.1 | Mana pilsēta | My town | Šis / tas
 ? Kur tu dzīvo? | Where do you live?
 ? Kas tev patīk tavā pilsētā? | What do you like about your town?
 ? Kas tur ir? | What is there?
@@ -101,7 +101,7 @@
 = Netālu ir liels parks un tirgus. | Nearby there's a big park and a market.
 = Man patīk, ka pilsēta ir zaļa un ne pārāk trokšņaina. | I like that the town is green and not too noisy.
 
-# B1 | Dzīve Latvijā | Life in Latvia
+# B1.1 | Dzīve Latvijā | Life in Latvia | Viedokļa izteikšana
 ? Kāpēc tu pārcēlies uz Latviju? | Why did you move to Latvia?
 ? Kas tev šeit patīk, un kas ir grūti? | What do you like here and what is hard?
 ? Kā tu mācies latviešu valodu? | How do you learn Latvian?
@@ -118,7 +118,7 @@
 = Man patīk, ka šeit ir daudz dabas un tīrs gaiss. | I like that there's a lot of nature and clean air here.
 = Visgrūtāk man bija pierast pie garajām, tumšajām ziemām. | The hardest thing for me was getting used to the long, dark winters.
 
-# B1 | Darbs un karjera | Work and career
+# B1.2 | Darbs un karjera | Work and career | Darba intervija
 ? Kāds ir tavs darbs? | What's your job?
 ? Kas tev patīk tavā darbā? | What do you like about your job?
 ? Ko tu gribētu darīt pēc pieciem gadiem? | What would you like to do in five years?
@@ -134,7 +134,7 @@
 = Man patīk, ka es varu strādāt attālināti. | I like that I can work remotely.
 = Pēc pieciem gadiem es gribētu vadīt savu komandu. | In five years I'd like to lead my own team.
 
-# B1 | Ceļošana | Travel
+# B1.1 | Ceļošana | Travel | Saliktie laiki
 ? Kur tu biji pēdējā ceļojumā? | Where were you on your last trip?
 ? Vai tu dod priekšroku jūrai vai kalniem? | Do you prefer the sea or the mountains?
 ? Kur tu gribētu aizbraukt? | Where would you like to go?
@@ -151,7 +151,7 @@
 = Es dodu priekšroku jūrai, jo man patīk peldēt. | I prefer the sea because I like swimming.
 = Es labprāt aizbrauktu uz Islandi. | I'd love to go to Iceland.
 
-# B2 | Veselīgs dzīvesveids | A healthy lifestyle
+# B2.2 | Veselīgs dzīvesveids | A healthy lifestyle | Veselības aprūpe
 ? Ko tu dari, lai būtu vesels? | What do you do to stay healthy?
 ? Vai tev ir pietiekami daudz miega? | Do you get enough sleep?
 ? Kas tev palīdz atpūsties? | What helps you relax?
@@ -167,7 +167,7 @@
 = Man palīdz atpūsties pirts un daba. | The sauna and nature help me relax.
 = Diemžēl man ne vienmēr pietiek miega. | Unfortunately I don't always get enough sleep.
 
-# B2 | Tehnoloģijas | Technology
+# B2.1 | Tehnoloģijas | Technology | Tehnoloģijas
 ? Cik daudz laika tu pavadi telefonā? | How much time do you spend on your phone?
 ? Vai sociālie tīkli ir vairāk labi vai slikti? | Are social networks more good or bad?
 + sociālie tīkli | social networks
@@ -181,7 +181,7 @@
 = No otras puses, tie bieži rada stresu. | On the other hand, they often cause stress.
 = Es cenšos vakaros nelietot telefonu. | I try not to use my phone in the evenings.
 
-# C1 | Valoda un integrācija | Language and integration
+# C1.1 | Valoda un integrācija | Language and integration | Valoda un identitāte
 ? Vai valodas zināšanām jābūt obligātām, lai saņemtu pilsonību? | Should language skills be compulsory to get citizenship?
 ? Kā sabiedrība var palīdzēt imigrantiem integrēties? | How can society help immigrants integrate?
 + integrācija | integration
@@ -197,7 +197,7 @@
 = Tomēr jāņem vērā, ka pieaugušajiem valodu apgūt ir grūtāk. | However, one has to take into account that it's harder for adults to learn a language.
 = Tāpēc valstij vajadzētu piedāvāt bezmaksas kursus. | That's why the state should offer free courses.
 
-# C1 | Pilsēta vai lauki | City or countryside
+# C1.1 | Pilsēta vai lauki | City or countryside | Demogrāfija un reģioni
 ? Kur ir labāk dzīvot – pilsētā vai laukos? | Where is it better to live – in the city or the countryside?
 ? Kāpēc jaunieši pamet laukus? | Why do young people leave the countryside?
 + urbanizācija | urbanisation
@@ -211,7 +211,7 @@
 = Galvenais iemesls, kāpēc jaunieši aizbrauc, ir darba iespēju trūkums. | The main reason young people leave is the lack of job opportunities.
 = Attālinātais darbs varētu šo tendenci mainīt. | Remote work could change this trend.
 
-# C1 | Klimats un vide | Climate and environment
+# C1.1 | Klimats un vide | Climate and environment | Sabiedriskās debates
 ? Kas katram cilvēkam būtu jādara vides labā? | What should each person do for the environment?
 ? Vai atbildība ir indivīdiem vai valstij? | Is responsibility on individuals or the state?
 + vide | environment
@@ -225,7 +225,7 @@
 = Turklāt katrs var šķirot atkritumus un mazāk braukt ar auto. | Moreover, everyone can sort waste and drive less.
 = Tikai kopīgi mēs varam kaut ko mainīt. | Only together can we change something.
 
-# C2 | Mākslīgais intelekts | Artificial intelligence
+# C2.1 | Mākslīgais intelekts | Artificial intelligence | Izteiksmju sistēma
 ? Vai mākslīgais intelekts atvieglos vai apdraudēs darbu? | Will AI make work easier or threaten it?
 ? Kādas profesijas mainīsies visvairāk? | Which professions will change the most?
 + mākslīgais intelekts | artificial intelligence
@@ -239,7 +239,7 @@
 = Līdz ar to cilvēkiem būs jāapgūst jaunas prasmes. | Consequently people will have to learn new skills.
 = Tomēr radošums un empātija joprojām paliks cilvēku ziņā. | Still, creativity and empathy will remain in human hands.
 
-# C2 | Tradīcijas mūsdienās | Traditions today
+# C2.1 | Tradīcijas mūsdienās | Traditions today | Folklora un mitoloģija
 ? Vai tradīcijas mūsdienās vēl ir svarīgas? | Are traditions still important today?
 ? Kuras latviešu tradīcijas tev šķiet interesantākās? | Which Latvian traditions do you find most interesting?
 + mantojums | heritage

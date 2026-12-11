@@ -1,0 +1,259 @@
+# Speaking topics written for specific course lessons. Header: # LEVEL | Latvian title | English title | course lesson
+
+# A0 | Kāpēc latviešu valoda? | Why Latvian? | Latvija un latviešu valoda
+? Vai tu runā latviski? | Do you speak Latvian?
+? Kur ir Rīga? | Where is Riga?
++ jā / nē | yes / no
++ mazliet | a little
++ latviski | in Latvian
+> Es mācos … | I am learning …
+> Rīga ir … | Riga is …
+= Jā, mazliet. Es mācos latviešu valodu. | Yes, a little. I'm learning Latvian.
+= Rīga ir Latvijā. | Riga is in Latvia.
+
+# A0 | Mans vārds pa burtiem | Spelling my name | Alfabēts
+? Kā tevi sauc? | What's your name?
+? Kā to raksta? | How do you spell it?
++ burts | letter
++ garais "ā" | long "ā"
++ ar mīkstinājumu | with a softening mark
+> Mani sauc … | My name is …
+> To raksta: … | It's spelled: …
+= Mani sauc Ņina. To raksta: Ņ, i, n, a. | My name is Ņina. It's spelled: Ņ, i, n, a.
+
+# A0 | Kad tu nesaproti | When you don't understand | Pirmie vārdi
+? Ko tu saki, ja nesaproti? | What do you say if you don't understand?
+? Kā pajautāt, ko vārds nozīmē? | How do you ask what a word means?
++ Es nesaprotu. | I don't understand.
++ lēnāk | more slowly
++ atkārtojiet | repeat
+> Atvainojiet, … | Excuse me, …
+> Ko nozīmē … ? | What does … mean?
+= Atvainojiet, es nesaprotu. Lūdzu, runājiet lēnāk. | Sorry, I don't understand. Please speak more slowly.
+= Ko nozīmē "labprāt"? | What does "labprāt" mean?
+
+# A0 | Garš vai īss? | Long or short? | Garie un īsie patskaņi
+? Kā tu saki "māja"? | How do you say "māja"?
+? Vai "kazas" un "kāzas" ir viens vārds? | Are "kazas" and "kāzas" the same word?
++ garš | long
++ īss | short
++ patskanis | vowel
+> Garais "ā" ir … | The long "ā" is …
+= Nē. Kazas ir dzīvnieki, kāzas ir svētki. | No. Kazas are animals, kāzas is a wedding.
+
+# A0 | Pieklājīgi, lūdzu | Politely, please | Pieklājības frāzes
+? Ko tu saki, kad kāds tev palīdz? | What do you say when someone helps you?
+? Ko tu saki, kad tu aizej? | What do you say when you leave?
++ liels paldies | thank you very much
++ nav par ko | you're welcome
++ uz tikšanos | see you
+> Liels … | Many …
+> Jauku … | Have a nice …
+= Liels paldies! Jauku dienu! | Thank you very much! Have a nice day!
+
+# A0 | Manas krāsas | My colours | Krāsas un pamatvārdi
+? Kāda ir tava mīļākā krāsa? | What's your favourite colour?
+? Kāda krāsa ir tava soma? | What colour is your bag?
++ zils / zila | blue
++ zaļš / zaļa | green
++ melns / melna | black
+> Mana mīļākā krāsa ir … | My favourite colour is …
+> Mana soma ir … | My bag is …
+= Mana mīļākā krāsa ir zaļa. Mana soma ir melna. | My favourite colour is green. My bag is black.
+
+# A1.1 | Kas tu esi? | Who are you? | Darbības vārds "būt"
+? Kas tu esi pēc profesijas? | What do you do?
+? Vai tu esi precējies? | Are you married?
+? Kur tu esi tagad? | Where are you now?
++ esmu | I am
++ neesmu | I am not
++ esam | we are
+> Es esmu … | I am …
+> Mēs esam … | We are …
+= Es esmu programmētāja. Es neesmu precējusies. | I am a programmer. I'm not married.
+= Tagad es esmu mājās. | Now I'm at home.
+
+# A1.1 | Manā istabā | In my room | Lietvārdi
+? Kas ir tavā istabā? | What is in your room?
+? Cik tev ir logu? | How many windows do you have?
++ galds / galdi | table / tables
++ krēsls / krēsli | chair / chairs
++ grāmata / grāmatas | book / books
+> Manā istabā ir … | In my room there is …
+= Manā istabā ir gulta, galds un divi krēsli. | In my room there's a bed, a table and two chairs.
+
+# A1.1 | Mans un tavs | Mine and yours | Piederības vietniekvārdi
+? Kāds ir tavs telefons? | What's your phone like?
+? Kur dzīvo tava ģimene? | Where does your family live?
++ mans / mana | my
++ tavs / tava | your
++ mūsu | our
+> Mans … ir … | My … is …
+> Mana ģimene dzīvo … | My family lives …
+= Mans telefons ir vecs. Mana ģimene dzīvo Bali. | My phone is old. My family lives in Bali.
+
+# A1.1 | Kas tas ir? | What's that? | Tas, tā, tie, tās
+? Kas tas ir uz galda? | What's that on the table?
+? Kas tie ir? | What are those?
++ tas | that (m)
++ tā | that (f)
++ tie / tās | those (m / f)
+> Tas ir … | That is …
+> Tās ir … | Those are …
+= Tas ir mans dators, un tās ir manas atslēgas. | That's my computer, and those are my keys.
+
+# A1.2 | Ko tu pērc? | What do you buy? | Akuzatīvs
+? Ko tu parasti pērc veikalā? | What do you usually buy at the shop?
+? Ko tu ēd brokastīs? | What do you eat for breakfast?
++ maizi | bread (object)
++ pienu | milk (object)
++ kafiju | coffee (object)
+> Es pērku … | I buy …
+> Brokastīs es ēdu … | For breakfast I eat …
+= Es pērku maizi, pienu un sieru. | I buy bread, milk and cheese.
+= Brokastīs es ēdu putru un dzeru kafiju. | For breakfast I eat porridge and drink coffee.
+
+# A1.2 | Kur tu ej? | Where are you going? | Darbības vārds "iet"
+? Kur tu ej no rīta? | Where do you go in the morning?
+? Kur jūs ejat sestdien? | Where are you going on Saturday?
++ eju / ej / iet | I go / you go / goes
++ ejam / ejat | we go / you go
++ gāju | I went
+> Es eju uz … | I go to …
+> Sestdien mēs ejam … | On Saturday we go …
+= No rīta es eju uz darbu. | In the morning I go to work.
+= Sestdien mēs ejam uz tirgu. | On Saturday we go to the market.
+
+# A1.2 | Kur ir aptieka? | Where's the pharmacy? | Kur un uz kurieni?
+? Kur ir tuvākā aptieka? | Where's the nearest pharmacy?
+? Kā es varu nokļūt uz staciju? | How can I get to the station?
++ pa labi / pa kreisi | right / left
++ taisni | straight on
++ blakus | next to
+> Ejiet … | Go …
+> Tā ir blakus … | It's next to …
+= Ejiet taisni un tad pa labi. Aptieka ir blakus bankai. | Go straight on and then right. The pharmacy is next to the bank.
+
+# A1.2 | Ar ko un par ko? | With whom and about what? | Ar un par
+? Ar ko tu dzīvo? | Who do you live with?
+? Par ko tu runā ar draugiem? | What do you talk about with friends?
++ ar draugu | with a friend
++ ar autobusu | by bus
++ par darbu | about work
+> Es dzīvoju ar … | I live with …
+> Mēs runājam par … | We talk about …
+= Es dzīvoju ar savu draugu un kaķi. | I live with my boyfriend and a cat.
+= Mēs runājam par filmām un ceļojumiem. | We talk about films and travel.
+
+# A1.2 | No kurienes uz kurieni? | From where to where? | Prievārdi: pirmie soļi
+? Kā tu brauc no mājām uz darbu? | How do you get from home to work?
+? Vai tu dzer kafiju ar cukuru vai bez? | Do you drink coffee with or without sugar?
++ no mājām | from home
++ līdz centram | to the centre
++ bez cukura | without sugar
+> Es braucu no … uz … | I go from … to …
+> Es dzeru kafiju … | I drink coffee …
+= Es braucu no mājām līdz centram ar tramvaju. | I go from home to the centre by tram.
+= Es dzeru kafiju bez cukura. | I drink coffee without sugar.
+
+# A1.2 | Ko tu ēd un dzer? | What do you eat and drink? | Neregulārie darbības vārdi
+? Ko tu šodien ēdi? | What did you eat today?
+? Ko tu dod draugam dzimšanas dienā? | What do you give a friend on their birthday?
++ ēst / ēdu | to eat / I eat
++ dzert / dzeru | to drink / I drink
++ dot / dodu | to give / I give
+> Šodien es ēdu … | Today I ate …
+> Es parasti dodu … | I usually give …
+= Šodien es ēdu zupu un dzēru tēju. | Today I ate soup and drank tea.
+= Es parasti dodu grāmatu vai ziedus. | I usually give a book or flowers.
+
+# A2.1 | Kā tu jūties? | How do you feel? | Sajūtas un emocijas
+? Kā tu šodien jūties? | How do you feel today?
+? Kas tevi padara laimīgu? | What makes you happy?
+? Ko tu dari, kad esi bēdīgs? | What do you do when you're sad?
++ priecīgs / priecīga | happy
++ noguris / nogurusi | tired
++ nervozs / nervoza | nervous
+> Šodien es jūtos … | Today I feel …
+> Mani priecē … | … makes me happy
+= Šodien es jūtos mazliet nogurusi, jo gulēju maz. | Today I feel a bit tired because I slept little.
+= Mani priecē saule, jūra un labi draugi. | Sun, sea and good friends make me happy.
+
+# A2.2 | Vārdi ar dažādām galotnēm | Words with different endings | Lietvārdu deklinācijas
+? Kāds ir tavs mīļākais latviešu vārds? | What's your favourite Latvian word?
+? Kuras galotnes tev ir grūtas? | Which endings are hard for you?
++ deklinācija | declension
++ galotne | ending
++ izņēmums | exception
+> Mans mīļākais vārds ir … | My favourite word is …
+> Man ir grūti ar … | I find … hard
+= Mans mīļākais vārds ir "sirds". Tas ir sieviešu dzimtē, lai gan beidzas ar -s! | My favourite word is "sirds". It's feminine even though it ends in -s!
+
+# A1.2 | Bankā un pastā | At the bank and post office | Iestādes
+? Kā tu atvēri kontu bankā? | How did you open a bank account?
+? Kā nosūtīt paku uz ārzemēm? | How do you send a parcel abroad?
++ konts | account
++ pase | passport
++ paka | parcel
+> Man vajadzēja … | I needed …
+> Lai nosūtītu paku, … | To send a parcel, …
+= Man vajadzēja pasi un uzturēšanās atļauju. | I needed a passport and a residence permit.
+= Lai nosūtītu paku, jāaizpilda veidlapa. | To send a parcel, you have to fill in a form.
+
+# A2.2 | Ko tev teica? | What were you told? | Netiešā runa
+? Ko tev vakar teica draugs? | What did your friend tell you yesterday?
+? Ko skolotājs jautāja? | What did the teacher ask?
++ teica, ka … | said that …
++ jautāja, vai … | asked whether …
++ atbildēja | answered
+> Viņš teica, ka … | He said that …
+> Viņa jautāja, vai … | She asked whether …
+= Draugs teica, ka viņš brauks uz Liepāju. | My friend said he would go to Liepāja.
+= Skolotājs jautāja, vai mēs esam gatavi eksāmenam. | The teacher asked whether we were ready for the exam.
+
+# A2.2 | Eksāmena saruna | Exam conversation | Eksāmena prakse
+? Pastāstiet par sevi! | Tell us about yourself!
+? Kāpēc jūs mācāties latviešu valodu? | Why are you learning Latvian?
+? Ko jūs darāt brīvajā laikā? | What do you do in your free time?
++ jau | already
++ tāpēc, ka | because
++ piemēram | for example
+> Es dzīvoju Latvijā jau … | I have lived in Latvia for …
+> Es mācos latviešu valodu, jo … | I'm learning Latvian because …
+= Es dzīvoju Latvijā jau divus gadus un strādāju IT uzņēmumā. | I've lived in Latvia for two years and work in an IT company.
+= Es mācos latviešu valodu, jo gribu runāt ar kolēģiem un kaimiņiem. | I'm learning Latvian because I want to talk to colleagues and neighbours.
+
+# B1.2 | Latvijas vēsture | Latvian history | Latvijas vēsture
+? Kas, tavuprāt, ir svarīgākais notikums Latvijas vēsturē? | What do you think is the most important event in Latvian history?
+? Ko tu zini par 1918. gadu? | What do you know about 1918?
+? Kāda ir tavas valsts vēsture? | What is your country's history like?
++ neatkarība | independence
++ okupācija | occupation
++ Baltijas ceļš | the Baltic Way
+> Mani visvairāk pārsteidza … | What surprised me most was …
+> Manā valstī … | In my country …
+= Mani visvairāk pārsteidza Baltijas ceļš, kad divi miljoni cilvēku sadevās rokās. | What surprised me most was the Baltic Way, when two million people joined hands.
+= Manā valstī neatkarību arī atguva pēc ilgas cīņas. | My country also regained independence after a long struggle.
+
+# B2.1 | Mīļvārdiņi | Little words of love | Pamazināmie vārdi
+? Kā tevi sauca bērnībā? | What were you called as a child?
+? Kādus pamazināmos vārdus tu dzirdi visbiežāk? | Which diminutives do you hear most often?
+? Vai tavā valodā ir pamazināmie vārdi? | Does your language have diminutives?
++ māmiņa | mummy
++ saulīte | little sun (dear)
++ kafijiņa | a nice little coffee
+> Bērnībā mani sauca … | As a child I was called …
+> Visbiežāk es dzirdu … | Most often I hear …
+= Bērnībā mani sauca par Annīti. | As a child I was called Annīte.
+= Visbiežāk es dzirdu "kafijiņa" un "paldies, saulīt!". | Most often I hear "kafijiņa" and "thanks, sunshine!".
+
+# A0 | Palīdziet, lūdzu! | Help, please! | Zīmes un palīdzība
+? Ko tu saki, ja esi apmaldījies? | What do you say if you are lost?
+? Ko nozīmē "Ieeja" un "Izeja"? | What do "Ieeja" and "Izeja" mean?
++ Palīdziet, lūdzu! | Help, please!
++ ieeja / izeja | entrance / exit
++ Es esmu apmaldījies. | I am lost.
+> Atvainojiet, vai jūs varat … | Excuse me, can you …
+> "Ieeja" nozīmē … | "Ieeja" means …
+= Atvainojiet, vai jūs varat man palīdzēt? Es esmu apmaldījies. | Excuse me, can you help me? I am lost.
+= "Ieeja" nozīmē "entrance", un "izeja" nozīmē "exit". | "Ieeja" means "entrance" and "izeja" means "exit".
