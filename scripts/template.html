@@ -475,13 +475,17 @@ function coDoneWords(si){const out=[];CO.forEach((c,i)=>{if(si!=null&&i!==si)ret
 function coNextLesson(){for(let si=0;si<CO.length;si++)for(let li=0;li<CO[si].ls.length;li++)if(!CD[coKey(si,li)])return[si,li];return null}
 const coCode=lv=>lv==="A0"?"A1":lv.slice(0,2);
 function goView(v){const b=[...$("nav").children].find(x=>x.dataset.v===v);b&&b.click()}
-function coBackup(exp){const bx=$("cbx");if(!bx)return;let code="";if(exp){const o={};for(let i=0;i<localStorage.length;i++){const k=localStorage.key(i);if(k.startsWith("lv-"))o[k]=localStorage.getItem(k)}code=btoa(unescape(encodeURIComponent(JSON.stringify(o))));const done=()=>{bx.hidden=true;$("cbt0").innerHTML="Copied ✓ Now paste it on your other device.";clearTimeout(coBackup.t);coBackup.t=setTimeout(()=>{$("cbt0").textContent="Copy your code here, paste it there."},6000)};
- if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(code).then(done,()=>coBackupShow(code));return}return coBackupShow(code)}
+function coBackup(exp){const bx=$("cbx");if(!bx)return;let code="";if(exp){const o={};for(let i=0;i<localStorage.length;i++){const k=localStorage.key(i);if(k.startsWith("lv-"))o[k.slice(3)]=localStorage.getItem(k)}cbPack(o).then(code=>{const done=()=>{bx.hidden=true;$("cbt0").innerHTML="Copied ✓ Now paste it on your other device.";clearTimeout(coBackup.t);coBackup.t=setTimeout(()=>{$("cbt0").textContent="Copy your code here, paste it there."},6000)};
+ if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(code).then(done,()=>coBackupShow(code));return}coBackupShow(code)});return}
  coBackupShow(null)}
 function coBackupShow(code){const bx=$("cbx"),exp=code!=null;code=code||"";
  bx.hidden=false;bx.innerHTML=`<p>${exp?"Copied! Now tap Paste a code on your other device.":"Paste your code:"}</p><textarea id="cbt" rows="4"${exp?" readonly":""}>${code}</textarea><div class="sm">${exp?`<button class="btn" id="cbc">Copy</button>`:`<button class="btn p" id="cbi">Load my progress</button>`}<button class="btn" id="cbx2">Close</button></div><div class="msg bad" id="cbm"></div>`;
  $("cbx2").onclick=()=>{bx.hidden=true};if(exp){$("cbt").select();$("cbc").onclick=()=>{$("cbt").select();try{navigator.clipboard.writeText(code)}catch(e){document.execCommand("copy")}$("cbc").textContent="Copied ✓"}}
- else $("cbi").onclick=()=>{try{const o=JSON.parse(decodeURIComponent(escape(atob($("cbt").value.trim()))));Object.keys(o).forEach(k=>{if(k.startsWith("lv-"))localStorage.setItem(k,o[k])});location.reload()}catch(e){$("cbm").textContent="That code doesn't look right."}}}
+ else $("cbi").onclick=()=>cbUnpack($("cbt").value).then(o=>{Object.keys(o).forEach(k=>{const K=k.startsWith("lv-")?k:"lv-"+k;localStorage.setItem(K,o[k])});location.reload()}).catch(()=>{$("cbm").textContent="That code doesn't look right."})}
+// Backup code: "~" + base64url(deflate-raw(JSON)), keys without the "lv-" prefix. Old plain-base64 codes still import.
+async function cbPipe(bytes,stream){return new Uint8Array(await new Response(new Blob([bytes]).stream().pipeThrough(stream)).arrayBuffer())}
+async function cbPack(o){const j=JSON.stringify(o);if(typeof CompressionStream=="undefined")return btoa(unescape(encodeURIComponent(j)));const b=await cbPipe(new TextEncoder().encode(j),new CompressionStream("deflate-raw"));let s="";for(let i=0;i<b.length;i+=8192)s+=String.fromCharCode.apply(null,b.subarray(i,i+8192));return "~"+btoa(s).replace(/\+/g,"-").replace(/\//g,"_").replace(/=+$/,"")}
+async function cbUnpack(t){t=t.replace(/\s+/g,"");if(t[0]!="~")return JSON.parse(decodeURIComponent(escape(atob(t))));const b=Uint8Array.from(atob(t.slice(1).replace(/-/g,"+").replace(/_/g,"/")),c=>c.charCodeAt(0));return JSON.parse(new TextDecoder().decode(await cbPipe(b,new DecompressionStream("deflate-raw"))))}
 $("cexp").onclick=()=>coBackup(true);$("cimp").onclick=()=>coBackup(false);
 // review: spaced repetition over words from finished lessons
 let RV=store.get("lv-crv",{mode:"flip"});
