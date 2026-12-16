@@ -26,7 +26,7 @@
 + paldies = thank you
 + liels paldies = thank you very much
 + nav par ko = you're welcome / no problem
-+ piedodiet = sorry (I apologise)
++ piedodiet = sorry
 + nekas = no problem / it's nothing
 + labprāt = gladly
 + protams = of course

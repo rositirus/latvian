@@ -6,8 +6,25 @@ ROOT = Path(__file__).resolve().parent.parent
 GROUP_ORDER_FIRST = ["Basics", "Settling in"]
 
 
+FIX = dict(re.split(r"\s*=\s*", l.strip(), maxsplit=1)
+           for l in (ROOT / "content" / "pronunciation.txt").read_text(encoding="utf-8").splitlines()
+           if l.strip() and not l.startswith("#"))
+LETTERS = r"[^\W\d_]+"
+
+
+def respell(text):
+    """Text as the voice must read it: words from content/pronunciation.txt are respelled."""
+    def one(m):
+        w = m.group(0)
+        f = FIX.get(w.lower())
+        return w if not f else f[0].upper() + f[1:] if w[0].isupper() else f
+    return re.sub(LETTERS, one, text)
+
+
 def audio_id(text: str) -> str:
-    return hashlib.md5(text.encode("utf-8")).hexdigest()[:10]
+    # A respelled clip gets a new name, because browsers keep the old file for a year.
+    key = "|".join([text] + [FIX[w.lower()] for w in re.findall(LETTERS, text) if w.lower() in FIX])
+    return hashlib.md5(key.encode("utf-8")).hexdigest()[:10]
 
 
 def parse(path=ROOT / "content" / "curriculum.txt"):
@@ -180,6 +197,38 @@ def parse_course():
     return out
 
 
+def parse_focus():
+    """Read content/focus.txt: hand-picked Focus material, keyed by course lesson title (format in README)."""
+    out = []
+    pair = lambda t: [x.strip() for x in t.split(" = ", 1)]
+    cells = lambda t: [x.strip() for x in t.split("|")]
+    for raw in (ROOT / "content" / "focus.txt").read_text(encoding="utf-8").splitlines():
+        line = raw.strip()
+        if not line or line.startswith("## "):
+            continue
+        k, body = line[0], line[1:].strip()
+        if k == "#":
+            out.append({"k": body, "w": [], "p": [], "d": [], "dq": [], "g": [], "gq": [],
+                        "r": [], "rq": [], "s": []})
+            continue
+        T = out[-1]
+        if k in "+>=-":
+            T[{"+": "w", ">": "p", "=": "r", "-": "d"}[k]].append(pair(body))
+        elif k in "*%!?~":
+            T[{"*": "dq", "%": "rq", "!": "s", "?": "g", "~": "gq"}[k]].append(cells(body))
+        else:
+            raise ValueError("focus.txt: " + line)
+    for T in out:  # [gap sentence, right, wrong, wrong, English] -> add the full sentence for the audio clip
+        for q in T["gq"]:
+            q.append(re.sub(r"\s*\(.*?\)", "", q[0]).replace("___", q[1]))
+        want = {"w": 8, "p": 6, "dq": 2, "g": 1, "gq": 3, "rq": 2, "s": 3}
+        bad = {k: len(T[k]) for k, n in want.items() if len(T[k]) != n}
+        assert not bad, (T["k"], bad)
+    titles = {L["t"] for c in parse_course() for L in c["ls"]}
+    assert not (miss := [T["k"] for T in out if T["k"] not in titles]), miss
+    return out
+
+
 def glossary(modules, reading):
     """Meaning for every word form in the reading texts: curriculum single words, then reading_words.txt."""
     g = {}
@@ -205,6 +254,13 @@ def items(modules, reading=None, speaking=None, course=None):
                     yield lv, L["say"][lv], "-25%"
                     continue
                 yield lv, re.sub(r"^[AB]: ", "", lv).replace(" / ", ", ").replace("…", ""), "-10%"
+    for T in parse_focus():
+        for lv, _ in T["w"] + T["p"] + T["r"]:
+            yield lv, lv, "-10%"
+        for lv, _ in T["d"]:
+            yield lv[3:], lv[3:], "-10%"
+        for lv in [q[-1] for q in T["gq"]] + [x[1] for x in T["s"]]:
+            yield lv, lv, "-10%"
     for mod in modules:
         for lv, _ in mod["w"] + mod["s"]:
             spoken = mod.get("say", {}).get(lv)
@@ -235,7 +291,8 @@ def main():
     html = (ROOT / "scripts" / "template.html").read_text(encoding="utf-8")
     dump = lambda x: json.dumps(x, ensure_ascii=False, separators=(",", ":"))
     js = ("var M=" + dump(data) + ",CO=" + dump(course) + ",R=" + dump(reading) + ",SP=" + dump(speaking)
-          + ",RW=" + dump(glossary(modules, reading)) + ";\n")
+          + ",FO=" + dump(parse_focus())
+          + ",RW=" + dump(glossary(modules, reading)) + ",SF=" + dump(FIX) + ";\n")
     name = "data/" + hashlib.md5(js.encode("utf-8")).hexdigest()[:10] + ".js"
     (ROOT / "data").mkdir(exist_ok=True)
     for old in (ROOT / "data").glob("*.js"):

@@ -5,7 +5,7 @@ Usage:  pip install edge-tts  &&  python scripts/generate_audio.py
 """
 import asyncio, os, sys
 import edge_tts
-from build import ROOT, parse, items, audio_id
+from build import ROOT, parse, items, audio_id, respell
 
 VOICE = "lv-LV-EveritaNeural"
 OUT = ROOT / "audio"
@@ -15,7 +15,7 @@ async def one(sem, text, spoken, rate, failed):
     path = OUT / f"{audio_id(text)}.mp3"
     if path.exists() and path.stat().st_size > 800:
         return
-    spoken = spoken.replace("…", "").replace(" / ", ", ")
+    spoken = respell(spoken.replace("…", "").replace(" / ", ", "))
     async with sem:
         for _ in range(4):
             try:

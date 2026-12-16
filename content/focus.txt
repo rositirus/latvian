@@ -1,0 +1,434 @@
+## Focus: hand-picked material for some course lessons. All other lessons get their Focus steps from the course itself (format: see README)
+
+# Iepazīšanās
++ es = I
++ tu = you (to a friend)
++ jūs = you (polite, or several people)
++ vārds = name; word
++ valsts = country
++ valoda = language
++ darbs = work
++ draugs = friend
+> Mani sauc Anna. = My name is Anna.
+> Es esmu no Vācijas. = I am from Germany.
+> Es dzīvoju Rīgā. = I live in Riga.
+> Es mācos latviešu valodu. = I am learning Latvian.
+> Kā jūs sauc? = What is your name?
+> Prieks iepazīties! = Nice to meet you!
+- A: Sveiki! Kā jūs sauc? = Hello! What is your name?
+- B: Mani sauc Marks. Un jūs? = My name is Marks. And you?
+- A: Mani sauc Ilze. No kurienes jūs esat? = My name is Ilze. Where are you from?
+- B: Es esmu no Itālijas. = I am from Italy.
+- A: Prieks iepazīties! = Nice to meet you!
+* What is the man's name? | Marks | Jānis | Pēteris
+* Where is he from? | Italy | Germany | Latvia
+? “To be” changes with the person | Start with three: es esmu (I am), tu esi (you are), viņš / viņa ir (he / she is).
+~ Es ___ no Vācijas. | esmu | esi | ir | I am from Germany.
+~ Tu ___ mans draugs. | esi | esmu | ir | You are my friend.
+~ Viņa ___ Rīgā. | ir | esmu | esi | She is in Riga.
+= Mani sauc Laura. = My name is Laura.
+= Es esmu no Spānijas. = I am from Spain.
+= Tagad es dzīvoju Rīgā. = Now I live in Riga.
+= Es mācos latviešu valodu. = I am learning Latvian.
+% Where is Laura from? | Spain | Latvia | Germany
+% Where does she live now? | Riga | Madrid | Berlin
+! You meet someone new. Say hello and your name. | Sveiki! Mani sauc Anna. | Hello! My name is Anna.
+! They ask where you are from. Answer. | Es esmu no Vācijas. | I am from Germany.
+! Tell them you are happy to meet them. | Prieks iepazīties! | Nice to meet you!
+
+# Ģimene
++ ģimene = family
++ māte = mother
++ tēvs = father
++ brālis = brother
++ māsa = sister
++ vīrs = husband
++ sieva = wife
++ bērns = child
+> Tā ir mana ģimene. = This is my family.
+> Man ir viena māsa. = I have one sister.
+> Man nav brāļa. = I don't have a brother.
+> Vai jums ir bērni? = Do you have children?
+> Mans vīrs ir no Latvijas. = My husband is from Latvia.
+> Kā sauc tavu māsu? = What is your sister's name?
+- A: Vai jums ir bērni? = Do you have children?
+- B: Jā, man ir dēls un meita. = Yes, I have a son and a daughter.
+- A: Kā viņus sauc? = What are their names?
+- B: Dēlu sauc Toms, un meitu sauc Elza. = My son is called Toms, and my daughter is called Elza.
+- A: Cik jauki! = How nice!
+* How many children are there? | Two | One | Three
+* What is the daughter's name? | Elza | Anna | Ilze
+? “My” has two forms: mans and mana | Words that end in -s or -is usually take mans. Words that end in -a or -e usually take mana.
+~ Tā ir ___ māsa. | mana | mans | mani | This is my sister.
+~ Tas ir ___ brālis. | mans | mana | manu | This is my brother.
+~ Tā ir ___ ģimene. | mana | mans | mani | This is my family.
+= Mani sauc Jānis. = My name is Jānis.
+= Man ir liela ģimene. = I have a big family.
+= Mana sieva ir skolotāja. = My wife is a teacher.
+= Mums ir trīs bērni. = We have three children.
+% What is his wife's job? | Teacher | Doctor | Cook
+% How many children do they have? | Three | Two | Four
+! Show someone a family photo. Say who it is. | Tā ir mana ģimene. | This is my family.
+! Say that you have one sister. | Man ir viena māsa. | I have one sister.
+! Politely ask if someone has children. | Vai jums ir bērni? | Do you have children?
+
+# Iepirkšanās
++ maize = bread
++ piens = milk
++ olas = eggs
++ siers = cheese
++ ābols = apple
++ ūdens = water
++ gaļa = meat
++ kartupeļi = potatoes
+> Cik tas maksā? = How much does it cost?
+> Kur ir piens? = Where is the milk?
+> Vai jums ir maize? = Do you have bread?
+> Es gribētu maizi, lūdzu. = I would like bread, please.
+> Vai var maksāt ar karti? = Can I pay by card?
+> Man nevajag maisiņu. = I don't need a bag.
+- A: Labdien! Vai jums ir svaiga maize? = Hello! Do you have fresh bread?
+- B: Jā, ir. = Yes, we do.
+- A: Cik tā maksā? = How much does it cost?
+- B: Divi eiro. = Two euros.
+- A: Labi, paldies! = Good, thank you!
+* What does the customer want? | Bread | Milk | Cheese
+* How much does it cost? | 2 euros | 3 euros | 5 euros
+? The thing you want changes its ending | maize → maizi, piens → pienu, kafija → kafiju. You will hear it every time someone buys something.
+~ Es gribu ___. (maize) | maizi | maize | maizē | I want bread.
+~ Es gribu ___. (piens) | pienu | piens | pienā | I want milk.
+~ Es gribu ___. (siers) | sieru | siers | sierā | I want cheese.
+= Maize maksā divus eiro. = Bread costs two euros.
+= Piens maksā vienu eiro. = Milk costs one euro.
+= Siers maksā četrus eiro. = Cheese costs four euros.
+= Olas maksā trīs eiro. = Eggs cost three euros.
+% Which item costs the most? | Cheese | Eggs | Bread
+% What costs one euro? | Milk | Bread | Eggs
+! You can't find the milk. Ask where it is. | Kur ir piens? | Where is the milk?
+! Ask how much something costs. | Cik tas maksā? | How much does it cost?
+! You have no cash. Ask if you can pay by card. | Vai var maksāt ar karti? | Can I pay by card?
+
+# Kafejnīcā
++ kafija = coffee
++ tēja = tea
++ kūka = cake
++ zupa = soup
++ sula = juice
++ cukurs = sugar
++ rēķins = bill
++ galds = table
+> Vienu kafiju, lūdzu! = One coffee, please!
+> Es gribētu tēju ar pienu. = I would like tea with milk.
+> Vai šis galds ir brīvs? = Is this table free?
+> Ko jūs iesakāt? = What do you recommend?
+> Līdzņemšanai, lūdzu! = To take away, please!
+> Rēķinu, lūdzu! = The bill, please!
+- A: Labrīt! Ko jūs vēlaties? = Good morning! What would you like?
+- B: Vienu kafiju, lūdzu. = One coffee, please.
+- A: Ar pienu? = With milk?
+- B: Jā, un bez cukura. = Yes, and without sugar.
+- A: Vēl kaut ko? = Anything else?
+- B: Nē, paldies. Tas ir viss. = No, thank you. That is all.
+* What does the customer order? | Coffee | Tea | Juice
+* How does the customer want it? | With milk, no sugar | With sugar, no milk | With milk and sugar
+? “With” and “without” use different endings | ar (with) → ar pienu, ar cukuru. bez (without) → bez piena, bez cukura.
+~ Kafija ar ___. (piens) | pienu | piena | piens | Coffee with milk.
+~ Tēja bez ___. (cukurs) | cukura | cukuru | cukurs | Tea without sugar.
+~ Kafija bez ___. (piens) | piena | pienu | piens | Coffee without milk.
+= Šodien kafejnīcā ir tomātu zupa. = Today the café has tomato soup.
+= Zupa maksā četrus eiro. = The soup costs four euros.
+= Kūka maksā trīs eiro. = The cake costs three euros.
+= Kafejnīca ir atvērta līdz sešiem. = The café is open until six.
+% What soup is there today? | Tomato | Mushroom | Fish
+% When does the café close? | At six | At four | At eight
+! Order one coffee, politely. | Vienu kafiju, lūdzu! | One coffee, please!
+! Ask if the table is free. | Vai šis galds ir brīvs? | Is this table free?
+! You are done. Ask for the bill. | Rēķinu, lūdzu! | The bill, please!
+
+# Mana diena
++ rīts = morning
++ diena = day
++ vakars = evening
++ brokastis = breakfast
++ pusdienas = lunch
++ vakariņas = dinner
++ šodien = today
++ vienmēr = always
+> Es ceļos septiņos. = I get up at seven.
+> Es ēdu brokastis. = I eat breakfast.
+> Es eju uz darbu. = I go to work.
+> Šodien es strādāju mājās. = Today I work at home.
+> Vakarā es lasu. = In the evening I read.
+> Es eju gulēt vienpadsmitos. = I go to bed at eleven.
+- A: Cikos tu celies? = What time do you get up?
+- B: Es ceļos sešos. = I get up at six.
+- A: Tik agri? = So early?
+- B: Jā, es sāku strādāt astoņos. = Yes, I start work at eight.
+- A: Es ceļos deviņos! = I get up at nine!
+* What time does the second person get up? | At six | At seven | At nine
+* When does their work start? | At eight | At nine | At six
+? The verb ending tells you who | es strādāju (I work), viņa strādā (she works), mēs strādājam (we work).
+~ Es ___ mājās. | strādāju | strādā | strādājam | I work at home.
+~ Viņa ___ Rīgā. | strādā | strādāju | strādājam | She works in Riga.
+~ Mēs ___ kopā. | strādājam | strādāju | strādā | We work together.
+= Es ceļos septiņos. = I get up at seven.
+= Es dzeru kafiju un lasu ziņas. = I drink coffee and read the news.
+= Astoņos es braucu uz darbu. = At eight I go to work.
+= Vakarā es gatavoju vakariņas. = In the evening I make dinner.
+% What does the person drink? | Coffee | Tea | Juice
+% What happens in the evening? | They make dinner | They go to the cinema | They work
+! Say what time you get up. | Es ceļos septiņos. | I get up at seven.
+! Say where you work today. | Šodien es strādāju mājās. | Today I work at home.
+! Say what you do in the evening. | Vakarā es lasu. | In the evening I read.
+
+# Mana māja
++ māja = house
++ istaba = room
++ virtuve = kitchen
++ gulta = bed
++ krēsls = chair
++ logs = window
++ durvis = door
++ atslēga = key
+> Es dzīvoju dzīvoklī. = I live in a flat.
+> Kur ir vannas istaba? = Where is the bathroom?
+> Atslēga ir uz galda. = The key is on the table.
+> Virtuvē ir liels logs. = There is a big window in the kitchen.
+> Man patīk mana istaba. = I like my room.
+> Lūdzu, aizver durvis! = Please close the door!
+- A: Kur ir mana atslēga? = Where is my key?
+- B: Varbūt virtuvē? = Maybe in the kitchen?
+- A: Nē, tur nav. = No, it isn't there.
+- B: Paskaties somā! = Look in the bag!
+- A: Jā, tā ir somā. Paldies! = Yes, it is in the bag. Thank you!
+* What is the person looking for? | A key | A bag | A chair
+* Where is it? | In the bag | In the kitchen | On the table
+? “In” is an ending, not a word | Make the last vowel long: istaba → istabā, virtuve → virtuvē. Words in -s get -ā: veikals → veikalā.
+~ Es esmu ___. (virtuve) | virtuvē | virtuve | virtuvi | I am in the kitchen.
+~ Soma ir ___. (istaba) | istabā | istaba | istabu | The bag is in the room.
+~ Viņš ir ___. (veikals) | veikalā | veikals | veikalu | He is in the shop.
+= Mans dzīvoklis ir mazs. = My flat is small.
+= Tajā ir divas istabas un virtuve. = It has two rooms and a kitchen.
+= Istabā ir gulta un galds. = In the room there is a bed and a table.
+= Virtuvē ir divi krēsli. = In the kitchen there are two chairs.
+% How big is the flat? | Small | Big | Very big
+% Where are the chairs? | In the kitchen | In the room | By the window
+! You are a guest. Ask where the bathroom is. | Kur ir vannas istaba? | Where is the bathroom?
+! Tell someone the key is on the table. | Atslēga ir uz galda. | The key is on the table.
+! Say you live in a flat. | Es dzīvoju dzīvoklī. | I live in a flat.
+
+# Transports
++ pilsēta = city
++ iela = street
++ pietura = stop (bus, tram)
++ autobuss = bus
++ vilciens = train
++ biļete = ticket
++ stacija = station
++ lidosta = airport
+> Kur ir stacija? = Where is the station?
+> Ejiet taisni! = Go straight ahead!
+> Pagriezieties pa labi! = Turn right!
+> Pagriezieties pa kreisi! = Turn left!
+> Vienu biļeti, lūdzu! = One ticket, please!
+> Kad atiet vilciens? = When does the train leave?
+- A: Atvainojiet, kur ir stacija? = Excuse me, where is the station?
+- B: Ejiet taisni un tad pa labi. = Go straight and then right.
+- A: Vai tas ir tālu? = Is it far?
+- B: Nē, piecas minūtes. = No, five minutes.
+- A: Liels paldies! = Thank you very much!
+* What is the person looking for? | The station | The airport | A shop
+* How far is it? | Five minutes | Ten minutes | One hour
+? “To” and “from” use different endings | uz (to) → uz staciju, uz centru. no (from) → no stacijas, no centra.
+~ Es braucu uz ___. (stacija) | staciju | stacijas | stacija | I am going to the station.
+~ Es braucu no ___. (lidosta) | lidostas | lidostu | lidosta | I am coming from the airport.
+~ Autobuss uz ___. (centrs) | centru | centra | centrs | The bus to the centre.
+= Vilciens uz Jūrmalu atiet desmitos. = The train to Jūrmala leaves at ten.
+= Biļete maksā divus eiro. = The ticket costs two euros.
+= Brauciens ilgst trīsdesmit minūtes. = The trip takes thirty minutes.
+= Stacija ir pilsētas centrā. = The station is in the city centre.
+% When does the train leave? | At ten | At two | At three
+% How long is the trip? | 30 minutes | 10 minutes | 2 hours
+! You are lost. Ask where the station is. | Atvainojiet, kur ir stacija? | Excuse me, where is the station?
+! Buy one ticket. | Vienu biļeti, lūdzu! | One ticket, please!
+! Tell someone to turn right. | Pagriezieties pa labi! | Turn right!
+
+# Apģērbs
++ krekls = shirt
++ bikses = trousers
++ kleita = dress
++ jaka = jacket
++ kurpes = shoes
++ cepure = hat
++ izmērs = size
++ krāsa = colour
+> Vai es varu to pielaikot? = Can I try it on?
+> Vai jums ir lielāks izmērs? = Do you have a bigger size?
+> Tas ir par mazu. = It is too small.
+> Tas ir par dārgu. = It is too expensive.
+> Man patīk šī jaka. = I like this jacket.
+> Es to ņemšu. = I will take it.
+- A: Vai varu jums palīdzēt? = Can I help you?
+- B: Jā, es meklēju jaku. = Yes, I am looking for a jacket.
+- A: Kādu krāsu jūs vēlaties? = What colour would you like?
+- B: Zilu, lūdzu. = Blue, please.
+- A: Šī jaka maksā trīsdesmit eiro. = This jacket costs thirty euros.
+* What is the customer looking for? | A jacket | A dress | Shoes
+* Which colour? | Blue | Black | Red
+? The describing word matches the thing | balts krekls (a white shirt), balta jaka (a white jacket), baltas kurpes (white shoes).
+~ ___ kleita (sarkans) | sarkana | sarkans | sarkanas | a red dress
+~ ___ krekls (balts) | balts | balta | baltas | a white shirt
+~ ___ kurpes (melns) | melnas | melna | melns | black shoes
+= Šodien veikalā ir atlaides. = Today there is a sale in the shop.
+= Melna jaka maksā četrdesmit eiro. = A black jacket costs forty euros.
+= Balts krekls maksā desmit eiro. = A white shirt costs ten euros.
+= Veikals ir atvērts līdz astoņiem. = The shop is open until eight.
+% What costs ten euros? | The white shirt | The black jacket | The red dress
+% When does the shop close? | At eight | At ten | At six
+! You want to try something on. Ask. | Vai es varu to pielaikot? | Can I try it on?
+! It is too small. Ask for a bigger size. | Vai jums ir lielāks izmērs? | Do you have a bigger size?
+! You like it. Say you will take it. | Es to ņemšu. | I will take it.
+
+# Brīvais laiks
++ mūzika = music
++ grāmata = book
++ sports = sport
++ filma = film
++ daba = nature
++ jūra = sea
++ dejot = to dance
++ gatavot = to cook
+> Man patīk mūzika. = I like music.
+> Man nepatīk sports. = I don't like sport.
+> Ko tev patīk darīt? = What do you like to do?
+> Man patīk gatavot. = I like to cook.
+> Brīvdienās es eju uz mežu. = At the weekend I go to the forest.
+> Kāda ir tava mīļākā filma? = What is your favourite film?
+- A: Ko tev patīk darīt? = What do you like to do?
+- B: Man patīk lasīt. Un tev? = I like to read. And you?
+- A: Man patīk dejot. = I like to dance.
+- B: Vai tev patīk arī mūzika? = Do you like music too?
+- A: Jā, ļoti! = Yes, a lot!
+* What does the second person like? | Reading | Cooking | Swimming
+* What does the first person like? | Dancing | Reading | Sport
+? “I like” is really “to me it pleases” | So you say man patīk, not es patīk. man (to me), tev (to you), viņai (to her).
+~ ___ patīk kafija. (es) | Man | Es | Mani | I like coffee.
+~ ___ patīk jūra. (tu) | Tev | Tu | Tevi | You like the sea.
+~ ___ patīk dejot. (viņa) | Viņai | Viņa | Viņu | She likes to dance.
+= Annai patīk daba. = Anna likes nature.
+= Brīvdienās viņa brauc uz jūru. = At the weekend she goes to the sea.
+= Viņai nepatīk sports. = She doesn't like sport.
+= Vakarā viņa lasa grāmatu. = In the evening she reads a book.
+% Where does Anna go at the weekend? | To the sea | To the forest | To the cinema
+% What does she not like? | Sport | Books | Nature
+! Ask a friend what they like to do. | Ko tev patīk darīt? | What do you like to do?
+! Say one thing you like. | Man patīk mūzika. | I like music.
+! Say one thing you don't like. | Man nepatīk sports. | I don't like sport.
+
+# Pagātne
++ vakar = yesterday
++ nedēļa = week
++ laiks = time; weather
++ kino = cinema
++ parks = park
++ tirgus = market
++ agri = early
++ vēlu = late
+> Kā tev gāja? = How did it go?
+> Vakar es strādāju. = Yesterday I worked.
+> Es biju mājās visu dienu. = I was at home all day.
+> Mēs ēdām vakariņas kopā. = We had dinner together.
+> Man bija laba diena. = I had a good day.
+> Es satiku draugu. = I met a friend.
+- A: Kā pagāja tava diena? = How was your day?
+- B: Labi! Es biju parkā. = Good! I was in the park.
+- A: Ko tu tur darīji? = What did you do there?
+- B: Es satiku draudzeni. = I met a friend.
+- A: Jauki! = Nice!
+* Where was the person? | In the park | At work | In the cinema
+* What did they do there? | Met a friend | Read a book | Had dinner
+? “Was” is bij- plus an ending | es biju (I was), tu biji (you were), viņš / viņa bija (he / she was), mēs bijām (we were).
+~ Es ___ mājās. | biju | bija | bijām | I was at home.
+~ Viņa ___ parkā. | bija | biju | biji | She was in the park.
+~ Mēs ___ kino. | bijām | biju | bija | We were at the cinema.
+= Vakar bija sestdiena. = Yesterday was Saturday.
+= No rīta es biju tirgū. = In the morning I was at the market.
+= Pēc tam es satiku draugu. = After that I met a friend.
+= Vakarā mēs bijām kino. = In the evening we were at the cinema.
+% Where was the person in the morning? | At the market | At home | At the cinema
+% What day was it? | Saturday | Sunday | Monday
+! Ask a friend how their day was. | Kā pagāja tava diena? | How was your day?
+! Say you were at home. | Es biju mājās. | I was at home.
+! Say you had a good day. | Man bija laba diena. | I had a good day.
+
+# Plāni ar draugiem
++ rīt = tomorrow
++ nākamnedēļ = next week
++ sestdiena = Saturday
++ svētdiena = Sunday
++ sapulce = meeting
++ koncerts = concert
++ plāns = plan
++ ciemos = on a visit
+> Ko tu darīsi rīt? = What will you do tomorrow?
+> Rīt es strādāšu mājās. = Tomorrow I will work at home.
+> Vai tev ir laiks sestdien? = Do you have time on Saturday?
+> Satiksimies sešos! = Let's meet at six!
+> Es diemžēl nevaru. = Unfortunately I can't.
+> Varbūt citreiz. = Maybe another time.
+- A: Vai tev ir plāni sestdien? = Do you have plans on Saturday?
+- B: Nē, es būšu mājās. = No, I will be at home.
+- A: Ejam uz koncertu! = Let's go to a concert!
+- B: Labprāt! Cikos? = Gladly! What time?
+- A: Septiņos. = At seven.
+* Where will they go? | To a concert | To the cinema | To the park
+* What time? | At seven | At six | At eight
+? “Will be” is būs- plus an ending | es būšu (I will be), tu būsi (you will be), viņš / viņa būs (he / she will be), mēs būsim (we will be).
+~ Es ___ mājās. | būšu | būs | būsim | I will be at home.
+~ Viņš ___ Rīgā. | būs | būšu | būsi | He will be in Riga.
+~ Mēs ___ kopā. | būsim | būšu | būs | We will be together.
+= Rīt būs svētdiena. = Tomorrow will be Sunday.
+= No rīta es gatavošu brokastis. = In the morning I will make breakfast.
+= Pēc tam mēs brauksim uz jūru. = After that we will go to the sea.
+= Vakarā es būšu mājās. = In the evening I will be at home.
+% Where will they go? | To the sea | To the market | To a concert
+% What day is tomorrow? | Sunday | Saturday | Friday
+! Ask a friend if they have time on Saturday. | Vai tev ir laiks sestdien? | Do you have time on Saturday?
+! Suggest meeting at six. | Satiksimies sešos! | Let's meet at six!
+! You can't come. Say no, kindly. | Es diemžēl nevaru. Varbūt citreiz. | Unfortunately I can't. Maybe another time.
+
+# Jauni cilvēki
++ cilvēks = person
++ kaimiņš = neighbour
++ kolēģis = colleague
++ saruna = conversation
++ jautājums = question
++ atbilde = answer
++ lēnām = slowly
++ kopā = together
+> Kā jums iet? = How are you?
+> Es mazliet runāju latviski. = I speak a little Latvian.
+> Lūdzu, runājiet lēnāk! = Please speak more slowly!
+> Es nesaprotu. = I don't understand.
+> Vai varat atkārtot? = Can you repeat that?
+> Uz tikšanos! = See you!
+- A: Labdien! Es esmu jūsu kaimiņš. = Hello! I am your neighbour.
+- B: Labdien! Prieks iepazīties! = Hello! Nice to meet you!
+- A: Vai jūs runājat latviski? = Do you speak Latvian?
+- B: Mazliet. Lūdzu, runājiet lēnāk. = A little. Please speak more slowly.
+- A: Protams! = Of course!
+* Who is the first person? | A neighbour | A colleague | A teacher
+* What does the second person ask for? | To speak more slowly | To speak English | To come back later
+? Friends get tu, strangers get jūs | Kā tev iet? (to a friend), Kā jums iet? (to a stranger). When you are not sure, use jūs.
+~ Vai jūs ___ latviski? | runājat | runā | runāju | Do you speak Latvian? (polite)
+~ Kā ___ iet? (to a stranger) | jums | tev | man | How are you? (polite)
+~ No kurienes tu ___? | esi | esat | esmu | Where are you from? (to a friend)
+= Mans kaimiņš ir Pēteris. = My neighbour is Pēteris.
+= Viņš dzīvo trešajā stāvā. = He lives on the third floor.
+= Viņš runā latviski un angliski. = He speaks Latvian and English.
+= Sestdien mēs kopā dzersim kafiju. = On Saturday we will have coffee together.
+% Where does Pēteris live? | On the third floor | On the first floor | In another street
+% What will they do on Saturday? | Have coffee | Go to the sea | Go to work
+! Someone speaks too fast. What do you say? | Lūdzu, runājiet lēnāk! | Please speak more slowly!
+! Tell them you speak a little Latvian. | Es mazliet runāju latviski. | I speak a little Latvian.
+! Say goodbye, you will meet again. | Uz tikšanos! | See you!

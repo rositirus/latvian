@@ -377,3 +377,24 @@ Tualete ir pa labi. | The toilet is on the right.
 Es esmu apmaldījusies. | I am lost.
 – Atvainojiet, vai jūs varat man palīdzēt? | – Excuse me, can you help me?
 – Protams! Izeja ir tur. | – Of course! The exit is over there.
+
+# A1.2 | Rīts kafejnīcā | A morning at the café | Kafejnīcā
+No rīta es eju uz kafejnīcu. | In the morning I go to the café.
+Kafejnīca ir maza, bet jauka. | The café is small but nice.
+Es pasūtu kapučino un sviestmaizi. | I order a cappuccino and a sandwich.
+Pie loga ir brīvs galds. | There is a free table by the window.
+Es dzeru kafiju un lasu grāmatu. | I drink coffee and read a book.
+
+# A1.2 | Mans jaunais kaimiņš | My new neighbour | Jauni cilvēki
+Man ir jauns kaimiņš. | I have a new neighbour.
+Viņu sauc Pēteris. | His name is Pēteris.
+Viņš dzīvo trešajā stāvā. | He lives on the third floor.
+Es mazliet runāju latviski, un viņš runā lēnām. | I speak a little Latvian, and he speaks slowly.
+Sestdien mēs kopā dzersim kafiju. | On Saturday we will have coffee together.
+
+# A2.1 | Koncerts sestdien | A concert on Saturday | Plāni ar draugiem
+Sestdien mūsu pilsētā būs koncerts. | On Saturday there will be a concert in our city.
+Es uzaicināju savu draudzeni Lieni. | I invited my friend Liene.
+Viņa teica, ka labprāt nāks. | She said she would gladly come.
+Mēs satiksimies sešos pie stacijas. | We will meet at six by the station.
+Pēc koncerta mēs iesim vakariņās. | After the concert we will go for dinner.

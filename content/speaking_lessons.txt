@@ -257,3 +257,36 @@
 > "Ieeja" nozīmē … | "Ieeja" means …
 = Atvainojiet, vai jūs varat man palīdzēt? Es esmu apmaldījies. | Excuse me, can you help me? I am lost.
 = "Ieeja" nozīmē "entrance", un "izeja" nozīmē "exit". | "Ieeja" means "entrance" and "izeja" means "exit".
+
+# A1.2 | Mana mīļākā kafejnīca | My favourite café | Kafejnīcā
+? Ko tu parasti dzer kafejnīcā? | What do you usually drink at a café?
+? Vai tu dzer kafiju ar cukuru? | Do you drink coffee with sugar?
++ ar pienu | with milk
++ bez cukura | without sugar
++ kūka | cake
+> Es parasti dzeru … | I usually drink …
+> Man patīk kafija ar … | I like coffee with …
+= Es parasti dzeru tēju un ēdu kūku. | I usually drink tea and eat cake.
+= Man patīk kafija ar pienu, bet bez cukura. | I like coffee with milk but without sugar.
+
+# A1.2 | Pirmā saruna | The first conversation | Jauni cilvēki
+? Kā jums iet? | How are you?
+? Vai jūs runājat latviski? | Do you speak Latvian?
++ mazliet | a little
++ lēnāk | more slowly
++ kaimiņš | neighbour
+> Paldies, man iet … | Thank you, I am …
+> Es runāju … | I speak …
+= Paldies, man iet labi. | Thank you, I am fine.
+= Es mazliet runāju latviski. Lūdzu, runājiet lēnāk. | I speak a little Latvian. Please speak more slowly.
+
+# A2.1 | Kad satiksimies? | When shall we meet? | Plāni ar draugiem
+? Vai tev ir laiks sestdien? | Do you have time on Saturday?
+? Kur mēs satiksimies? | Where shall we meet?
++ labprāt | gladly
++ citreiz | another time
++ pie stacijas | by the station
+> Sestdien es … | On Saturday I …
+> Satiksimies pie … | Let's meet by …
+= Jā, sestdien man ir laiks. | Yes, I have time on Saturday.
+= Satiksimies sešos pie stacijas. | Let's meet at six by the station.
